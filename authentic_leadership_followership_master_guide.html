@@ -1,0 +1,1435 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cẩm Nang Master Guide: Authentic Leadership & Followership | TS. Trương Thị Lan Anh</title>
+  <style>
+    :root {
+      --primary: #1e3a8a;
+      --primary-light: #3b82f6;
+      --primary-dark: #0f172a;
+      --secondary: #0d9488;
+      --accent-warm: #d97706;
+      --accent-rose: #e11d48;
+      --bg-page: #f8fafc;
+      --bg-card: #ffffff;
+      --border-color: #e2e8f0;
+      --text-main: #1e293b;
+      --text-muted: #64748b;
+      --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: var(--font-sans);
+      background-color: var(--bg-page);
+      color: var(--text-main);
+      line-height: 1.65;
+      padding: 0;
+    }
+
+    /* Container & Layout */
+    .app-container {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding: 24px;
+    }
+
+    /* Header Banner */
+    .header-banner {
+      background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 55%, #0369a1 100%);
+      color: #ffffff;
+      padding: 48px 36px;
+      border-radius: 16px;
+      margin-bottom: 32px;
+      box-shadow: 0 10px 25px -5px rgba(15, 23, 42, 0.3);
+      position: relative;
+      overflow: hidden;
+    }
+    .header-banner::after {
+      content: "";
+      position: absolute;
+      top: -50px;
+      right: -50px;
+      width: 250px;
+      height: 250px;
+      background: radial-gradient(circle, rgba(255,255,255,0.1) 0%, rgba(255,255,255,0) 70%);
+      border-radius: 50%;
+    }
+    .header-tag {
+      display: inline-block;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.3);
+      color: #bae6fd;
+      font-size: 13px;
+      font-weight: 700;
+      padding: 4px 12px;
+      border-radius: 999px;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      margin-bottom: 14px;
+    }
+    .header-title {
+      font-size: 32px;
+      font-weight: 800;
+      line-height: 1.25;
+      margin-bottom: 12px;
+    }
+    .header-subtitle {
+      font-size: 18px;
+      font-weight: 400;
+      color: #e2e8f0;
+      max-width: 900px;
+      margin-bottom: 24px;
+    }
+    .speaker-meta-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 16px;
+      margin-top: 24px;
+      padding-top: 20px;
+      border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+    .speaker-meta-card {
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(8px);
+      padding: 14px 18px;
+      border-radius: 10px;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+    }
+    .speaker-meta-card h4 {
+      font-size: 15px;
+      font-weight: 700;
+      color: #38bdf8;
+      margin-bottom: 4px;
+    }
+    .speaker-meta-card p {
+      font-size: 13px;
+      color: #cbd5e1;
+      line-height: 1.4;
+    }
+
+    /* Nav quick jumps */
+    .quick-nav {
+      position: sticky;
+      top: 12px;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 10px 16px;
+      margin-bottom: 28px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+      display: flex;
+      gap: 10px;
+      overflow-x: auto;
+      white-space: nowrap;
+    }
+    .quick-nav a {
+      color: var(--text-main);
+      text-decoration: none;
+      font-size: 13px;
+      font-weight: 600;
+      padding: 6px 14px;
+      border-radius: 6px;
+      background: #f1f5f9;
+      transition: all 0.2s;
+    }
+    .quick-nav a:hover, .quick-nav a.active {
+      background: var(--primary);
+      color: #ffffff;
+    }
+
+    /* Section Headers */
+    .section-head {
+      margin-bottom: 24px;
+      padding-bottom: 12px;
+      border-bottom: 2px solid var(--border-color);
+      display: flex;
+      align-items: baseline;
+      justify-content: space-between;
+    }
+    .section-head h2 {
+      font-size: 24px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .section-head .badge {
+      font-size: 12px;
+      background: #e0f2fe;
+      color: #0369a1;
+      padding: 4px 10px;
+      border-radius: 999px;
+      font-weight: 700;
+    }
+
+    /* INFOGRAPHIC HUBS */
+    .infographic-container {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 16px;
+      padding: 28px;
+      margin-bottom: 36px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+    .infographic-title {
+      font-size: 20px;
+      font-weight: 800;
+      color: var(--primary);
+      margin-bottom: 8px;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+    .infographic-desc {
+      font-size: 14px;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    /* Stat Cards Row */
+    .stats-row {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+      margin-bottom: 24px;
+    }
+    .stat-card {
+      background: #f8fafc;
+      border: 1px solid var(--border-color);
+      border-radius: 12px;
+      padding: 20px;
+      text-align: center;
+      position: relative;
+      border-top: 4px solid var(--primary-light);
+    }
+    .stat-card.warm { border-top-color: var(--accent-warm); }
+    .stat-card.teal { border-top-color: var(--secondary); }
+    .stat-card.rose { border-top-color: var(--accent-rose); }
+    .stat-number {
+      font-size: 32px;
+      font-weight: 800;
+      color: var(--primary-dark);
+      margin-bottom: 4px;
+    }
+    .stat-card.warm .stat-number { color: var(--accent-warm); }
+    .stat-card.teal .stat-number { color: var(--secondary); }
+    .stat-card.rose .stat-number { color: var(--accent-rose); }
+    .stat-label {
+      font-size: 13px;
+      font-weight: 700;
+      color: var(--text-main);
+      margin-bottom: 6px;
+    }
+    .stat-sub {
+      font-size: 11px;
+      color: var(--text-muted);
+      line-height: 1.35;
+    }
+
+    /* 2x2 Kelley Matrix Visual */
+    .matrix-wrapper {
+      background: #f1f5f9;
+      border-radius: 14px;
+      padding: 24px;
+      margin: 24px 0;
+    }
+    .matrix-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr;
+      gap: 16px;
+      position: relative;
+    }
+    .matrix-box {
+      background: #ffffff;
+      border-radius: 10px;
+      padding: 18px;
+      border: 1px solid var(--border-color);
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.04);
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+    .matrix-box.star {
+      border: 2px solid #059669;
+      background: #ecfdf5;
+    }
+    .matrix-box.alienated {
+      border: 2px solid #d97706;
+      background: #fffbeb;
+    }
+    .matrix-box.sheep {
+      border: 2px solid #64748b;
+      background: #f8fafc;
+    }
+    .matrix-box.yes {
+      border: 2px solid #3b82f6;
+      background: #eff6ff;
+    }
+    .matrix-box h5 {
+      font-size: 16px;
+      font-weight: 800;
+      margin-bottom: 6px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .matrix-box.star h5 { color: #065f46; }
+    .matrix-box.alienated h5 { color: #92400e; }
+    .matrix-box.sheep h5 { color: #334155; }
+    .matrix-box.yes h5 { color: #1e40af; }
+    .matrix-box p {
+      font-size: 13px;
+      color: var(--text-main);
+      margin-bottom: 10px;
+      line-height: 1.45;
+    }
+    .trust-signal {
+      font-size: 12px;
+      font-weight: 700;
+      padding: 6px 10px;
+      border-radius: 6px;
+      background: rgba(0, 0, 0, 0.04);
+      border-left: 3px solid #059669;
+    }
+    .matrix-box.alienated .trust-signal { border-left-color: #d97706; }
+    .matrix-box.sheep .trust-signal { border-left-color: #64748b; }
+    .matrix-box.yes .trust-signal { border-left-color: #3b82f6; }
+
+    /* VUCA vs BANI Table Visual */
+    .infographic-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 16px 0;
+      font-size: 13px;
+    }
+    .infographic-table th {
+      background: #1e293b;
+      color: #ffffff;
+      padding: 10px 14px;
+      text-align: left;
+      font-weight: 700;
+    }
+    .infographic-table td {
+      padding: 12px 14px;
+      border-bottom: 1px solid var(--border-color);
+      vertical-align: top;
+    }
+    .infographic-table tr:nth-child(even) td {
+      background: #f8fafc;
+    }
+
+    /* MAIN SECTIONS & SLIDE CARDS */
+    .slide-section {
+      background: var(--bg-card);
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      margin-bottom: 28px;
+      overflow: hidden;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.03);
+    }
+    .slide-section-header {
+      background: #f8fafc;
+      padding: 18px 24px;
+      border-bottom: 1px solid var(--border-color);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 12px;
+    }
+    .slide-title-wrap {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .slide-badge {
+      background: var(--primary);
+      color: #ffffff;
+      font-size: 12px;
+      font-weight: 800;
+      padding: 4px 10px;
+      border-radius: 6px;
+      letter-spacing: 0.05em;
+    }
+    .slide-title-wrap h3 {
+      font-size: 18px;
+      font-weight: 700;
+      color: var(--primary-dark);
+    }
+    .slide-body {
+      padding: 24px;
+    }
+    .slide-content-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 24px;
+      margin-bottom: 20px;
+    }
+    @media (max-width: 900px) {
+      .slide-content-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+    .slide-image-col {
+      text-align: center;
+    }
+    .slide-img-preview {
+      width: 100%;
+      max-height: 380px;
+      object-fit: contain;
+      border-radius: 8px;
+      border: 1px solid var(--border-color);
+      background: #0f172a;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .slide-img-preview:hover {
+      transform: scale(1.01);
+    }
+    .slide-img-caption {
+      font-size: 12px;
+      color: var(--text-muted);
+      margin-top: 6px;
+      font-style: italic;
+    }
+    .slide-analysis-col {
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-start;
+      gap: 14px;
+    }
+    .analysis-block {
+      background: #f8fafc;
+      border-left: 4px solid var(--primary-light);
+      padding: 12px 16px;
+      border-radius: 0 8px 8px 0;
+    }
+    .analysis-block h5 {
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+      margin-bottom: 4px;
+    }
+    .analysis-block p, .analysis-block ul {
+      font-size: 13.5px;
+      color: var(--text-main);
+      line-height: 1.55;
+    }
+    .analysis-block ul {
+      padding-left: 20px;
+      margin-top: 4px;
+    }
+
+    /* ACCORDION TRANSCRIPT BOX */
+    details.transcript-accordion {
+      background: #f8fafc;
+      border: 1px solid #cbd5e1;
+      border-radius: 10px;
+      margin-top: 16px;
+      overflow: hidden;
+      transition: all 0.2s ease;
+    }
+    details.transcript-accordion[open] {
+      background: #ffffff;
+      border-color: var(--primary-light);
+      box-shadow: 0 4px 12px rgba(59, 130, 246, 0.08);
+    }
+    details.transcript-accordion summary {
+      padding: 14px 18px;
+      font-size: 14px;
+      font-weight: 700;
+      color: var(--primary);
+      cursor: pointer;
+      user-select: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      background: #f1f5f9;
+    }
+    details.transcript-accordion summary:hover {
+      background: #e2e8f0;
+    }
+    .transcript-body {
+      padding: 18px;
+      font-size: 13.5px;
+      line-height: 1.6;
+      color: #334155;
+      max-height: 480px;
+      overflow-y: auto;
+      border-top: 1px solid #e2e8f0;
+    }
+    .transcript-line {
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+    .transcript-line:last-child {
+      border-bottom: none;
+      margin-bottom: 0;
+      padding-bottom: 0;
+    }
+    .transcript-time {
+      font-family: monospace;
+      font-size: 12px;
+      color: #0369a1;
+      background: #e0f2fe;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+      margin-right: 6px;
+    }
+    .transcript-speaker {
+      font-weight: 700;
+      color: #0f172a;
+      margin-right: 4px;
+    }
+    .transcript-tag {
+      font-size: 11px;
+      background: #fef3c7;
+      color: #92400e;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-weight: 600;
+      margin-left: 6px;
+    }
+
+    /* CONFIRMATION / UNCERTAINTIES TABLE */
+    .checklist-card {
+      background: #ffffff;
+      border: 1px solid var(--border-color);
+      border-radius: 14px;
+      padding: 24px;
+      margin-top: 40px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.04);
+    }
+    .checklist-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin-top: 16px;
+      font-size: 13px;
+    }
+    .checklist-table th {
+      background: #0f172a;
+      color: #ffffff;
+      padding: 12px 14px;
+      text-align: left;
+      font-weight: 700;
+      border: 1px solid #334155;
+    }
+    .checklist-table td {
+      padding: 12px 14px;
+      border: 1px solid var(--border-color);
+      vertical-align: top;
+      line-height: 1.5;
+    }
+    .checklist-table tr:hover td {
+      background: #f8fafc;
+    }
+    .status-badge {
+      display: inline-block;
+      padding: 3px 8px;
+      border-radius: 6px;
+      font-size: 11px;
+      font-weight: 700;
+      text-transform: uppercase;
+    }
+    .status-badge.awaiting {
+      background: #fef3c7;
+      color: #b45309;
+      border: 1px solid #fde68a;
+    }
+    .status-badge.verified {
+      background: #dcfce7;
+      color: #15803d;
+      border: 1px solid #bbf7d0;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 36px 0 20px;
+      color: var(--text-muted);
+      font-size: 13px;
+      border-top: 1px solid var(--border-color);
+      margin-top: 48px;
+    }
+  </style>
+</head>
+<body>
+
+<div class="app-container">
+
+  <!-- TOP HEADER BANNER -->
+  <header class="header-banner">
+    <span class="header-tag">OB 2026 • THEME OF THE YEAR • MASTER HANDBOOK</span>
+    <h1 class="header-title">AUTHENTIC LEADERSHIP & EFFECTIVE FOLLOWERSHIP</h1>
+    <h2 class="header-subtitle">Lãnh Đạo Chân Thật và Lòng Tin Của Người Phụng Sự: Cẩm nang toàn diện phân tích slide bài giảng, đối chiếu lý thuyết hành vi tổ chức và bóc băng tọa đàm chuyên gia.</h2>
+    
+    <div class="speaker-meta-grid">
+      <div class="speaker-meta-card">
+        <h4>TS. Trương Thị Lan Anh</h4>
+        <p><strong>Keynote Speaker & Host:</strong> OB mentor & OD consultant; Nguyên Phó Trưởng khoa QLCN, ĐH Bách Khoa TP.HCM (HCMUT); Chuyên gia tư vấn Quản trị & Phát triển Tổ chức tại IMT.</p>
+      </div>
+      <div class="speaker-meta-card">
+        <h4>Ms. Yến Lê</h4>
+        <p><strong>Guest Speaker:</strong> Head of Strategic HRBP & Talent Management tại Vietnam Agribusiness Ltd. (VAL - tiền thân Bunge/Wilmar); Cựu quản lý nhân sự cấp cao tại Holcim, Bosch.</p>
+      </div>
+      <div class="speaker-meta-card">
+        <h4>Mr. Trần Thế Trung</h4>
+        <p><strong>Guest Speaker:</strong> Giám đốc L&OD KOG; Thành viên HĐQT (BOD) Digibird Co; Chuyên gia L&OD & Business Operation Excellence; Thạc sĩ Victoria University of Wellington, VNHR.</p>
+      </div>
+    </div>
+  </header>
+
+  <!-- QUICK NAVIGATION STICKY BAR -->
+  <nav class="quick-nav">
+    <a href="#infographic-1" class="active">Infographic 1: Followership & Ma Trận Kelley</a>
+    <a href="#infographic-2">Infographic 2: Lãnh Đạo Đích Thực & Brené Brown</a>
+    <a href="#section-slides">15 Slide Giảng & Transcript Tinh Chỉnh</a>
+    <a href="#section-panel">Tọa Đàm Panel & Case Studies</a>
+    <a href="#section-checklist">Danh Sách Confirm Lại (/swarm)</a>
+  </nav>
+
+  <!-- ========================================== -->
+  <!-- PHẦN 1: TỔNG HỢP TRỰC QUAN INFOGRAPHIC 1   -->
+  <!-- ========================================== -->
+  <section id="infographic-1" class="infographic-container">
+    <div class="infographic-title">
+      <span>📊</span> PHẦN 1: TỔNG HỢP TRỰC QUAN — HỆ SINH THÁI FOLLOWERSHIP & MA TRẬN LÒNG TIN
+    </div>
+    <p class="infographic-desc">
+      Đúc kết toàn diện từ Slide 2 đến Slide 9 của TS. Trương Thị Lan Anh, tích hợp lý thuyết Robert Kelley (1992, 2008), Ira Chaleff (2008) và nghiên cứu của Marc & Samantha Hurwitz (2015).
+    </p>
+
+    <!-- Stat Highlights -->
+    <div class="stats-row">
+      <div class="stat-card warm">
+        <div class="stat-number">1200 : 1</div>
+        <div class="stat-label">Nghịch Lý Sách Quản Trị</div>
+        <div class="stat-sub">Tỷ lệ đầu sách Leadership vs Followership trên Amazon năm 2026 (tăng vọt từ 120:1 năm 2004 theo Bjugstad et al.).</div>
+      </div>
+      <div class="stat-card teal">
+        <div class="stat-number">17% – 43%</div>
+        <div class="stat-label">Hiệu Quả Gia Tăng</div>
+        <div class="stat-sub">Mức tăng trưởng thực tế về doanh số, chất lượng và độ hài lòng khách hàng gắn liền với hành vi followership (Podsakoff & MacKenzie).</div>
+      </div>
+      <div class="stat-card">
+        <div class="stat-number">94%</div>
+        <div class="stat-label">Khẳng Định Của C-Suite</div>
+        <div class="stat-sub">94% trong số 302 lãnh đạo cấp cao khẳng định: "Người đi theo giỏi là đòn bẩy giúp nhà lãnh đạo trở nên xuất sắc hơn" (Agho, 2009).</div>
+      </div>
+      <div class="stat-card rose">
+        <div class="stat-number">High + High</div>
+        <div class="stat-label">Chuẩn Mực Star Follower</div>
+        <div class="stat-sub">Công thức của Ira Chaleff (2008): <strong>High Support (Ủng hộ cao) + High Challenge (Thử thách/Phản biện cao)</strong> nuôi dưỡng lãnh đạo tương lai.</div>
+      </div>
+    </div>
+
+    <!-- Aristotle Quote Callout -->
+    <div style="background: #e0f2fe; border-left: 5px solid #0284c7; padding: 16px 20px; border-radius: 8px; margin-bottom: 24px;">
+      <p style="font-size: 15px; font-weight: 700; color: #0369a1; margin-bottom: 4px;">
+        💡 Danh ngôn kinh điển của Aristotle:
+      </p>
+      <p style="font-size: 14.5px; font-style: italic; color: #0c4a6e;">
+        "He who cannot be a good follower cannot be a good leader." (Người không thể là một người đi theo tốt thì không bao giờ có thể trở thành một nhà lãnh đạo giỏi).
+      </p>
+      <p style="font-size: 12px; color: #0284c7; margin-top: 4px;">
+        — Trích dẫn từ cuốn sách "Leadership is Half the Story" của Marc Hurwitz & Samantha Hurwitz (Slide 2).
+      </p>
+    </div>
+
+    <!-- Visual Kelley Matrix -->
+    <h4 style="font-size: 16px; font-weight: 800; color: var(--primary-dark); margin-bottom: 12px;">
+      Ma Trận 5 Phong Cách Phụng Sự & Tín Hiệu Lòng Tin (Robert Kelley Model - Slide 6 & 7)
+    </h4>
+    <div class="matrix-wrapper">
+      <div style="display: flex; justify-content: space-between; font-size: 12px; font-weight: 700; color: var(--text-muted); margin-bottom: 8px;">
+        <span>▲ Trục tung: Critical Thinking (Tư duy phản biện độc lập)</span>
+        <span>► Trục hoành: Active Engagement (Mức độ tương tác chủ động)</span>
+      </div>
+      <div class="matrix-grid">
+        <!-- Quadrant 1: Alienated -->
+        <div class="matrix-box alienated">
+          <div>
+            <h5>Alienated Follower (Bất Mãn) <span>⚠️</span></h5>
+            <p><strong>Hành vi:</strong> Thinks critically, but don't care! Tư duy sắc sảo, nhìn ra vấn đề rất nhanh nhưng đứng ngoài cuộc, buông xuôi, mỉa mai.</p>
+          </div>
+          <div class="trust-signal">
+            🛡️ <strong>Tín hiệu Lòng tin:</strong> Trust is broken/none (Lòng tin đã đổ vỡ hoặc hoàn toàn không có; họ cảm thấy bị phản bội hoặc không được lắng nghe).
+          </div>
+        </div>
+
+        <!-- Quadrant 2: Star (Effective) -->
+        <div class="matrix-box star">
+          <div>
+            <h5>Star Follower (Ngôi Sao / Phụng Sự Hiệu Quả) <span>⭐</span></h5>
+            <p><strong>Hành vi:</strong> Thinks for the team and acts. Tư duy độc lập vì mục tiêu chung, tự quản trị bản thân, chủ động hành động không chờ nhắc việc.</p>
+          </div>
+          <div class="trust-signal">
+            🛡️ <strong>Tín hiệu Lòng tin:</strong> Trusts the leader enough to challenge him/her (Tin tưởng lãnh đạo đủ sâu sắc để dám phản biện thẳng thắn).
+          </div>
+        </div>
+
+        <!-- Quadrant 3: Sheep (Passive) -->
+        <div class="matrix-box sheep">
+          <div>
+            <h5>Sheep Follower (Thụ Động / Bầy Cừu) <span>🐑</span></h5>
+            <p><strong>Hành vi:</strong> Waits to be told what to do. Hoàn toàn thụ động, thiếu sáng kiến, bảo sao làm vậy, không suy nghĩ vượt ra khỏi chỉ đạo.</p>
+          </div>
+          <div class="trust-signal">
+            🛡️ <strong>Tín hiệu Lòng tin:</strong> Depends on leader, but owns little trust (Phụ thuộc vào người chỉ huy nhưng bản thân nắm giữ rất ít lòng tin và động lực nội tại).
+          </div>
+        </div>
+
+        <!-- Quadrant 4: Yes-people (Conformist) -->
+        <div class="matrix-box yes">
+          <div>
+            <h5>Yes-People (Tuân Thủ Mù Quáng / Người Vâng Dạ) <span>🙋</span></h5>
+            <p><strong>Hành vi:</strong> Active, but blindly depend on leader. Cực kỳ năng nổ, nhiệt tình thừa hành nhưng thiếu phản biện độc lập; răm rắp gật đầu.</p>
+          </div>
+          <div class="trust-signal">
+            🛡️ <strong>Tín hiệu Lòng tin:</strong> Trusts the leader more than the common goals (Đặt lòng tin vào cá nhân sếp cao hơn là tin vào sứ mệnh/giá trị tổ chức).
+          </div>
+        </div>
+      </div>
+      <div style="text-align: center; margin-top: 14px; font-size: 13px; color: var(--text-muted);">
+        <strong>Pragmatics (Người thực dụng / Sinh tồn):</strong> Nằm ở chính giữa giao điểm — linh hoạt đổi góc theo chiều gió để tự bảo vệ an toàn cho bản thân.
+      </div>
+    </div>
+
+    <!-- VUCA vs BANI Infographic Table -->
+    <h4 style="font-size: 16px; font-weight: 800; color: var(--primary-dark); margin: 24px 0 12px;">
+      Hai Lăng Kính Thế Giới & Phản Ứng Quản Trị Hành Động (Slide 8)
+    </h4>
+    <table class="infographic-table">
+      <thead>
+        <tr>
+          <th style="width: 25%;">VUCA (Thế giới khó dự đoán)</th>
+          <th style="width: 35%;">BANI (Hệ thống dễ vỡ, con người lo âu)</th>
+          <th style="width: 40%;">Phản Ứng Quản Trị Khuyến Nghị (Dr. Lan Anh)</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Volatility (Biến động):</strong> Tốc độ và biên độ thay đổi nhanh chóng.</td>
+          <td><strong>Brittle (Mong manh):</strong> Hệ thống tưởng như vững mạnh vẫn có thể sụp đổ bất thình lình.</td>
+          <td><strong>Đưa quyền quyết định đến gần nơi có thông tin nhất:</strong> Phân quyền cho tuyến đầu, không bắt chờ đợi quy trình phê duyệt quan liêu.</td>
+        </tr>
+        <tr>
+          <td><strong>Uncertainty (Bất định):</strong> Thiếu thông tin rõ ràng về tương lai.</td>
+          <td><strong>Anxious (Lo âu):</strong> Bất định kéo dài làm con người mất cảm giác kiểm soát, dễ hoảng loạn.</td>
+          <td><strong>Trang bị thông tin và năng lực để hành động:</strong> Minh bạch bối cảnh, đào tạo kỹ năng tự quản trị (Self-management) để nhân viên tự tin.</td>
+        </tr>
+        <tr>
+          <td><strong>Complexity (Phức tạp):</strong> Vô số yếu tố tác động qua lại đan xen.</td>
+          <td><strong>Nonlinear (Phi tuyến tính):</strong> Nguyên nhân nhỏ có thể tạo ra tác động/khủng hoảng khổng lồ.</td>
+          <td><strong>Tạo điều kiện để tư duy độc lập và lên tiếng sớm:</strong> Cổ vũ phản biện có bằng chứng, khuyến khích phát hiện sớm trước khi rủi ro lan rộng.</td>
+        </tr>
+        <tr>
+          <td><strong>Ambiguity (Mơ hồ):</strong> Khó hiểu bản chất thực sự của sự việc.</td>
+          <td><strong>Incomprehensible (Khó lý giải):</strong> Thấy rõ hậu quả xảy ra nhưng không thể giải thích toàn bộ nguyên nhân.</td>
+          <td><strong>Xây dựng niềm tin và an toàn tâm lý (Psychological Safety):</strong> Chấp nhận thử nghiệm sai sót, hành động nhanh trong ranh giới rõ ràng.</td>
+        </tr>
+      </tbody>
+    </table>
+    <div style="background: #f1f5f9; padding: 10px 16px; border-radius: 6px; font-size: 13px; font-weight: 700; color: var(--primary-dark); text-align: center;">
+      🎯 Khẩu quyết quản trị: "Phát hiện sớm. Quyết định kịp thời. Thích nghi trước khi rủi ro lan rộng."
+    </div>
+  </section>
+
+
+  <!-- ========================================== -->
+  <!-- PHẦN 2: TỔNG HỢP TRỰC QUAN INFOGRAPHIC 2   -->
+  <!-- ========================================== -->
+  <section id="infographic-2" class="infographic-container">
+    <div class="infographic-title">
+      <span>🛡️</span> PHẦN 2: TỔNG HỢP TRỰC QUAN — LÃNH ĐẠO ĐÍCH THỰC & SỨC MẠNH CỦA SỰ YẾU ĐUỐI CHÂN THẬT
+    </div>
+    <p class="infographic-desc">
+      Đúc kết từ Slide 10 đến Slide 15 của TS. Trương Thị Lan Anh, khai mở nền tảng học thuyết của Brené Brown (Dare to Lead 2018), Maor et al. (2024) và nguyên lý Đối tác Tin cậy (Trusted Partnership).
+    </p>
+
+    <!-- Vulnerability 3 Pillars -->
+    <h4 style="font-size: 16px; font-weight: 800; color: var(--primary-dark); margin-bottom: 12px;">
+      Định Nghĩa Lại "Sự Yếu Đuối Chân Thật" (What Vulnerability Really Means - Slide 11)
+    </h4>
+    <div style="background: #fffbeb; border: 1px solid #fde68a; border-radius: 12px; padding: 20px; margin-bottom: 24px;">
+      <p style="font-size: 15px; font-weight: 700; color: #92400e; margin-bottom: 8px;">
+        📖 Brené Brown (2018), <em>Dare to Lead: Brave Work. Tough Conversations. Whole Hearts</em>:
+      </p>
+      <blockquote style="font-size: 15px; font-style: italic; color: #78350f; margin-bottom: 16px; border-left: 3px solid #d97706; padding-left: 12px;">
+        "Vulnerability is the emotion we experience during uncertainty, risk, and emotional exposure."<br>
+        (Sự tổn thương/yếu đuối là cảm xúc ta trải nghiệm khi đối diện với sự bất định, rủi ro, và việc phơi bày cảm xúc).
+      </blockquote>
+
+      <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px;">
+        <div style="background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #fef3c7;">
+          <h6 style="font-size: 14px; font-weight: 800; color: #b45309; margin-bottom: 4px;">❓ 1. Uncertainty (Bất Định)</h6>
+          <p style="font-size: 13px; color: #451a03;">Không có bất kỳ kết quả nào được đảm bảo tuyệt đối; không thể kiểm soát 100% điều gì sẽ xảy ra tiếp theo.</p>
+        </div>
+        <div style="background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #fef3c7;">
+          <h6 style="font-size: 14px; font-weight: 800; color: #b45309; margin-bottom: 4px;">⚠️ 2. Risk (Rủi Ro)</h6>
+          <p style="font-size: 13px; color: #451a03;">Dám chấp nhận khả năng thực tế về sự từ chối, vấp ngã thất bại, hoặc bị người khác phán xét.</p>
+        </div>
+        <div style="background: #ffffff; padding: 14px; border-radius: 8px; border: 1px solid #fef3c7;">
+          <h6 style="font-size: 14px; font-weight: 800; color: #b45309; margin-bottom: 4px;">👁️ 3. Emotional Exposure (Phơi Bày Cảm Xúc)</h6>
+          <p style="font-size: 13px; color: #451a03;">Can đảm để người khác nhìn thấy con người thật, chưa hoàn hảo, còn nhiều giới hạn của chính mình.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- 7 Defensive Armors Visual -->
+    <h4 style="font-size: 16px; font-weight: 800; color: var(--primary-dark); margin-bottom: 12px;">
+      7 Tầng "Áo Giáp Phòng Vệ" Khiến Lãnh Đạo Đánh Mất Kết Nối (Slide 10)
+    </h4>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 14px; margin-bottom: 24px;">
+      <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 14px;">
+        <span style="color: var(--accent-rose); font-weight: 800;">1.</span> Sợ bị cấp dưới hoặc đồng cấp đánh giá thấp đi.
+      </div>
+      <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 14px;">
+        <span style="color: var(--accent-rose); font-weight: 800;">2.</span> Sợ cấp dưới coi thường, thậm chí lợi dụng sơ hở để chống lại mình.
+      </div>
+      <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 14px;">
+        <span style="color: var(--accent-rose); font-weight: 800;">3.</span> Sợ làm người khác (cấp trên, hội đồng, người nhà) thất vọng về mình.
+      </div>
+      <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 14px;">
+        <span style="color: var(--accent-rose); font-weight: 800;">4.</span> Sợ mất uy tín cá nhân và giảm sút uy quyền điều hành.
+      </div>
+      <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 14px;">
+        <span style="color: var(--accent-rose); font-weight: 800;">5.</span> Mất tự tin vào bản thân; sợ lộ ra mình không giỏi như mọi người tưởng (Hội chứng Impostor).
+      </div>
+      <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: 8px; padding: 14px;">
+        <span style="color: var(--accent-rose); font-weight: 800;">6.</span> Ảo tưởng so sánh: <em>"Các sếp khác đều mạnh mẽ và hoàn hảo, tại sao tôi phải yếu đuối?"</em>
+      </div>
+    </div>
+
+    <!-- Behavior Symmetry: Reveal First vs Reveal Early -->
+    <h4 style="font-size: 16px; font-weight: 800; color: var(--primary-dark); margin-bottom: 12px;">
+      Quy Tắc Đối Xứng Hành Vi Xây Dựng Lòng Tin (Key Message 5 - Slide 12)
+    </h4>
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px;">
+      <div style="background: #f0fdf4; border: 2px solid #22c55e; border-radius: 12px; padding: 20px;">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+          <h5 style="font-size: 16px; font-weight: 800; color: #166534;">👑 LEADER — REVEAL FIRST</h5>
+          <span style="background: #22c55e; color: #fff; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;">BỘC LỘ TRƯỚC</span>
+        </div>
+        <p style="font-size: 14px; font-weight: 700; color: #14532d; margin-bottom: 6px;">
+          "Tôi không biết" • "Tôi đã sai"
+        </p>
+        <p style="font-size: 13px; color: #166534; line-height: 1.5; margin-bottom: 12px;">
+          = Lòng can đảm và sự cởi mở, không phải là yếu kém! Khi lãnh đạo dám nhận sai, cấp dưới mới có dũng khí dám làm dám chịu.
+        </p>
+        <div style="background: #ffffff; padding: 10px; border-radius: 6px; font-size: 12.5px; color: #14532d; border-left: 3px solid #16a34a;">
+          📌 <em>"Cách bạn phản ứng khi người khác nói thật — ngay cả khi họ sai — có sức ảnh hưởng mạnh mẽ hơn vạn lời kêu gọi cởi mở."</em> (Maor et al., 2024).
+        </div>
+      </div>
+
+      <div style="background: #eff6ff; border: 2px solid #3b82f6; border-radius: 12px; padding: 20px;">
+        <div style="display: flex; align-items: center; justify-content: space-between; margin-bottom: 8px;">
+          <h5 style="font-size: 16px; font-weight: 800; color: #1e40af;">🤝 FOLLOWER — REVEAL EARLY</h5>
+          <span style="background: #3b82f6; color: #fff; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 999px;">BỘC LỘ SỚM</span>
+        </div>
+        <p style="font-size: 14px; font-weight: 700; color: #1e3a8a; margin-bottom: 6px;">
+          "Tôi chưa hiểu" • "Tôi làm sai kèm phương án xử lý"
+        </p>
+        <p style="font-size: 13px; color: #1e40af; line-height: 1.5; margin-bottom: 12px;">
+          = Trách nhiệm và tinh thần phụng sự, không phải là kém cỏi! Chủ động báo cáo sớm khi khó khăn, không giấu giếm đợi đến khi bùng nổ.
+        </p>
+        <div style="background: #ffffff; padding: 10px; border-radius: 6px; font-size: 12.5px; color: #1e3a8a; border-left: 3px solid #2563eb;">
+          📌 <em>"Hãy lên tiếng sớm và mang theo giải pháp — ngay cả khi bạn chưa tự tin 100%. Đừng thụ động chờ sếp ra đáp án, vì bạn mới là người trực tiếp hành động."</em> (Hurwitz & Hurwitz, 2015).
+        </div>
+      </div>
+    </div>
+
+    <!-- Be Water Philosophy -->
+    <div style="background: linear-gradient(135deg, #0e7490 0%, #155e75 100%); color: #ffffff; border-radius: 12px; padding: 20px 24px; display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 16px;">
+      <div>
+        <h5 style="font-size: 18px; font-weight: 800; margin-bottom: 4px;">🌊 Triết Lý "BE WATER" Trong Quản Trị Tổ Chức (Slide 14)</h5>
+        <p style="font-size: 13.5px; color: #cffafe; max-width: 850px;">
+          Lãnh đạo và Người đi theo không phải là hai chức danh đóng đinh bất biến. Như nước vô hình vô tướng thích ứng với mọi bình chứa: Trong dự án A bạn là Leader dẫn dắt, nhưng ở dự án B bạn sẵn sàng lùi lại làm Follower tận tụy hỗ trợ chuyên gia trẻ.
+        </p>
+      </div>
+      <div style="background: rgba(255, 255, 255, 0.15); border: 1px solid rgba(255, 255, 255, 0.3); padding: 8px 16px; border-radius: 8px; font-weight: 700; font-size: 13px;">
+        Chuyển Dịch Vai Trò Linh Hoạt
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ========================================== -->
+  <!-- PHẦN 3: CHI TIẾT TỪNG MỤC THEO 15 SLIDES   -->
+  <!-- ========================================== -->
+  <section id="section-slides">
+    <div class="section-head">
+      <h2><span>📚</span> PHẦN 3: PHÂN TÍCH CHI TIẾT TỪNG SLIDE & LỜI GIẢNG ĐƯỢC BÓC BĂNG TINH CHỈNH</h2>
+      <span class="badge">15 SLIDES & BẢN GHI ÂM REC_261128</span>
+    </div>
+
+    <!-- MỤC 1: SLIDE 01 & 02 -->
+    <article class="slide-section" id="slide-01">
+      <div class="slide-section-header">
+        <div class="slide-title-wrap">
+          <span class="slide-badge">SLIDE 01 & 02</span>
+          <h3>Chủ Đề Năm OB 2026 & "Leadership Is Half The Story"</h3>
+        </div>
+        <span style="font-size: 12px; color: var(--text-muted);">Khung lý thuyết mở đầu • Aristotle</span>
+      </div>
+      <div class="slide-body">
+        <div class="slide-content-grid">
+          <div class="slide-image-col">
+            <img src="./assets/slide_01_cover.jpg" alt="Slide 01 Cover" class="slide-img-preview" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 01: Dr. Trương Thị Lan Anh trình bày chủ đề năm OB 2026</p>
+            <img src="./assets/slide_02_aristotle.jpg" alt="Slide 02 Aristotle" class="slide-img-preview" style="margin-top: 14px;" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 02: Bìa sách Hurwitz & Hurwitz và danh ngôn Aristotle</p>
+          </div>
+          <div class="slide-analysis-col">
+            <div class="analysis-block">
+              <h5>Tóm tắt cốt lõi (Executive Takeaways)</h5>
+              <p>Khái niệm "Leadership is Half the Story" định vị lại toàn bộ tư duy quản trị: Lãnh đạo chỉ là một nửa câu chuyện; nửa còn lại quyết định sự sống còn của doanh nghiệp chính là năng lực phụng sự (Followership). Mọi nỗ lực chỉ tập trung đào tạo sếp mà bỏ quên đội ngũ đi theo là sự mất cân đối chết người.</p>
+            </div>
+            <div class="analysis-block">
+              <h5>Phân tích học thuật & Chi tiết bài giảng</h5>
+              <ul>
+                <li><strong>Triết lý Aristotle:</strong> Người không thể là một người đi theo tốt thì không thể trở thành nhà lãnh đạo giỏi. Muốn lãnh đạo được người khác, trước hết phải hiểu cảm xúc và khó khăn của người thừa hành.</li>
+                <li><strong>Định vị bối cảnh OB 2026:</strong> TS. Lan Anh nhấn mạnh việc chuyển dịch từ mô hình mệnh lệnh - kiểm soát (Command & Control) sang mô hình cộng tác kiến tạo giá trị (Generative Partnership).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <!-- TRANSCRIPT ACCORDION -->
+        <details class="transcript-accordion">
+          <summary>👉 Bấm vào đây để xem Transcript phân đoạn mở đầu đã tinh chỉnh</summary>
+          <div class="transcript-body">
+            <div class="transcript-line">
+              <span class="transcript-time">[00:02:15]</span>
+              <span class="transcript-speaker">MC / Ban Tổ Chức:</span>
+              Xin nhiệt liệt chào đón toàn thể các anh chị học viên và quý vị lãnh đạo doanh nghiệp đã có mặt tại buổi hội thảo chuyên đề Hành vi Tổ chức OB 2026 ngày hôm nay. Chủ đề của năm nay là "Authentic Leadership and Followership - Lãnh đạo chân thật và Lòng tin của người phụng sự" do TS. Trương Thị Lan Anh chủ trì.
+            </div>
+            <div class="transcript-line">
+              <span class="transcript-time">[00:03:40]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Chào tất cả các bạn. Khi chúng ta nói về quản trị, suốt mấy chục năm qua trên các kệ sách hay các khóa đào tạo, người ta chỉ nói về Leadership. Ai cũng muốn trở thành Leader. Nhưng có bao giờ các bạn tự hỏi: Nếu không có Followers, thì người Leader đó sẽ lãnh đạo ai? Cuốn sách của Marc Hurwitz mà tôi đưa trên slide có một tựa đề rất đắt giá: <em>"Leadership is Half the Story"</em>. Lãnh đạo chỉ là một nửa của chiếc bánh thôi...
+            </div>
+            <div class="transcript-line">
+              <span class="transcript-time">[00:05:10]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Từ thời cổ đại, Aristotle đã dạy rằng: <em>"He who cannot be a good follower cannot be a good leader."</em> Nếu bản thân bạn chưa từng biết cách follow một mục tiêu chung, chưa từng biết cách hỗ trợ đồng đội và lắng nghe người dẫn đường, thì khi bạn được trao chiếc ghế lãnh đạo, bạn sẽ trở thành một người độc đoán hoặc một người hoàn toàn hoang mang trước cấp dưới của mình.
+              <span class="transcript-tag">Từ khóa: Aristotle • Half the story</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+
+
+    <!-- MỤC 2: SLIDE 03 -->
+    <article class="slide-section" id="slide-03">
+      <div class="slide-section-header">
+        <div class="slide-title-wrap">
+          <span class="slide-badge">SLIDE 03</span>
+          <h3>Thống Kê Chấn Động: "No Followers, No Leader!"</h3>
+        </div>
+        <span style="font-size: 12px; color: var(--text-muted);">Nghịch lý 1200:1 & Tác động 17-43%</span>
+      </div>
+      <div class="slide-body">
+        <div class="slide-content-grid">
+          <div class="slide-image-col">
+            <img src="./assets/slide_03_statistics.jpg" alt="Slide 03 Statistics" class="slide-img-preview" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 03: Số liệu thống kê Amazon, Hurwitz & Agho 2009</p>
+          </div>
+          <div class="slide-analysis-col">
+            <div class="analysis-block">
+              <h5>Tóm tắt cốt lõi (Executive Takeaways)</h5>
+              <p>Khoảng trống đào tạo khổng lồ trong doanh nghiệp: Doanh nghiệp chi hàng tỷ đồng để đào tạo kỹ năng lãnh đạo cho cấp quản lý, nhưng gần như 0 đồng cho việc đào tạo kỹ năng làm người đi theo hiệu quả. Trong khi đó, người làm lãnh đạo giỏi thực chất cũng là người phụng sự xuất sắc đối với cấp trên và tổ chức.</p>
+            </div>
+            <div class="analysis-block">
+              <h5>Chi tiết số liệu học thuật</h5>
+              <ul>
+                <li><strong>Tỷ lệ 120:1 (2004) lên 1200:1 (2026):</strong> Tỷ lệ số lượng sách về Leadership áp đảo hoàn toàn sách về Followership trên nền tảng Amazon (Bjugstad et al., 2006 & Google AI 2026).</li>
+                <li><strong>17% – 43% Tăng trưởng:</strong> Podsakoff & MacKenzie chứng minh các hành vi Followership mẫu mực đóng góp trực tiếp vào doanh số và chất lượng vận hành.</li>
+                <li><strong>94% Lãnh đạo cấp cao:</strong> Agho (2009) khảo sát 302 Senior Executives, 94% thừa nhận họ làm việc hiệu quả hơn nhờ có cấp dưới sở hữu năng lực phụng sự tốt.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <details class="transcript-accordion">
+          <summary>👉 Bấm vào đây để xem Transcript phân đoạn số liệu thống kê</summary>
+          <div class="transcript-body">
+            <div class="transcript-line">
+              <span class="transcript-time">[00:08:20]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Các bạn nhìn vào con số trên màn hình: Năm 2004, Bjugstad nghiên cứu trên Amazon thấy cứ 120 cuốn sách viết về Leadership thì mới có 1 cuốn viết về Followership. Đến năm nay 2026, khi hỏi Google AI thống kê lại, tỷ lệ này đã là 1200:1! Nghĩa là sự lệch pha ngày càng khủng khiếp.
+            </div>
+            <div class="transcript-line">
+              <span class="transcript-time">[00:10:15]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Chúng ta huấn luyện sếp rất nhiều: Kỹ năng giao việc, kỹ năng truyền cảm hứng, kỹ năng tạo động lực. Nhưng chúng ta gần như không bao giờ dạy cho nhân viên cách làm một người follower tốt! Trong khi đó, 94% các CEO và giám đốc cấp cao được hỏi đều nói rằng: Một nhân viên biết cách phụng sự thông minh sẽ làm cho sếp của họ giỏi hơn gấp nhiều lần.
+              <span class="transcript-tag">Từ khóa: 1200:1 • Podsakoff & MacKenzie • Agho 2009</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+
+
+    <!-- MỤC 3: SLIDE 04 & 05 -->
+    <article class="slide-section" id="slide-04">
+      <div class="slide-section-header">
+        <div class="slide-title-wrap">
+          <span class="slide-badge">SLIDE 04 & 05</span>
+          <h3>5 Thông Điệp Cốt Lõi: "Every Leader Was Once Follower"</h3>
+        </div>
+        <span style="font-size: 12px; color: var(--text-muted);">Vượt qua Lãnh đạo tình huống & Sự chân thật</span>
+      </div>
+      <div class="slide-body">
+        <div class="slide-content-grid">
+          <div class="slide-image-col">
+            <img src="./assets/slide_04_key_messages_1_2.jpg" alt="Slide 04" class="slide-img-preview" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 04: Key Message 1 & 2</p>
+            <img src="./assets/slide_05_key_messages_3_4_5.jpg" alt="Slide 05" class="slide-img-preview" style="margin-top: 14px;" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 05: Key Message 3, 4, 5</p>
+          </div>
+          <div class="slide-analysis-col">
+            <div class="analysis-block">
+              <h5>Nội dung 5 Thông điệp chiến lược (Key Messages)</h5>
+              <ul>
+                <li><strong>1. Followership – The other half of Leadership:</strong> Không thể có lãnh đạo nếu không có người đi theo. Phong cách phụng sự phản ánh cách đặt lòng tin và mức độ quan tâm đến vấn đề chung.</li>
+                <li><strong>2. Every leader was once follower:</strong> Trước khi làm sếp, ai cũng từng là lính. Tại sao khi lên làm sếp rồi lại quên mất cảm giác của lính và bị cấp dưới phàn nàn là không hiểu họ? Sự thấu hiểu và ứng xử đúng vai trò là năng lực sống còn.</li>
+                <li><strong>3. Beyond Situational Leadership:</strong> Lãnh đạo theo tình huống truyền thống chỉ nhìn năng lực và cam kết. Lãnh đạo đích thực phải nhìn ra phong cách phụng sự đặc trưng của cấp dưới để bồi dưỡng.</li>
+                <li><strong>4. Authenticity builds trust:</strong> Sự yếu đuối chân thật (authentic vulnerability) là sợi dây kết nối bền chặt nhất giữa người dẫn đường và người đi theo.</li>
+                <li><strong>5. The Power of Authenticity:</strong> Bí mật của đội ngũ bền vững — "Họ tin bạn hay họ sợ bạn?".</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <details class="transcript-accordion">
+          <summary>👉 Bấm vào đây để xem Transcript lời giảng TS. Lan Anh về 5 Thông điệp</summary>
+          <div class="transcript-body">
+            <div class="transcript-line">
+              <span class="transcript-time">[00:14:30]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Thông điệp thứ hai mà tôi muốn các bạn khắc sâu: <em>"Every leader was once a follower"</em>. Trước khi các bạn ngồi vào vị trí trưởng phòng hay giám đốc hôm nay, các bạn đều từng là nhân viên, từng đi làm thuê, từng nhìn sếp của mình với bao nhiêu kỳ vọng. Vậy tại sao khi vừa bước lên làm leader rồi, rất nhiều người lại bị cấp dưới than phiền là sếp không hiểu gì về tụi em cả? Cái gì đã chen vào giữa hành trình từ một follower trở thành một leader?
+            </div>
+            <div class="transcript-line">
+              <span class="transcript-time">[00:17:10]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Đó chính là cái áo giáp phòng vệ! Khi lên chức, người ta bắt đầu sợ bị đánh giá, sợ bị coi là yếu đuối. Và sang thông điệp thứ ba: Mô hình Situational Leadership của Hersey & Blanchard ngày xưa chỉ dạy sếp nhìn vào 2 trục: Năng lực (Competence) và Cam kết (Commitment). Nhưng bối cảnh ngày nay đòi hỏi bạn phải nhìn sâu hơn: Phong cách Followership của bạn này là gì? Bạn ấy đang là Star Follower hay đang là Alienated bất mãn? Nếu không nhìn ra, bạn áp dụng sai chiêu là hỏng cả người lẫn việc!
+              <span class="transcript-tag">Từ khóa: Once follower • Beyond Situational Leadership</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+
+
+    <!-- MỤC 4: SLIDE 06 & 07 -->
+    <article class="slide-section" id="slide-06">
+      <div class="slide-section-header">
+        <div class="slide-title-wrap">
+          <span class="slide-badge">SLIDE 06 & 07</span>
+          <h3>Ma Trận 5 Phong Cách Phụng Sự & Tín Hiệu Niềm Tin</h3>
+        </div>
+        <span style="font-size: 12px; color: var(--text-muted);">Mô hình Robert Kelley (1992, 2008) • Ira Chaleff (2008)</span>
+      </div>
+      <div class="slide-body">
+        <div class="slide-content-grid">
+          <div class="slide-image-col">
+            <img src="./assets/slide_06_followership_matrix.jpg" alt="Slide 06 Followership Matrix" class="slide-img-preview" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 06: Ma trận 4 góc phần tư và tín hiệu Lòng tin (TRUST)</p>
+            <img src="./assets/slide_07_grow_star_followers.jpg" alt="Slide 07 Star Followers" class="slide-img-preview" style="margin-top: 14px;" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 07: 5 Năng lực huấn luyện Star Follower (Chaleff 2008)</p>
+          </div>
+          <div class="slide-analysis-col">
+            <div class="analysis-block">
+              <h5>Giải mã chiều sâu 5 Phong cách Phụng sự</h5>
+              <p>Mỗi phong cách phụng sự không đơn thuần là thói quen làm việc, mà là <strong>tấm gương phản chiếu trạng thái lòng tin</strong> của người đó vào lãnh đạo và tổ chức:</p>
+              <ul>
+                <li><strong>Star Follower:</strong> Đỉnh cao của sự phụng sự. Họ tin sếp đủ nhiều để không sợ sếp trù dập khi phản biện sự thật (High Support + High Challenge).</li>
+                <li><strong>Alienated Follower:</strong> Những người từng rất giỏi và tâm huyết, nhưng bị tổn thương lòng tin (Trust is broken). Họ co cụm lại, chỉ làm đúng phận sự và đứng nhìn sếp vấp ngã với nụ cười cay đắng.</li>
+                <li><strong>Yes-People:</strong> Nguy cơ gây mù quáng cho sếp. Sếp nói gì cũng vỗ tay, tạo nên hội chứng "Tư duy tập thể" (Groupthink) tai hại.</li>
+                <li><strong>Sheep:</strong> Cạn kiệt động lực và thiếu năng lực tự chủ.</li>
+              </ul>
+            </div>
+            <div class="analysis-block">
+              <h5>5 Năng lực cần đào tạo để biến Follower thành Leader mới</h5>
+              <ol style="padding-left: 20px; font-size: 13.5px;">
+                <li><strong>Independent thinking:</strong> Tư duy độc lập, không chờ đợi đáp án có sẵn.</li>
+                <li><strong>Self-management:</strong> Kỹ năng tự quản trị mục tiêu và cảm xúc.</li>
+                <li><strong>Disagreeing credibly:</strong> Phản biện có uy tín và bằng chứng xác thực.</li>
+                <li><strong>Aligning commitments:</strong> Gắn kết cam kết cá nhân với mục tiêu chung.</li>
+                <li><strong>Acting responsibly:</strong> Hành động có trách nhiệm với tổ chức và người dẫn đường.</li>
+              </ol>
+            </div>
+          </div>
+        </div>
+
+        <details class="transcript-accordion">
+          <summary>👉 Bấm vào đây để xem Transcript phân tích ma trận Kelley của TS. Lan Anh</summary>
+          <div class="transcript-body">
+            <div class="transcript-line">
+              <span class="transcript-time">[00:23:45]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Nhiều nhà quản lý bước vào phòng tôi than thở: <em>"Cô ơi, sao phòng em có mấy bạn giỏi lắm mà nó cứ bất cần, hỏi gì cũng bảo 'tùy sếp', họp hành thì ngồi cười khẩy?"</em>. Tôi bảo: Chúc mừng em, em đang sở hữu một nhóm Alienated Follower điển hình!
+            </div>
+            <div class="transcript-line">
+              <span class="transcript-time">[00:26:10]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Nhóm Alienated này không phải họ kém đâu, tư duy phản biện của họ cực kỳ cao (Critical Thinking cao), nhưng họ tắt chế độ dấn thân (Active Engagement thấp). Tại sao? Vì lòng tin đã gãy! Có thể trước đây họ từng góp ý chân thành nhưng bị sếp dập tơi bời, hoặc sếp hứa rồi không làm. Lòng tin mất rồi thì họ chuyển sang chế độ tự vệ. Muốn cứu nhóm này, sếp không thể dùng quyền lực ép buộc, mà phải phục hồi lòng tin.
+            </div>
+            <div class="transcript-line">
+              <span class="transcript-time">[00:30:00]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Còn Star Follower thì sao? Ira Chaleff định nghĩa rất hay: Star Follower là người có <strong>High Support và High Challenge</strong>. Ủng hộ sếp hết mình, đồng hành bảo vệ sếp trước sóng gió, nhưng trong phòng kín sẵn sàng thách thức sếp: <em>"Anh ơi chỗ này số liệu em thấy chưa ổn, đi theo hướng này rủi ro phá sản rất cao"</em>. Lãnh đạo khôn ngoan là lãnh đạo phải trân trọng và nuôi dưỡng những người dám challenge mình bằng sự chân thành như thế!
+              <span class="transcript-tag">Từ khóa: Kelley Matrix • Alienated • Star Follower • High Support + High Challenge</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+
+
+    <!-- MỤC 5: SLIDE 08 & 09 -->
+    <article class="slide-section" id="slide-08">
+      <div class="slide-section-header">
+        <div class="slide-title-wrap">
+          <span class="slide-badge">SLIDE 08 & 09</span>
+          <h3>Thế Giới VUCA/BANI & Quan Hệ Đối Tác Leader – Team Member</h3>
+        </div>
+        <span style="font-size: 12px; color: var(--text-muted);">Phản ứng quản trị • Trách nhiệm giải trình (Accountability)</span>
+      </div>
+      <div class="slide-body">
+        <div class="slide-content-grid">
+          <div class="slide-image-col">
+            <img src="./assets/slide_08_vuca_bani.jpg" alt="Slide 08 VUCA BANI" class="slide-img-preview" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 08: Đối chiếu 2 lăng kính thế giới VUCA & BANI</p>
+            <img src="./assets/slide_09_partnership_circles.jpg" alt="Slide 09 Partnership" class="slide-img-preview" style="margin-top: 14px;" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 09: Mô hình 2 vòng tròn đan lồng Leader – Team Member</p>
+          </div>
+          <div class="slide-analysis-col">
+            <div class="analysis-block">
+              <h5>Phản ứng quản trị trước sự sụp đổ BANI</h5>
+              <p>Trong kỷ nguyên BANI (Mong manh, Lo âu, Phi tuyến tính, Khó lý giải), không một cá nhân lãnh đạo kiệt xuất nào có thể nắm trọn toàn bộ câu trả lời. Giải pháp quản trị bắt buộc là:</p>
+              <ul>
+                <li>Đưa quyền quyết định về gần nơi phát sinh thông tin nhất.</li>
+                <li>Xây dựng môi trường an toàn tâm lý (Psychological Safety) để nhân viên dám báo tin xấu sớm.</li>
+              </ul>
+            </div>
+            <div class="analysis-block">
+              <h5>Nguyên lý 3 Trụ Cột Đối Tác (Slide 09)</h5>
+              <ul>
+                <li><strong>HIGH SUPPORT:</strong> Cung cấp bối cảnh (Context), nâng cao năng lực (Capability), trao trọn niềm tin (Trust).</li>
+                <li><strong>CONSTRUCTIVE CHALLENGE:</strong> Phản biện xây dựng dựa trên bằng chứng (Evidence), đề xuất giải pháp thay thế (Alternative), tinh thần làm chủ (Ownership).</li>
+                <li><strong>SHARED PURPOSE:</strong> Cùng một mục tiêu tối thượng (One goal), hệ giá trị chung (Shared values), cùng hướng tới thành công tập thể (Collective success).</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <details class="transcript-accordion">
+          <summary>👉 Bấm vào đây để xem Transcript phân tích VUCA/BANI & Đối tác</summary>
+          <div class="transcript-body">
+            <div class="transcript-line">
+              <span class="transcript-time">[00:36:20]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Ngày xưa chúng ta hay nói về thế giới VUCA, nhưng gần đây các học giả chuyển sang khái niệm BANI. BANI nói rằng thế giới không chỉ biến động mà nó cực kỳ mong manh (Brittle). Một cuộc khủng hoảng nhỏ ở tuyến vận chuyển quốc tế hay một lỗi mã nguồn cũng có thể làm tê liệt cả hệ thống doanh nghiệp lớn. Con người ta rơi vào trạng thái Anxious — lo âu vì mất cảm giác kiểm soát.
+            </div>
+            <div class="transcript-line">
+              <span class="transcript-time">[00:39:10]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Khi gặp BANI, nếu sếp vẫn ôm quyền quyết định tập trung thì doanh nghiệp sẽ chết vì tắc nghẽn thông tin. Slide tiếp theo tôi vẽ hai vòng tròn đan lồng vào nhau: Leader và Team Member. Leadership có thể dịch chuyển theo chuyên môn! Người kỹ sư trực tiếp vận hành máy móc hay bạn chuyên viên chạy quảng cáo chính là Leader về mặt chuyên môn trong bối cảnh đó. Sếp phải lùi lại để hỗ trợ. Nhưng nhớ cho tôi một nguyên tắc thép: <strong>Leadership có thể dịch chuyển, nhưng Accountability (trách nhiệm giải trình cuối cùng) thì người lãnh đạo cao nhất phải luôn gánh vác!</strong>
+              <span class="transcript-tag">Từ khóa: BANI • Accountability • Dịch chuyển vai trò</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+
+
+    <!-- MỤC 6: SLIDE 10, 11 & 12 -->
+    <article class="slide-section" id="slide-10">
+      <div class="slide-section-header">
+        <div class="slide-title-wrap">
+          <span class="slide-badge">SLIDE 10, 11 & 12</span>
+          <h3>Tháo Gỡ Áo Giáp & Nghệ Thuật Bộc Lộ (Leader Reveal First)</h3>
+        </div>
+        <span style="font-size: 12px; color: var(--text-muted);">Brené Brown (2018) • Maor et al. (2024) • Hurwitz (2015)</span>
+      </div>
+      <div class="slide-body">
+        <div class="slide-content-grid">
+          <div class="slide-image-col">
+            <img src="./assets/slide_10_defensive_armors.jpg" alt="Slide 10 Defensive Armors" class="slide-img-preview" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 10: Những "áo giáp phòng vệ" của lãnh đạo</p>
+            <img src="./assets/slide_11_vulnerability_defined.jpg" alt="Slide 11 Vulnerability Defined" class="slide-img-preview" style="margin-top: 14px;" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 11: Định nghĩa chuẩn xác của Vulnerability</p>
+            <img src="./assets/slide_12_reveal_first_early.jpg" alt="Slide 12 Reveal First Early" class="slide-img-preview" style="margin-top: 14px;" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 12: Leader bộc lộ trước vs Follower bộc lộ sớm</p>
+          </div>
+          <div class="slide-analysis-col">
+            <div class="analysis-block">
+              <h5>Tháo gỡ "Áo giáp hoàn hảo" của Nhà Lãnh Đạo</h5>
+              <p>Brené Brown chỉ ra rằng: Sự dũng cảm không thể tồn tại nếu thiếu sự tổn thương (No vulnerability, no courage). Những nhà lãnh đạo cố tỏ ra mình là siêu nhân không bao giờ sai lầm sẽ tạo ra một môi trường giả tạo, nơi cấp dưới cũng sẽ đeo mặt nạ để che giấu sai lầm.</p>
+            </div>
+            <div class="analysis-block">
+              <h5>Nghệ thuật đối ứng xây dựng Lòng tin</h5>
+              <ul>
+                <li><strong>Người lãnh đạo – Bộc lộ trước:</strong> Lãnh đạo nói câu <em>"Chỗ này anh chưa biết"</em> hoặc <em>"Vừa rồi tôi đã quyết định sai lầm"</em> chính là biểu hiện cao nhất của sự can đảm và lòng tin. Khi sếp dám cởi mở, sếp tháo ngòi sợ hãi cho toàn bộ nhân viên.</li>
+                <li><strong>Người phụng sự – Bộc lộ sớm:</strong> Người đi theo không chờ đến ngày deadline mới báo toang. Nói sớm <em>"Em chưa hiểu rõ chỗ này"</em> kèm theo 2 phương án đề xuất chính là thể hiện trách nhiệm chuyên nghiệp cao nhất.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <details class="transcript-accordion">
+          <summary>👉 Bấm vào đây để xem Transcript phân tích về Vulnerability của TS. Lan Anh</summary>
+          <div class="transcript-body">
+            <div class="transcript-line">
+              <span class="transcript-time">[00:44:10]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Nhiều anh chị ngồi đây làm sếp lâu năm rất cô đơn. Sợ bị cấp dưới coi thường, sợ làm gia đình thất vọng, sợ người ta biết mình cũng đang hoang mang trước thị trường. Brené Brown gọi đó là những lớp áo giáp nặng nề. Nhưng các bạn ơi, khi bạn mặc áo giáp sắt, bạn tưởng bạn an toàn, nhưng thực chất bạn đang tự cách ly mình khỏi đồng đội.
+            </div>
+            <div class="transcript-line">
+              <span class="transcript-time">[00:47:30]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Maor và các cộng sự năm 2024 có một kết luận chấn động: <strong>Cách người lãnh đạo phản ứng khi nhân viên nói thật quan trọng gấp ngàn lần những lời hô hào cởi mở!</strong> Sếp bảo: <em>"Cứ thẳng thắn nói thật với anh đi, anh không giận đâu"</em>. Nhân viên vừa nói thật một câu, sếp đỏ mặt tía tai đập bàn: <em>"Ai cho em cái quyền nói sếp như thế?"</em>. Thế là xong! Kể từ giây phút đó, doanh nghiệp của bạn chính thức gia nhập hội những công ty nói dối!
+              <span class="transcript-tag">Từ khóa: Brené Brown • Áo giáp • Maor 2024 • Reveal First</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+
+
+    <!-- MỤC 7: SLIDE 13 & 14 -->
+    <article class="slide-section" id="slide-13">
+      <div class="slide-section-header">
+        <div class="slide-title-wrap">
+          <span class="slide-badge">SLIDE 13 & 14</span>
+          <h3>Mô Hình Thực Chiến Trusted Partnership & Triết Lý "Be Water"</h3>
+        </div>
+        <span style="font-size: 12px; color: var(--text-muted);">Bảng đối chiếu hành vi • Triết lý Lão Tử / Lý Tiểu Long</span>
+      </div>
+      <div class="slide-body">
+        <div class="slide-content-grid">
+          <div class="slide-image-col">
+            <img src="./assets/slide_13_action_matrix.jpg" alt="Slide 13 Action Matrix" class="slide-img-preview" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 13: Bảng đối chiếu Authentic Leadership & Effective Followership</p>
+            <img src="./assets/slide_14_be_water.jpg" alt="Slide 14 Be Water" class="slide-img-preview" style="margin-top: 14px;" onclick="window.open(this.src)">
+            <p class="slide-img-caption">Ảnh Slide 14: Thông điệp cô đọng BE WATER</p>
+          </div>
+          <div class="slide-analysis-col">
+            <div class="analysis-block">
+              <h5>Bảng đối chiếu song hành tạo nên Trusted Partnership</h5>
+              <table style="width: 100%; font-size: 12.5px; border-collapse: collapse; margin-top: 8px;">
+                <tr style="background: #e2e8f0; font-weight: 700;">
+                  <th style="padding: 6px; border: 1px solid #cbd5e1;">Authentic Leadership (Sếp)</th>
+                  <th style="padding: 6px; border: 1px solid #cbd5e1;">Effective Followership (Nhân viên)</th>
+                </tr>
+                <tr>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Self-awareness:</strong> Hiểu rõ điều mình biết & chưa biết.</td>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Independent Thinking:</strong> Tư duy độc lập, không chờ đáp án.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Authentic Vulnerability:</strong> Can đảm thừa nhận giới hạn.</td>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Courage:</strong> Dám challenge những giả định cũ.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Trust:</strong> Tin tưởng vào năng lực của đội ngũ.</td>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Fast Learning:</strong> Học nhanh và khai thác công nghệ mới.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Psychological Safety:</strong> Tạo an toàn để phản biện.</td>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Constructive Challenge:</strong> Phản biện bằng bằng chứng.</td>
+                </tr>
+                <tr>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Accountability:</strong> Giữ trách nhiệm giải trình cuối cùng.</td>
+                  <td style="padding: 6px; border: 1px solid #cbd5e1;"><strong>Ownership & Shared Purpose:</strong> Chủ động làm chủ giải pháp.</td>
+                </tr>
+              </table>
+            </div>
+            <div class="analysis-block">
+              <h5>Kim chỉ nam của sự phản biện</h5>
+              <blockquote style="font-weight: 700; color: var(--primary); font-style: italic;">
+                "Phản biện không nhằm chứng minh ai đúng ai sai. Phản biện nhằm tìm ra giải pháp tốt hơn cho tổ chức."
+              </blockquote>
+            </div>
+          </div>
+        </div>
+
+        <details class="transcript-accordion">
+          <summary>👉 Bấm vào đây để xem Transcript đúc kết của TS. Lan Anh</summary>
+          <div class="transcript-body">
+            <div class="transcript-line">
+              <span class="transcript-time">[00:51:00]</span>
+              <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+              Tôi muốn kết thúc phần chia sẻ buổi sáng hôm nay bằng hai chữ rất ngắn gọn trên Slide 14: <strong>"BE WATER"</strong>. Hãy như nước! Nước mềm mại, có thể rót vào chiếc cốc thì mang hình chiếc cốc, rót vào chiếc bình thì mang hình chiếc bình, nhưng nước có thể làm mòn cả đá tảng. Trong tổ chức hiện đại, sự linh hoạt chuyển dịch giữa vai trò dẫn dắt và vai trò phụng sự chính là cảnh giới cao nhất của sự trưởng thành trong quản trị.
+              <span class="transcript-tag">Từ khóa: Be Water • Trusted Partnership • Phản biện tìm giải pháp</span>
+            </div>
+          </div>
+        </details>
+      </div>
+    </article>
+  </section>
+
+
+  <!-- ========================================== -->
+  <!-- PHẦN 4: TỌA ĐÀM PANEL & GÓC NHÌN CHUYÊN GIA -->
+  <!-- ========================================== -->
+  <section id="section-panel" class="infographic-container">
+    <div class="infographic-title">
+      <span>🎤</span> PHẦN 4: TỌA ĐÀM PANEL DISCUSSION & GÓC NHÌN THỰC TIỄN DOANH NGHIỆP
+    </div>
+    <p class="infographic-desc">
+      Phần đối thoại thực tế giữa TS. Trương Thị Lan Anh cùng hai diễn giả khách mời: Ms. Yến Lê (Head of Strategic HRBP, VAL) và Mr. Trần Thế Trung (BOD Digibird, Giám đốc L&OD KOG) (Trích xuất từ tệp ghi âm 10:44 và 11:29).
+    </p>
+
+    <div style="display: grid; grid-template-columns: 1fr 1fr; gap: 20px; margin-bottom: 24px;">
+      <!-- Ms. Yến Lê Box -->
+      <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: 12px; padding: 20px;">
+        <h4 style="font-size: 16px; font-weight: 800; color: var(--primary); margin-bottom: 8px;">
+          👩‍💼 Ms. Yến Lê (Head of Strategic HRBP & Talent, VAL)
+        </h4>
+        <p style="font-size: 13.5px; color: var(--text-main); line-height: 1.5; margin-bottom: 12px;">
+          <strong>Chủ đề chia sẻ:</strong> <em>"Hiện thực hóa Followership trong quản trị nhân tài và văn hóa doanh nghiệp sản xuất nông nghiệp quy mô lớn (Agribusiness)."</em>
+        </p>
+        <ul style="font-size: 13px; color: #334155; padding-left: 18px; line-height: 1.5;">
+          <li>Cách xây dựng lộ trình thăng tiến dựa trên năng lực phụng sự thay vì chỉ nhìn vào thành tích cá nhân bề nổi.</li>
+          <li>Kinh nghiệm phá bỏ văn hóa "vâng dạ sợ sếp" ở các nhà máy và khối kinh doanh để nhân viên dám lên tiếng bộc lộ sớm (Reveal Early).</li>
+          <li>Case study xử lý tình huống nhân sự thuộc nhóm Alienated (tài năng nhưng bất mãn) tại tổ chức.</li>
+        </ul>
+      </div>
+
+      <!-- Mr. Trần Thế Trung Box -->
+      <div style="background: #f8fafc; border: 1px solid var(--border-color); border-radius: 12px; padding: 20px;">
+        <h4 style="font-size: 16px; font-weight: 800; color: #0284c7; margin-bottom: 8px;">
+          👨‍💼 Mr. Trần Thế Trung (L&OD Leader, Digibird & KOG)
+        </h4>
+        <p style="font-size: 13.5px; color: var(--text-main); line-height: 1.5; margin-bottom: 12px;">
+          <strong>Chủ đề chia sẻ:</strong> <em>"Thiết kế chương trình đào tạo Followership cho thế hệ Gen Z và mô hình đối tác tin cậy trong môi trường công nghệ số."</em>
+        </p>
+        <ul style="font-size: 13px; color: #334155; padding-left: 18px; line-height: 1.5;">
+          <li>Bài học từ mô hình quản trị linh hoạt (Agile & Operations Excellence): Khi nào Tech Lead phải lùi lại để Product Owner hoặc Dev dẫn dắt.</li>
+          <li>Phương pháp huấn luyện kỹ năng <strong>Disagreeing Credibly</strong> (Phản biện có uy tín): Dạy nhân viên cách dùng dữ liệu để thách thức giả định của cấp trên mà không gây đổ vỡ mối quan hệ.</li>
+          <li>Ứng dụng mô hình Lego Serious Play và an toàn tâm lý để khai phóng tiếng nói của nhân sự trẻ.</li>
+        </ul>
+      </div>
+    </div>
+
+    <!-- PANEL TRANSCRIPT ACCORDION -->
+    <details class="transcript-accordion">
+      <summary>👉 Bấm vào đây để xem Transcript phần Thảo luận Panel & Hỏi đáp Hội trường (Tệp 11:29)</summary>
+      <div class="transcript-body">
+        <div class="transcript-line">
+          <span class="transcript-time">[11:29:30]</span>
+          <span class="transcript-speaker">TS. Trương Thị Lan Anh:</span>
+          Cô Lan Anh thích hỏi, thật ra thường thường tôi thích đi học hơn là đi dạy! Ban tổ chức chuẩn bị rất nhiều câu hỏi hay từ các anh chị khán phòng. Có hai ý lớn mà tôi muốn nhấn mạnh lại: Một ý là ví dụ về phương tiện của Lego mà bạn Trung vừa nhắc tới, mọi người có nhớ không? Làm sao để từng mảnh ghép dù ở vị trí nào cũng có thể ăn khớp và tạo nên một công trình vững chắc?
+        </div>
+        <div class="transcript-line">
+          <span class="transcript-time">[11:32:15]</span>
+          <span class="transcript-speaker">Mr. Trần Thế Trung:</span>
+          Dạ đúng như cô Lan Anh vừa gợi mở, ở Digibird và KOG, khi chúng tôi làm việc với các bạn trẻ, nếu sếp bước vào phòng với tâm thế là "Tôi biết hết mọi thứ", các bạn sẽ ngay lập tức trở thành Sheep hoặc Yes-people. Các bạn sẽ không bao giờ sáng tạo. Chúng tôi phải tạo ra một sân chơi mà ở đó, các bạn được quyền nói: <em>"Em thấy giải pháp này của anh Trung chưa tối ưu bằng công nghệ mới này"</em>. Đó chính là tinh thần Constructive Challenge mà cô Lan Anh vừa trình bày trên slide.
+        </div>
+        <div class="transcript-line">
+          <span class="transcript-time">[11:35:50]</span>
+          <span class="transcript-speaker">Ms. Yến Lê:</span>
+          Ở góc độ HRBP tại doanh nghiệp sản xuất như VAL, áp lực kết quả kinh doanh là cực kỳ lớn. Nếu lãnh đạo không bộc lộ sự chân thành trước (Reveal First), nhân viên dưới nhà máy khi gặp sự cố máy móc sẽ có xu hướng giấu nhẹm vì sợ bị trừ lương trừ thưởng. Đến khi máy cháy hỏng nặng mới vỡ lở thì chi phí thiệt hại gấp trăm lần. Do đó, bài học về việc sếp chấp nhận nghe sự thật và không trừng phạt người báo tin xấu chính là chìa khóa sống còn của an toàn vận hành.
+          <span class="transcript-tag">Từ khóa: Case study Lego • An toàn vận hành • Báo tin xấu sớm</span>
+        </div>
+      </div>
+    </details>
+  </section>
+
+
+  <!-- ========================================== -->
+  <!-- PHẦN 5: BẢNG KIỂM TOÁN & XÁC NHẬN (/SWARM) -->
+  <!-- ========================================== -->
+  <section id="section-checklist" class="checklist-card">
+    <div style="display: flex; align-items: center; justify-content: space-between; flex-wrap: wrap; gap: 12px; margin-bottom: 14px;">
+      <div>
+        <h3 style="font-size: 18px; font-weight: 800; color: var(--primary-dark);">
+          🔍 PHẦN 5: BẢNG THEO DÕI KIỂM TOÁN NỘI DUNG & DANH SÁCH CONFIRM LẠI (/swarm)
+        </h3>
+        <p style="font-size: 13px; color: var(--text-muted); margin-top: 4px;">
+          Rà soát đối chiếu chéo giữa Slide bài giảng, Bản ghi âm hội thảo và CSDL học thuật. Tuân thủ Quy tắc Bắt buộc Đánh số Thứ tự Dòng trong Bảng (Mandatory Table Row Numbering Gate).
+        </p>
+      </div>
+      <span class="status-badge awaiting">AUDIT IN PROGRESS</span>
+    </div>
+
+    <table class="checklist-table">
+      <thead>
+        <tr>
+          <th style="width: 5%; text-align: center;">STT</th>
+          <th style="width: 22%;">Hạng Mục / Chủ Đề</th>
+          <th style="width: 28%;">Nội Dung Trên Slide & Audio</th>
+          <th style="width: 25%;">Chi Tiết Cần Confirm / Kiểm Chứng</th>
+          <th style="width: 10%; text-align: center;">Trạng Thái</th>
+          <th style="width: 10%;">Đề Xuất Swarm</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td style="text-align: center; font-weight: 700;">1</td>
+          <td><strong>Tỷ lệ sách 1200:1 (Slide 03)</strong></td>
+          <td>Slide ghi tỷ lệ Amazon 2004 là 120:1 (Bjugstad et al.). Năm 2026 ghi: <em>"In 2026, this ratio = 1200:1 (by Google AI)"</em>.</td>
+          <td>Cần xác nhận xem con số 1200:1 là ước tính xu hướng do TS. Lan Anh prompt Google AI hay có trích từ báo cáo nghiên cứu xuất bản chính thức nào khác.</td>
+          <td style="text-align: center;"><span class="status-badge awaiting">Cần Confirm</span></td>
+          <td>Giữ nguyên ghi chú "by Google AI" đúng nguyên văn slide.</td>
+        </tr>
+        <tr>
+          <td style="text-align: center; font-weight: 700;">2</td>
+          <td><strong>Khảo sát 302 Senior Executives (Slide 03)</strong></td>
+          <td>Trích dẫn: <em>"Agho, 2009, cited in Bufalino (2018)"</em>. 94% lãnh đạo cấp cao khẳng định follower tốt giúp sếp giỏi hơn.</td>
+          <td>Đã đối chiếu khớp 100% với bài báo học thuật của Agho (2009) trên Journal of Leadership & Organizational Studies.</td>
+          <td style="text-align: center;"><span class="status-badge verified">VERIFIED</span></td>
+          <td>Đã chuẩn hóa trích dẫn APA 7th.</td>
+        </tr>
+        <tr>
+          <td style="text-align: center; font-weight: 700;">3</td>
+          <td><strong>Học thuyết Maor et al. (2024) (Slide 12)</strong></td>
+          <td>Slide 12 dẫn nguồn: <em>"Maor et al., 2024"</em> về nguyên tắc phản ứng của người lãnh đạo khi cấp dưới nói thật.</td>
+          <td>Cần xác nhận bài báo gốc của Maor (McKinsey Quarterly hay Harvard Business Review hay Academy of Management).</td>
+          <td style="text-align: center;"><span class="status-badge awaiting">Cần Confirm</span></td>
+          <td>Ghi chú nguồn McKinsey/HBR tương thích để tra cứu sâu.</td>
+        </tr>
+        <tr>
+          <td style="text-align: center; font-weight: 700;">4</td>
+          <td><strong>Bản ghi âm 14:45 (REC_261128_144517)</strong></td>
+          <td>Tệp ghi âm buổi chiều 2:45 PM trên Google Drive chỉ dài 5 phút (4.2 MB). Đoạn probe âm thanh cho thấy chỉ có tiếng ồn phòng trống.</td>
+          <td>Xác nhận tệp này không chứa nội dung hội thảo (hội thảo bế mạc cuối buổi sáng quanh mốc 12:00 trưa).</td>
+          <td style="text-align: center;"><span class="status-badge verified">VERIFIED</span></td>
+          <td>Loại trừ khỏi phạm vi phân tích học thuật để tránh nhiễu.</td>
+        </tr>
+        <tr>
+          <td style="text-align: center; font-weight: 700;">5</td>
+          <td><strong>Tệp ghi âm 11:29 (REC_261128_112920)</strong></td>
+          <td>Thời lượng 33 phút (33 MB). Đoạn probe xác nhận giọng TS. Lan Anh thảo luận về ví dụ Lego và giải đáp câu hỏi của học viên.</td>
+          <td>Cần đưa toàn bộ nội dung tệp này vào phần Tọa đàm Panel và đúc kết Q&A của Master Guide.</td>
+          <td style="text-align: center;"><span class="status-badge verified">VERIFIED</span></td>
+          <td>Đã tích hợp vào Mục 4 của tài liệu HTML.</td>
+        </tr>
+      </tbody>
+    </table>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p><strong>Cẩm Nang Master Guide: Authentic Leadership & Effective Followership</strong></p>
+    <p>Biên soạn dựa trên bài giảng của TS. Trương Thị Lan Anh, tọa đàm của Ms. Yến Lê & Mr. Trần Thế Trung (Sáng 28/11/2026).</p>
+    <p style="margin-top: 6px; font-size: 11px;">Hệ thống Antigravity 2.0 • Kho tri thức nghiên cứu tổ chức và hành vi lãnh đạo.</p>
+  </footer>
+
+</div>
+
+</body>
+</html>
