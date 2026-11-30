@@ -1,0 +1,406 @@
+FULL TRANSCRIPT (large-v3-turbo): REC_261128_100345.m4a
+Thời lượng: 32:19 | Số đoạn: 402
+============================================================
+
+[00:00 -> 00:11] Đó là như thế nào? Vậy thì một câu hỏi đặt ra là liệu trong thế giới ngày nay mô hình đó còn phục vụ mặt hay không?
+[00:11 -> 00:17] Thường không lẽ trước đây khi mà mình nghĩ tới một người leader thì chúng ta thường hay nghĩ tới bạn bạn.
+[00:17 -> 00:29] À, người đó sẽ có rất nhiều kinh nghiệm đúng không? À, là một người có rất nhiều phân tin, biết tất cả một thứ, biết tất cả đáp án.
+[00:29 -> 00:34] Đó là lý do thường khi mà trong công việc chúng ta gặp vấn đề thì chúng ta sẽ làm gì?
+[00:34 -> 00:35] Đi hỏi sếp.
+[00:35 -> 00:36] Đi hỏi sếp.
+[00:36 -> 00:41] Tại vì nghĩ là sếp đó giống như là một thoa tàn của tất cả những câu trả lời.
+[00:41 -> 00:47] Nhưng trong thời đại AI với Việt Nam,
+[00:47 -> 00:54] người tiếp cận thông tin nhanh nhất có phải là sếp không?
+[00:54 -> 01:00] Người có đầy rủ tất cả những thông tin về chuyện gì đang xảy ra có phải là một sếp hay không?
+[01:00 -> 01:06] Và người có không trả lời cho tất cả những câu hỏi có phải là sếp hay không?
+[01:06 -> 01:13] Thì để trả lời cho mọi đó thì chúng ta gồm như thế giới hạnh phạm của chúng ta.
+[01:13 -> 01:18] Mình bấm tới, hãy đăng ký kênh của chúng ta.
+[01:18 -> 01:25] Cảm ơn chị Đăng Hằng, cảm ơn anh đã hỗ trợ.
+[01:28 -> 01:32] Vậy thì trước khi trả lời câu hỏi đó thì chúng ta cùng nhìn lại thế giới của chúng ta có 2 lần kính.
+[01:33 -> 01:36] Một lần kính là VUCA và một lần kính là AIN.
+[01:37 -> 01:42] Tôi tin rằng là tất cả anh chị của mình ở đây cũng đã tự nghe rất nhiều về VUCA.
+[01:43 -> 01:47] VUCA để diễn tả một cái thế giới của chúng ta đang rất là biến động.
+[01:47 -> 01:54] đang rất là bất định, phức tạp và bầu hồn.
+[01:54 -> 01:59] Đó là lý thuyết được đưa ra vào những năm thập niên 80
+[01:59 -> 02:05] và được đưa vào các khái niệm quản lý vào những năm 2000.
+[02:05 -> 02:12] Nhưng mà dạo bên đây thì mọi người bắt đầu nói tới một cái khái niệm mới, đó là Bani.
+[02:12 -> 02:21] thì BD là bố thái điểm từ một nhà xã hội học đưa ra vào năm 2000
+[02:21 -> 02:23] và bây giờ nó trở nên khá là phổ biến
+[02:23 -> 02:28] Vậy thì BD là cái gì?
+[02:28 -> 02:35] Tôi mời anh em cùng nhìn lại sự cố giang đoạn bằng số 0-3-6-0-5 mới vừa xảy ra thôi
+[02:35 -> 02:43] và khi sự cố đó xảy ra, nó tách động đến hàng triệu user trên toàn thế giới
+[02:43 -> 02:47] Không chỉ là từng cá nhân, không phải là những bạn sinh viên, không chỉ là những thầy cô,
+[02:47 -> 02:56] mà những tổ chức kinh tế, những cơ quan chính phủ, bệnh viện, trường học, gần như tất cả mọi nơi.
+[02:56 -> 03:05] Tại vì Microsoft 365 bây giờ trở thành một công việc rất cần thiết và quá thiếu cho công việc hàng ngày của tất cả chúng ta.
+[03:05 -> 03:09] Và đó chính là những số đầu tiên của bạn mình.
+[03:09 -> 03:13] Một cái hệ thống trông rất là mạnh, rất là bững,
+[03:13 -> 03:17] nhưng ra thì nó lại rất là dễ vỡ.
+[03:17 -> 03:21] Vì lý do là nó liên kết với nhau quá chặt chẽ.
+[03:21 -> 03:25] Và khi cái sự cố đó xảy ra,
+[03:25 -> 03:29] thì tôi vẫn nhớ là cái thời điểm đó là tôi đang ở Thái Lan
+[03:29 -> 03:30] thì tôi tự làm được nó.
+[03:30 -> 03:32] Và hôm đó tôi cần phải làm một cái việc
+[03:32 -> 03:37] mà cần phải sử dụng đến call pilot, và sát trong đó cũng không đăng nhập được.
+[03:37 -> 03:42] Cái action đầu tiên của tôi là thử lại xem là cái next work của tôi có vấn đề gì không.
+[03:42 -> 03:46] Khi mà tôi thử lại, những cái application khác nó vẫn hùng rất là properly,
+[03:46 -> 03:49] trong khi call pilot vẫn không quận.
+[03:49 -> 03:53] Thứ hai, tôi nghĩ ra là tôi thấy các bà máy của mình có vấn đề.
+[03:53 -> 03:56] Tôi delete card nó đi và tôi reinstall lại.
+[03:56 -> 03:58] Nó vẫn không chạy.
+[03:58 -> 04:01] Và cái giải pháp thứ 3 là khi đó tôi sử dụng cái device của công ty
+[04:01 -> 04:07] và tôi nghĩ rằng có thể công ty đã cấm không cho sử dụng CoPilot nữa.
+[04:08 -> 04:14] Và khi đó thì tôi tiến ra một cái giải pháp mới
+[04:14 -> 04:18] đó là tôi sử dụng một cái phòng vò khác trên máy cá nhân để giải quyết vấn đề.
+[04:18 -> 04:23] Quay lại cái sự cố này, khi mà xảy ra cái sự gián đoạn như vậy
+[04:23 -> 04:26] thì tất cả nhân viên trong công ty, tất cả mọi người đó,
+[04:26 -> 04:31] một cái chuyện gì đang xảy ra, tại sao không thể gửi email được, tại sao không thể WhatsApp được,
+[04:31 -> 04:35] tại sao tôi không thể xem được được những cái lịch hợp trên đó thì như thế nào.
+[04:35 -> 04:39] Sự cố tệ đã xảy ra, khi nào giới dựng khắc phục, vậy thì tôi ngồi đây tôi chờ,
+[04:39 -> 04:44] hay là tôi tìm một cái giải pháp khác đơn hẹn của khách hàng tôi không thể tập phân được.
+[04:44 -> 04:51] Vậy thì do trẻ đơn hành ai sẽ đề cơ chức việc, thì đó chính là yếu tố thứ hai của bạn thì sự lo lắng.
+[04:51 -> 05:09] Và tới thứ 4 thứ 3, tôi không biết rằng sự cố gián đoạn đó xảy ra bắt mục thực hiện một số các máy chủ không hoạt động.
+[05:09 -> 05:20] Và mọi người thấy, sự cố IT của một số máy ở một công ty nào đó xảy ra thì nó không chỉ mang tới hậu quả cho bộ phận IT đó,
+[05:20 -> 05:31] Trong cái ngành công nghệ thông tin ở quốc gia đó, trong cái ngành công ty công nghệ thông tin trên toàn thế giới mà ảnh hưởng đến tất cả những cái kế trạng khác nhau trên cả thế giới này.
+[05:31 -> 05:39] Thì đó là yếu tố thứ 3 của bà mình. Khi tiến tính một cái nguyên nhân nhỏ có thể gây ra một hậu quả lớn.
+[05:39 -> 05:48] Và yếu tố khổ của bà đi chính là sự khó diễn, sự khó đoán, sự không lý giải được. Đó là cái gì?
+[05:48 -> 05:54] Trong thế giới ngày nay AI, mình có nhiều thông tin hơn trước đây không các bạn?
+[05:54 -> 05:56] Có nhiều hơn
+[05:56 -> 06:05] Nhưng mà khi mà nhiều thông tin hơn, điều đó thì liệu nó có giúp mình hiểu các vấn đề nhân thân không?
+[06:05 -> 06:08] Có biết được là cái nào đúng, cái nào không đúng hay không?
+[06:08 -> 06:11] Cái nào quan trọng hơn hay cái nào ít quan trọng hơn?
+[06:11 -> 06:17] Và cái điều quan trọng nhất là mình không biết được cái nào là thật và cái nào là không thật
+[06:17 -> 06:26] Cho nên trong thế giới Bali, nó cho thấy là vừa không tin hơn, vừa chắc đã rõ ràng hơn và một thứ nó trở nên khó lý giải không.
+[06:26 -> 06:33] Vậy thì mình đã nhìn thấy cả thế giới của mình ngày hôm nay, từ Vuka qua Bali.
+[06:33 -> 06:39] Một số quan điểm cho rằng là Bali thay thế cho Vuka nhưng còn điểm cá nhân của tôi thì tôi không cho rằng như vậy.
+[06:39 -> 06:46] Bali đối với tôi chỉ là nó lý giải cái phản ứng của doanh nghiệp trong thế giới Vuka đến như thế nào thôi.
+[06:46 -> 06:51] Và khi mà chúng ta đã nhìn thấy được bức tranh của thế giới hiện nay như vậy
+[06:51 -> 06:59] Và vừa nãy chị Lăng Anh đã chia sẻ với chúng ta về mô đồ và phí về Outlooks, Vietly Seed và Follow Seed
+[06:59 -> 07:03] Thì chúng ta về mô hình này nè, chúng ta đăng vào thế giới này
+[07:03 -> 07:06] Châu hỏi đặt ra là liệu nó còn phù hợp hay không?
+[07:06 -> 07:08] Liệu có gì mà có thấy được hay không?
+[07:08 -> 07:16] thì chúng ta sẽ đi tới một cái khái định về quản lý trong thế giới Ba Dinh.
+[07:16 -> 07:20] Mà tôi cũng biết như thế nào, nhưng với quan điểm giám đình của tôi,
+[07:20 -> 07:23] thì tôi nghĩ là là nó phù hợp.
+[07:23 -> 07:26] Đó là họ nói rằng, trong thế giới Ba Dinh,
+[07:26 -> 07:30] khi chúng ta quản lý, chúng ta cần phải nhanh hơn,
+[07:30 -> 07:33] các say của phòng của chúng ta, chúng ta cần phải nén nó lại,
+[07:33 -> 07:45] để đảm bảo rằng chúng ta có thể phát hiện sớm, quyết định việc thời và tất nhiên trước khi cái hành động đã làm được.
+[07:45 -> 07:56] Và để làm được điều đó thì họ nói rằng, cái đầu tiên cần làm đó là trao quyền quản lý.
+[07:56 -> 07:59] Trước đây tất cả mục vũ đều nằm trong tay tích đơn.
+[07:59 -> 08:08] Bây giờ chúng ta cần trao quyền quản lý đó về tay những người gần dưới nguồn công tình nhất để đảm bảo sự sản phẩm nhanh.
+[08:08 -> 08:22] Cái thứ 2 họ nói rằng là người đó cần phải được trang bị đầy đủ thông tin, cả bên trong đến bên ngoài, để họ có thể chủ động hành động.
+[08:22 -> 08:31] Quay lại một ví dụ thực tế của CEO của Anemia, một cái vụ đầy đang rất khó hiện nay.
+[08:31 -> 08:41] Ông ta có phát biểu một câu rằng là, trước khi Yến đi nói cái này, Yến Trần nhớ cái điều này, các bạn chia sẻ thêm với ý này, anh chị và các bạn.
+[08:41 -> 08:52] Thường nghiên cứu ở Gallup, người ta nói rằng là một người dịch đơn tự nên quản lý trung bình có khoảng 5 người follower thôi, để đạt được hiệu quả cao nhất.
+[08:52 -> 08:56] Càng lớn cao, công số không nên quá nhiều,
+[08:56 -> 08:59] tại vì người đó cần thời gian nhiều hơn cho những phần chiến lược.
+[08:59 -> 09:01] Nhưng mà,
+[09:01 -> 09:05] Sen Yen-Hun không theo mô hình đó,
+[09:05 -> 09:07] ông quản lý, em không nhớ chính xác,
+[09:07 -> 09:10] nhưng mà 22 người cũng quản lý thực tiện.
+[09:10 -> 09:12] Mọi người nhìn thấy hiệu quả như thế nào,
+[09:12 -> 09:13] em không cần nó thêm.
+[09:13 -> 09:16] Ông có nói một điều liên quan đến thông tin đó,
+[09:16 -> 09:20] ông sẽ không chia sẻ thông tin riêng cho bất kỳ một người nào,
+[09:20 -> 09:24] trong dấu đó hết mà ông sẽ chia sẻ đồng loạt cho tất cả mọi người
+[09:24 -> 09:31] để đảm bảo rằng là tất cả mọi người đều nhận được những thông tin nhanh và chính xác nhất.
+[09:31 -> 09:34] Thì đó là cái, Thầy Yên cũng nói đây là điểm thứ 2.
+[09:34 -> 09:39] Các ba người Lan cũng nói rằng là phải tạo điều tiện để cho những người dân viên đó
+[09:39 -> 09:42] để mà họ phản ứng nhanh và họ có thể nhanh được
+[09:42 -> 09:48] thì họ phải có cái năng lực tương duy, độc lập, giống như chị Lan Anh nói là independently thinking.
+[09:48 -> 09:55] họ cần phải có cái năng lực đó và họ có cái chủng cảm để mà lên tiếng
+[09:55 -> 09:58] khi mà họ phát hiện ra cái vấn đề cần phải xử lý.
+[09:58 -> 10:02] Cái tiếp theo nữa đó là cái này là cái quan trọng.
+[10:02 -> 10:06] Tôi lên tiếng nhưng mà lên tiếng xong tôi có bị.
+[10:06 -> 10:09] Cái gì thấy không?
+[10:09 -> 10:14] Hệ thống đăng hạn như thế này, bây giờ tôi nói rằng là hệ thống chuẩn bị có những cái vấn đề khác,
+[10:14 -> 10:19] ai ai chuẩn bị thay thế thì những con người khác họ phục vụ vào công việc đó
+[10:19 -> 10:22] họ có test những cái planning để tùy không
+[10:22 -> 10:28] thì cũng cần tạo ra một môi trường tinh tưởng lẫn nhau
+[10:28 -> 10:32] và cảm giác an toàn khi chúng ta hành động.
+[10:32 -> 10:34] Và cái cuối cùng là quan trọng nhất
+[10:34 -> 10:42] Cho dù có a side to eye, có trang bị cho họ kỹ năng như thế nào, kiến thức như thế nào, phục vụ như thế nào
+[10:42 -> 10:44] để họ có thể phản ứng nhanh nhất.
+[10:44 -> 10:52] Nhưng chúng ta đều phải xác định một cái ranh giới quyền hạn rõ ràng.
+[10:52 -> 10:54] Đó là điều tiên quyết.
+[10:54 -> 10:56] Thì đó là lý thuyết hỏi anh.
+[10:56 -> 11:04] Và bây giờ, bà Yến mời anh chị và các bạn xem một cái này thực tế của của bên Yến.
+[11:04 -> 11:08] Công ty Yến làm về ép dầu rộng nành.
+[11:08 -> 11:12] là nhà máy ép dầu đậu nành đầu tiên tại Việt Nam,
+[11:12 -> 11:16] hiện là nhà máy ép dầu đậu nành lớn nhất khu vực Đông Nam Á.
+[11:16 -> 11:20] Công suất 1 ngày là 7.800 tấn,
+[11:20 -> 11:25] cung cấp ra 85% dầu thô cho thị trường Việt Nam
+[11:25 -> 11:31] và 35% nguyên liệu thức ăn chăn nuôi cho thị trường Việt Nam.
+[11:31 -> 11:33] Với công suất đó,
+[11:33 -> 11:39] Nguyên liệu chúng tôi sẽ phải nhập từ các tướng trên thế giới.
+[11:39 -> 11:41] Lý do tại sao chúng tôi phải nhập?
+[11:41 -> 11:45] Theo thông kê, quân phục thông kê, sản lượng đầu nền của Việt Nam,
+[11:45 -> 11:49] một năm rơi vào cửa khoảng 40.000 tấn.
+[11:49 -> 11:53] 40.000 tấn đó được sử dụng cho thực phẩm rất nhiều.
+[11:53 -> 11:56] Tẩu phụ chúng ta sử dụng hàng ngày bánh, kẹo, các tướng, các kiểu,
+[11:56 -> 11:59] thì lần còn lại để sản xuất công nghiệp không nhiều.
+[11:59 -> 12:03] Và cho dù nếu chúng ta bỏ hết 40.000 tấn vào sản xuất đi,
+[12:03 -> 12:12] thì với công suất 7.800 tấn thì sản lượng đó chỉ đủ cho nhà máy ép trong dòng 5-7 ngàn.
+[12:12 -> 12:15] Đó là lý do tại sao chúng ta cần bị nhập.
+[12:15 -> 12:21] Và khi nhập về thì mọi người hình dung là đậu nành nào cũng chẳng là đậu nành đúng không?
+[12:21 -> 12:23] Nhưng thực tế thì hoàn toàn khác.
+[12:23 -> 12:27] Đậu nành Brazil hoàn toàn khác với đậu nành Argentina.
+[12:27 -> 12:31] Đậu nành Argentina và đậu nành Canada, rất là 2 câu chuyện độc lập.
+[12:31 -> 12:38] Và đậu nành Canada và đậu nành Mỹ là 2 thái thực khác biệt với nhau luôn.
+[12:38 -> 12:48] Và thậm chí là trong vùng 1 quốc gia, khác cái vùng miền, khác cái khổ dưỡng, khác cái vùng hộp, thành phần của đậu nành cũng đã khác nhau.
+[12:48 -> 12:58] Và khi nhập về như vậy, thường là để sản xuất thì chúng tôi sẽ đưa nó vào diễn truyền luôn và chạy.
+[12:58 -> 13:05] Chạy rồi bắt đầu diễn chỉnh các môn số vật hành để đảm bảo được các kỷ quả sản xuất,
+[13:05 -> 13:10] chất lượng, ngon phú và các vật hành khác.
+[13:10 -> 13:20] Nếu mà chỉ làm vậy, anh chịu các bạn có thấy tụi đoàn nằm ở đâu không?
+[13:20 -> 13:26] đầu lên, bỏ vô, chạy, bắt đầu từ đó mình sẽ chỉnh thông số vận hành như thế nào,
+[13:26 -> 13:29] steam như thế nào, gasam như thế nào, power như thế nào,
+[13:29 -> 13:33] và xong xong các thước thực hiện như thế nào để đảm bảo chức lực.
+[13:33 -> 13:38] Thì nó xảy ra một tình huống đàn đàn là, ví dụ như là bảo đào thành đi,
+[13:38 -> 13:47] chúng tôi có 3 tài bảo là Super Hydro siêu đạm, protein trong đó tập 46.100,
+[13:47 -> 13:58] Hypro là protein chung mình và Hypro là protein chung mình
+[13:58 -> 14:03] Mỗi loại sản phẩm như vậy, đất có tỷ lệ protein khác nhau
+[14:03 -> 14:08] Thậm chí nó chỉ khác cao 0.5, nó đã khác cao rất là nhiều rồi
+[14:08 -> 14:13] Và khi mà chúng tôi điều chỉnh gai rô như vậy thì điều gì sẽ xảy ra?
+[14:13 -> 14:18] Thính khoảng 46.5, chúng tôi làm là 46.8
+[14:18 -> 14:25] Và khi đáy khách hàng thì theo anh chị và các bạn, khách hàng giả cho chúng tôi là 46.5 hay là 46.8?
+[14:25 -> 14:29] 46.5, đó là cái phần tên khoan.
+[14:29 -> 14:33] Và thỉnh thoảng là khi tính chỉnh như vậy là tiền vụ vào cái kinh nghiệm của người còn thành,
+[14:33 -> 14:37] thỉnh thoảng nó xuống còn tới 46.4, 46.3 thôi,
+[14:37 -> 14:40] thì khi đó doanh nghiệp phải làm cái gì đó với khách hàng?
+[14:40 -> 14:43] Phải bồi tượng, lại mất.
+[14:43 -> 14:46] Một bên thừa thì mình không được tiền.
+[14:46 -> 14:54] Một bên bất thì mình phải bỏ tiền ra, chưa kể tới steam sử dụng trong cái ngạc dầu rất là nhiều
+[14:54 -> 15:00] cái xăng sử dụng trong thả tất nhiên là một trong những cái nhiên khí rất là lớn trong sản xuất
+[15:00 -> 15:11] và khi mình tinh chỉnh như vậy thì sẽ có những cái lãng phí và những cái chưa có đạt làm ảnh hưởng tới những loại sản phẩm
+[15:11 -> 15:16] Vậy thì bài tóc đặc ra là cái gì chúng tôi thấy điều đó.
+[15:16 -> 15:21] 15 năm trước chúng ta thấy rồi, chúng ta mãi cũng không thể tự công trả lời.
+[15:21 -> 15:26] Và sắp xuống 10 năm qua, 10 năm qua chúng tôi vẫn có một người như vậy.
+[15:26 -> 15:33] Thì đầu năm nay, chúng tôi giao cái bài toán đó cho một nhóm, những bạn rất là trẻ.
+[15:33 -> 15:37] Chúng tôi gọi họ là nhóm operational sales.
+[15:37 -> 15:49] còn có 4 thành viên rất là trẻ. Và thành viên leader của nhóm đó tốt nghiệp, 3 trong số 4 thành viên của nhóm đó tốt nghiệp Đại học Bách Khoa truyền bệnh.
+[15:49 -> 15:55] Và đều tốt nghiệp chương trình thị sư tài năng của công ty chúng tôi.
+[15:55 -> 16:01] Người leader của team đó, người dự thiên nghiệp nhất là tớ khoảng 6 năm thiên nghiệp.
+[16:01 -> 16:08] Và thành viên trẻ nhất là mới tốt nghiệp khoa hóa của mình vào tháng 11 năm 2024.
+[16:08 -> 16:15] Và đó là thành tố chính quyết định sự thành công của câu chuyện mà Tấn Rương kể.
+[16:15 -> 16:17] Tôi sẽ kể tiếp theo đây.
+[16:17 -> 16:26] Khi mà giao các bạn qua đó cho các bạn, thì cái leader của một phần industrial thẳng thắng thừa nhận luôn.
+[16:26 -> 16:31] Đó là vấn đề 15 năm nay chúng ta không giải quyết.
+[16:31 -> 16:35] Và đó là vấn đề tôi không có nắp an.
+[16:35 -> 16:44] Và quay lại cái phần chia sẻ với chị Lan Nam, các bạn thấy, đó là cái về Zero Planition.
+[16:44 -> 16:51] lãnh đạo sẵn sàng chấp nhận, thừa nhận rằng là tôi không biết cái điều đó.
+[16:51 -> 16:56] Đầu tiên là mình dẫn mất thực rằng là tôi không biết cái điều đó,
+[16:56 -> 17:01] bọn chúng ta là chấp nhận, thừa nhận cái team là tôi không biết với các bạn.
+[17:01 -> 17:06] Và qua những cái đó thì nó sẽ đi Richard trong cái team.
+[17:06 -> 17:10] Họ tin tưởng rằng là không phải là tất cả chúng ta đều biết tất cả những câu trả lời,
+[17:10 -> 17:16] nhưng mà chúng ta tin tưởng rằng là chúng ta sẽ cùng nhau đồng hành để đi tới cái mục tiêu của chúng ta cũng muốn.
+[17:16 -> 17:22] Và cái thứ ba nữa là cái physical psychology safety và cái high support
+[17:22 -> 17:28] thì với cũng cái dự án mà trước giờ, chưa từng làm, 15 năm nay không giải được cái bài toán đó
+[17:28 -> 17:32] thì đương nhiên là cái quá trình tìm hiểu nè, nó cần rất là nhiều thời gian
+[17:32 -> 17:34] và thậm chí nó khi tìm hiểu không ra
+[17:34 -> 17:37] và chúng ta phải cho cái team biết rằng đó là chuyện bình thường.
+[17:37 -> 17:41] 15 năm nay anh không giải được, em không giải được cũng là chuyện bình thường.
+[17:41 -> 17:45] Nhưng mà điều đó không đồng nghĩa với việc là chúng ta không có cơ hội tiệm ra một lời giải.
+[17:45 -> 17:50] Và trong môi trường làm việc không phải qua dự án này chúng tôi mới tạo ra cái đó,
+[17:50 -> 17:54] nhưng mà tạo ra một môi trường để như nhân viên sẵn sàng,
+[17:54 -> 17:58] cảm thấy khoải mái để đưa lên quan điểm ý kiến của mình.
+[17:58 -> 18:03] Và khi quan điểm đối với chúng tôi không có quan điểm đúng hay là quan điểm xa,
+[18:03 -> 18:05] không có ý kiến đúng hay là ý kiến sai,
+[18:05 -> 18:07] chỉ có ý kiến phù hợp hay không phù hợp
+[18:07 -> 18:11] và chúng tôi đều ghi nhận tất cả những ý kiến của mọi người
+[18:11 -> 18:15] ghi nhận ở tinh thần mọi người dám nói lên quan điểm của mình.
+[18:15 -> 18:18] Tại vì biết đâu trong số 1.000 quan điểm đó
+[18:18 -> 18:21] có thể có rất nhiều quan điểm tốt
+[18:21 -> 18:22] và chúng tôi quyết kích những điều đó.
+[18:22 -> 18:26] Bất kỳ quan điểm nào, những suy nghĩ nào, những ý kiến nào mà anh em thấy
+[18:26 -> 18:28] chúng tôi đưa lên để đón nhận hết
+[18:28 -> 18:30] và chúng tôi tập reset cho phần đó.
+[18:30 -> 18:39] Và finally, người Head of Technical sẽ không chịu trách nhiệm chính cho dự án này.
+[18:39 -> 18:49] Tuy nhiên, họ không phải là vai trò leader cho dự án này, nhưng mà anh đó luôn giữ vai trò là key sponsor cho dự án này,
+[18:49 -> 18:57] để cho nhân viên trong team dự án thấy được là whatever chuyện gì xảy ra, anh ở đây sẽ chịu trách nhiệm cho các bạn.
+[18:57 -> 19:00] Thì đó là về mặt leader.
+[19:00 -> 19:03] Vậy thì nữa còn lại của khu chuyện này là cái gì đúng không?
+[19:03 -> 19:11] Tại vì trong các mối quan hệ authentic leadership và follow-inship thì leader nó chỉ là nửa phần đặc ngữ của quốc tranh thôi.
+[19:11 -> 19:13] Vậy nửa của quốc tranh còn lại là gì?
+[19:13 -> 19:19] Đây là điều tôi tin rằng nó sản xuất là đúng vị cho các bạn suy nghĩ.
+[19:19 -> 19:27] Khi mà giao dự án đó về rồi thì các bạn tự sẵn tìm ra cách nào làm để giải bài toán.
+[19:27 -> 19:31] Chúng tôi chỉ đề bài thôi nhưng chúng tôi không đưa cách giải.
+[19:31 -> 19:33] Tại vì thực tế chúng tôi có biết không mà đưa.
+[19:33 -> 19:36] Thì các bạn sẽ phải tự về nghiên cứu.
+[19:36 -> 19:39] Và hai cái dịch của các bạn ở đây là cái gì?
+[19:39 -> 19:45] Đó là các bạn quay lại tất cả những lý tuyết mà các bạn đã học ở trong trường.
+[19:45 -> 19:49] bạn collect tất cả những dữ liệu trong hệ thống
+[19:49 -> 19:53] bạn dành thời gian để collect dữ liệu 6 tháng tiếp tục
+[19:53 -> 19:58] và dùng những dữ liệu đó kèm với những ký thức các bạn đã học trên trường
+[19:58 -> 20:03] những công nghệ mà các bạn học thêm những điều mới mà các bạn học từ AI
+[20:03 -> 20:06] các bạn đùng những kỹ năng data analyzing
+[20:06 -> 20:08] và các bạn hình dung nha
+[20:08 -> 20:13] khi tôi ngồi tôi nghe các bạn ấy hình bày về đề bài của các bạn
+[20:13 -> 20:19] Và các bạn ấy show lên một cái phương trình hóa học hay là cái gì đó.
+[20:19 -> 20:25] Xin thưa các bạn, tôi là dân tự nhiên, cũng ra học hóa học, huyện viên, cũng toán lý hóa các kiểu.
+[20:25 -> 20:32] Nhưng mà khi nhìn vô cái phương trình của các bạn, nó full một cái slide như thế này, chữ nó chi trích, chi trích.
+[20:32 -> 20:36] Tôi có cảm giác như là tôi đang làm cô trong một thiên hà nào đó.
+[20:36 -> 20:39] Nó rất là bao la, nhưng mà lại nó rất là đẹp nha các bạn.
+[20:39 -> 20:42] Nó rất là đẹp, một cái cảm giác mà tôi không hình dung được cũng rất là thích sởm da gạ.
+[20:42 -> 20:45] về những cái gì mà một bạn trẻ có thể làm được như vậy.
+[20:45 -> 20:48] Và người tác giả làm ra đó là bạn sinh viên của trường mình,
+[20:48 -> 20:51] mà chỉ mới thuốc nghiệp vào tháng 11-2024.
+[20:51 -> 20:55] Và năng lực cực mạnh của các bạn đó là năng lực gì?
+[20:55 -> 21:00] Chuyển đổi, biến đổi những kiến thức, những học thuật của trường vào thực điểm.
+[21:00 -> 21:04] Và cái đó là cái mà tôi mong muốn là các bạn sinh viên ở đây
+[21:04 -> 21:06] cần phải tập trung nhiều hơn trong cái phần đó.
+[21:06 -> 21:10] Tất cả những cái gì các bạn học, các bạn phải tự đăng ký hỏi vầy.
+[21:10 -> 21:20] Cái mà tôi đang học đây áp dụng vào thực tiễn sẽ mang lại cái giá trị gì mà nó trông như thế nào thì cái đó mới là cái tinh hoa của việc học này.
+[21:20 -> 21:32] Còn việc học mà đạt kết quả thì đương nhiên cái đó là đủ quan trọng vì việc học thì mình phải tốt nghiệp nhưng cái tinh hoa trong cuộc đời của bạn sau này, cái giá trị của chúng ta thì đó chính là cái điểm đó.
+[21:32 -> 21:45] Nếu như có cư hội, tôi sẽ mời các bạn sinh viên đó quay lại trường để có thể chia sẻ cho các bạn hơn về thực tín các bạn đã tốt nghiệp như thế nào, các bạn đã tham gia chương trình kỹ sư tài năng của tôi như thế nào, tham gia những dự án như thế nào.
+[21:45 -> 21:46] Tôi xin hẹn bố tay.
+[21:46 -> 21:53] Cảm ơn mọi người.
+[21:53 -> 21:58] Nhưng mà các bạn rất là dũng cảm.
+[21:58 -> 22:03] Dũng cảm ở chỗ nào tôi muốn chia sẻ cho các bạn kĩ xíu.
+[22:03 -> 22:08] Nhà máy của chúng tôi đi vào hoạt động vào năm 2015.
+[22:08 -> 22:11] Sorry các bạn, năm 2014.
+[22:11 -> 22:14] Tính tới giờ vùng này đã là 15 năm.
+[22:14 -> 22:18] Vào năm 2016, chúng tôi có join manager đến một công ty khác,
+[22:18 -> 22:24] tuy nhiên tất cả mọi mô hình hạm động vẫn đến đều theo môn hình cũ của tập đoàn cũ.
+[22:27 -> 22:33] Với 15 năm kinh nghiệm ở Việt Nam, so với những công ty trong tập đoàn,
+[22:33 -> 22:37] tập đoàn chúng tôi được thành làm năm 1818,
+[22:37 -> 22:41] các bạn hình dung tới thời điểm này là hơn 200, 800.
+[22:41 -> 22:49] Một nhà máy có kinh nghiệm 15 năm so với những công ty khác trong tập đoàn đã có lịch sử 218 năm chúng tôi còn rất là nằm nẹ.
+[22:49 -> 22:54] Nhưng điều đó không nói đến điều gì cả.
+[22:54 -> 23:03] Vì liên tục trong nhiều năm chúng tôi luôn nằm trong top lộ phân mờ của tập đoàn về những thông số mật nặng như thế này.
+[23:03 -> 23:08] Quay lại với vấn đề dũng cảm của các bạn ở đây,
+[23:08 -> 23:14] các bạn đang phải nghiên cứu, đang phải tìm hiểu để tìm đuổi các vận hành.
+[23:14 -> 23:19] Các vận hành đó đã đưa công ty tới những thành tựu như ngày hôm nay.
+[23:19 -> 23:23] Challenge một cái gì đó đang không phải dễ đúng.
+[23:23 -> 23:30] Nhưng mà challenge một cái mà nó đã mang giá vị, kết quả outstanding như vậy cho tới ngày hôm nay.
+[23:30 -> 23:34] Nó cần cả một cái sự dũng cảm.
+[23:34 -> 23:37] Và các bạn, dũng cảm để hiểu được là
+[23:37 -> 23:39] cái tốt chúng ta đang có ngày hôm nay
+[23:39 -> 23:41] nó không phải là cái tốt nhất.
+[23:41 -> 23:44] Và giống như cái rào cản mà chị Nam đang nói,
+[23:44 -> 23:46] cái thành tựu ngày hôm nay chúng ta phải đọc vỡ nó đi
+[23:46 -> 23:49] để tiến tới những chuẩn mực cao hơn
+[23:49 -> 23:52] trong một thế giới điện trực thay đổi.
+[23:52 -> 23:55] Và cái thứ 3 nữa là các bạn đi,
+[23:55 -> 23:57] các bạn học nhanh dữ lớn,
+[23:57 -> 23:59] cho bạn cái công cụ gì là Data Highlight,
+[23:59 -> 24:05] về AI, về nghiên cứu những tool mới, sensor mới, các thức thức để các bạn thông bằng học rất là nhanh
+[24:05 -> 24:09] trong giai đoạn này các bạn gồm như là bản học rất là nhiều
+[24:09 -> 24:15] và khi mà đã làm những phương trình như như những trải ngân hàng kia rồi
+[24:15 -> 24:18] những cái trai lên những quy trình hiện tại rồi
+[24:18 -> 24:22] và lên những công nghệ mới rồi các bạn có một số cái solution
+[24:22 -> 24:28] bạn quay ngược lại, bạn trai lên những người đã từng làm ở đó 15 năm
+[24:28 -> 24:32] về cái giải pháp mới, về cái địa nghệ mới.
+[24:32 -> 24:36] Và cuối cùng các bạn thiết phục được tất cả mọi người
+[24:36 -> 24:40] để đưa cái phương án mới của các bạn vào áp ứng thực tế.
+[24:40 -> 24:43] Và cái phương án đó được chủng hóa,
+[24:43 -> 24:47] tất cả những quy trình trong đây là được chủng hóa lại
+[24:47 -> 24:50] theo cái phương án mới của các bạn.
+[24:50 -> 24:54] Những cái chương trình đào tạo cho những cái nhân viên vận hành
+[24:54 -> 24:56] tại phương vực đó, những cái chính thân.
+[24:56 -> 24:59] và chính các bạn là nội dung ra để đào đảo
+[24:59 -> 25:04] và chính các bạn là người đi follow up hết tất cả những cái thừa tập hành đó
+[25:04 -> 25:06] cho các bạn mấy chủ động như vậy
+[25:06 -> 25:12] đảm bảo rằng là cái tiêu dựng mới được áp dụng và được diễn soát nó chặt chẽ
+[25:12 -> 25:18] và các bạn hình dung với cái phương pháp này của các bạn
+[25:18 -> 25:22] trước đây phải phụ thuộc vào sự diễn soát manual của con người rất là nhiều
+[25:22 -> 25:27] Bây giờ các bạn có những sensor và những bài toán sau đó cũng không hiểu được
+[25:27 -> 25:30] để mà AI hoặc con gì đó nó sẽ quyết định rằng
+[25:30 -> 25:34] trong giai đoạn đó chúng ta có một cái AI chứ không phải là một cái tên
+[25:34 -> 25:39] và ở đây cũng được đảm được cái xíu cột là nghĩ không biết gì đâu.
+[25:39 -> 25:46] Và với cái phương án đó thì đưa ra cái giải pháp
+[25:46 -> 25:53] và cái giải pháp đó nó giúp cho chúng ta có thể tối đa hóa được cái giá trị của một cái nguyên liệu
+[25:53 -> 25:56] và maximize được giá trị sản phẩm tạo ra.
+[25:56 -> 26:00] Chúng ta không phải cho không khách hàng những protein thừa
+[26:00 -> 26:05] và chúng ta cũng không cần đền bù cho khách hàng những protein thông ra.
+[26:05 -> 26:08] Và giá trị nó được maximize
+[26:08 -> 26:12] và tất cả những thao ơn của Sunset, những sản phẩm Sunset
+[26:12 -> 26:14] mà nó tốn rất nhiều chi phí
+[26:14 -> 26:16] là những chi phí chính trong hoạt động sản xuất
+[26:16 -> 26:21] nó được minimize tới mức tối thiện có thể
+[26:21 -> 26:23] để đạt được chất lượng đó.
+[26:23 -> 26:25] giảm được những yếu tố và an toàn
+[26:25 -> 26:27] và rất là nhiều đông góp
+[26:27 -> 26:29] cả một đông góp cho cả một di chuyển luôn
+[26:29 -> 26:33] và các bạn hình dụng thêm một tiêm chứng
+[26:33 -> 26:35] thì chỉ gồm có 3 người
+[26:35 -> 26:37] trong khi các bạn làm thì các bạn có
+[26:37 -> 26:39] bị ôn thêm một số member khác
+[26:39 -> 26:40] gần một sếp leader
+[26:40 -> 26:42] người có rất nhiều năm kinh nghiệm
+[26:42 -> 26:44] để học hoặc lấy thông tin các bước kiểu
+[26:44 -> 26:45] và một team nhỏ như vậy
+[26:45 -> 26:47] khi mà dự án lại thành hành
+[26:47 -> 26:50] cái giá trị mà các bạn mang lại cho công ty
+[26:50 -> 26:54] thì 1 năm đó là 420.000 đô.
+[26:54 -> 26:58] Các bạn, 420.000 đô chỉ có 1 năm thôi.
+[26:58 -> 27:01] Và ngày 20 tháng 11 vừa qua,
+[27:01 -> 27:10] đề tài của các bạn đã được tập đoàn trao giải nhất sáng kiến cải tiến cho khu vực châu Á
+[27:10 -> 27:16] và nó được gửi đi tham gia vào chương trình Industrial Convention của tập đoàn
+[27:16 -> 27:19] sẽ diễn ra vào năm 2027.
+[27:23 -> 27:26] Và tôi muốn nhấn mạnh một điều đó là
+[27:26 -> 27:29] trong quá trình làm này các bạn phản biệt rất là nhiều.
+[27:29 -> 27:35] Phản biệt cách làm việc cũ, phản biệt quan điểm cũ của những người đã tự vận hành,
+[27:35 -> 27:38] những người quản lý và cả người thích đơn của các bạn luôn.
+[27:38 -> 27:43] Nhưng mà tinh thần phản biệt của chúng tôi không phải là tôi chứng minh anh đúng,
+[27:43 -> 27:50] và tôi sẵn biệt để cùng tìm ra lời giải, đáp án cho các vấn đề chúng ta.
+[27:50 -> 27:55] Và mọi người thấy là trong câu chuyện mình chia sẻ ở đây,
+[27:55 -> 27:59] thì chỉ là 2 chúng chia sẻ mối quan hệ giữa leader và follower,
+[27:59 -> 28:02] không phải là chuyện cấp trên và cấp dưới,
+[28:02 -> 28:06] mà thực ra chúng tôi đang lập hợp là đối tác với nhau,
+[28:06 -> 28:11] và trên nền tảng trust, đó là hiệu thấu quan trọng.
+[28:11 -> 28:16] Và đây là smiley của phần chia sẻ của tôi ngày hôm nay.
+[28:16 -> 28:21] Chúng tôi cũng chia sẻ một số công ty, họ gọi tên follower bằng một cái tên khác.
+[28:21 -> 28:25] Ở công ty chúng tôi, chúng tôi cũng gọi họ bằng một cái tên là member.
+[28:25 -> 28:31] Và chúng tôi xem họ là một thành viên của chúng tôi, chứ không phải là một người đi theo.
+[28:31 -> 28:35] Và trong cái chuyện mà tôi chia sẻ cho các bạn,
+[28:35 -> 28:40] Trong cái team thì có những bạn mới tốt nghiệp 2 năm,
+[28:40 -> 28:46] và trong đó là dành 1 năm để học về cái chương trình về kỹ sư tài năng của bên tôi rồi,
+[28:46 -> 28:49] vậy thì các bạn chỉ còn có 1 năm là việc trẻ như vậy.
+[28:49 -> 28:55] Và trong thành viên của nhóm có những anh ship leader, supervisor làm việc cho công ty tận 15 năm rồi,
+[28:55 -> 29:00] nhưng mà vẫn làm cái member trong dự án của những bạn mà mới có 1 năm kiềm nhịp.
+[29:00 -> 29:05] Cho nên là cái việc mà mình là 1 leader, hay là mình là 1 follower,
+[29:05 -> 29:07] nó không có cố định như vậy
+[29:07 -> 29:09] nó sẽ tùy thuộc với bối cảnh
+[29:09 -> 29:11] và tùy thuộc vào năng lực
+[29:11 -> 29:14] cũng như hiệu biết của bối cảnh đó
+[29:14 -> 29:16] để mình quyết định ai sẽ là vợ chọn leader
+[29:16 -> 29:19] cho nên các bạn sinh viên của mình ở đây cũng như vậy
+[29:19 -> 29:22] các bạn luôn phải chuẩn bị cho mình tinh thần
+[29:22 -> 29:24] là có thể trong những thân tích này
+[29:24 -> 29:26] mình là một follower
+[29:26 -> 29:27] nhưng mà thân tích khác
+[29:27 -> 29:30] mình có nhiều hiểu biết về phần đó hơn
+[29:30 -> 29:33] thì mình thượng tin hết cái role leader
+[29:33 -> 29:38] tại vì khi đó chúng ta sẽ là một cơ hội để chúng ta phát tích thêm được một kỹ nạn mới
+[29:38 -> 29:42] mà nó cần thiết cho cuộc đời của mình sau này.
+[29:43 -> 29:46] Và để đóng lại bài chia sẻ của tôi ngày hôm nay,
+[29:46 -> 29:54] theo quan điểm cá nhân của tôi, tôi thấy rằng trong thời đại của chúng tôi ngày hôm nay
+[29:54 -> 29:57] và trong thời đại AI, mặc dù tôi là công ty sản xuất
+[29:57 -> 30:00] không phải là công ty IT để mà ảnh hưởng quá nhiều về AI,
+[30:00 -> 30:06] nhưng mà trong cái thời đại này, khi mang cái mô hình là out-of-the-lite-as-it vào áp dụng,
+[30:06 -> 30:12] thì chúng tôi vẫn thấy nó phù hợp. Và thực tế là nó quan trọng hơn rất là nhiều.
+[30:12 -> 30:20] Tuy nhiên, hành vi của hai bên, bên leader và một bên là follow-up hay là team member,
+[30:20 -> 30:24] nó có những cái điều chỉnh để cho nó phù hợp với lại cái thân tác mới.
+[30:24 -> 30:29] Và cái điều chỉnh đó thì tôi cũng xin mừng những cái chữ của chị Lan Anh để chia sẻ lại.
+[30:29 -> 30:31] đó là High Support
+[30:31 -> 30:34] 2 bên cần Support với nhau nhiều hơn
+[30:34 -> 30:37] cái việc Support ở đây nó không chỉ là
+[30:37 -> 30:40] người leader sẽ là Support nhân viên của mình
+[30:40 -> 30:43] không phải người follower, người team member
+[30:43 -> 30:46] cũng phải Support người manager của mình
+[30:46 -> 30:50] về thông tin, về phối đánh, về những cái proposal
+[30:50 -> 30:54] về cái mà mình biết rõ hơn về cái phần đó
+[30:54 -> 30:56] và cái thứ 2 nữa
+[30:56 -> 31:01] thì đáp án có dùng từ là High Support, High Challenge thì tôi thay đổi một chút xíu.
+[31:01 -> 31:06] Theo quan điểm của tôi, nó là Constructed Challenge.
+[31:06 -> 31:13] Constructed Challenge tức là người leader sẽ challenge cái team của mình bằng những câu hỏi khó hơn.
+[31:13 -> 31:23] Và người follower hoặc là GM đủ cái dũng cảm và đủ cái sự an toàn để challenge ngược lại những cách làm việc cũ
+[31:23 -> 31:26] và những lối xin nghị cũ và những cách quản lý cũ.
+[31:26 -> 31:28] Và cuối cùng, vẫn là quan trọng nhất,
+[31:28 -> 31:31] High Support, Constructing Challenge,
+[31:31 -> 31:36] nhưng mà phải cân cứ trên nền tảng là share một cái thơ bôn chung.
+[31:36 -> 31:39] Trong hợp hợp đó thì có một cái ý của chúng nói đến,
+[31:39 -> 31:46] đó là cái value, share một cái value chung.
+[31:46 -> 31:53] Và trên nền tảng High Support, Constructing Challenge,
+[31:53 -> 31:59] Để đạt tới mục tiêu chung, đảm bảo chúng ta cũng cần có một kho về điều chung.
+[31:59 -> 32:03] Đó là phút các bạn chia sẻ ngày hôm nay. Cảm ơn mọi người đã lắng nghe.

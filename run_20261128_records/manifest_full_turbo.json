@@ -1,0 +1,61 @@
+{
+  "run_timestamp": "2026-11-30T11:41:05.747294+00:00",
+  "model": "large-v3-turbo",
+  "compute_type": "int8",
+  "device": "cpu",
+  "beam_size": 1,
+  "condition_on_previous_text": false,
+  "vad_filter": true,
+  "vad_threshold": 0.15,
+  "files": [
+    {
+      "name": "REC_261128_093123.m4a",
+      "duration": 3143.17,
+      "segments_count": 681,
+      "processing_seconds": 2121.59,
+      "json_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_093123.json",
+      "txt_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_093123.txt"
+    },
+    {
+      "name": "REC_261128_100345.m4a",
+      "duration": 1939.5,
+      "segments_count": 402,
+      "processing_seconds": 1226.39,
+      "json_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_100345.json",
+      "txt_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_100345.txt"
+    },
+    {
+      "name": "REC_261128_102831.m4a",
+      "duration": 1482.86,
+      "segments_count": 286,
+      "processing_seconds": 1030.76,
+      "json_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_102831.json",
+      "txt_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_102831.txt"
+    },
+    {
+      "name": "REC_261128_103132.m4a",
+      "duration": 177.6,
+      "segments_count": 32,
+      "processing_seconds": 122.87,
+      "json_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_103132.json",
+      "txt_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_103132.txt"
+    },
+    {
+      "name": "REC_261128_104404.m4a",
+      "duration": 602.13,
+      "segments_count": 1,
+      "processing_seconds": 19.56,
+      "json_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_104404.json",
+      "txt_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_104404.txt"
+    },
+    {
+      "name": "REC_261128_112920.m4a",
+      "duration": 2712.85,
+      "segments_count": 586,
+      "processing_seconds": 1763.83,
+      "json_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_112920.json",
+      "txt_file": "C:\\Users\\vu.hoang\\.gemini\\antigravity\\scratch\\Research\\run_20261128_records\\transcript_full_REC_261128_112920.txt"
+    }
+  ],
+  "total_processing_seconds": 6286.01
+}

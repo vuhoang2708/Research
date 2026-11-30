@@ -1,0 +1,2299 @@
+{
+  "file_name": "REC_261128_102831.m4a",
+  "model": "large-v3-turbo",
+  "duration_seconds": 1482.86,
+  "duration_formatted": "24:42",
+  "processing_time_seconds": 1030.76,
+  "total_segments": 286,
+  "sha256": "c6472c7b0bba6e2d68680dc8460b6399622d6d9125259ae5f18385187f9f2bb7",
+  "segments": [
+    {
+      "id": 1,
+      "start": 1.84,
+      "end": 6.84,
+      "text": "Dạ rồi, các bạn xin chào các bạn. Xin chào tất cả các chị.",
+      "avg_logprob": -0.703,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 2,
+      "start": 6.84,
+      "end": 39.79,
+      "text": "Dạ rồi, tính mỗi khi các bạn chia sẻ một cơ hội ý của cô Khoai thì thật ra để đi hành trình của đường, hãy hành trình của Cung Xíu.",
+      "avg_logprob": -0.703,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 3,
+      "start": 39.79,
+      "end": 44.79,
+      "text": "Chắc chế thực dụng một xíu, chứ đừng dùng một bài.",
+      "avg_logprob": -0.593,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 4,
+      "start": 44.79,
+      "end": 51.79,
+      "text": "Thật ra, với các thực dụng có một quan điểm rất là đo dữ hành.",
+      "avg_logprob": -0.593,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 5,
+      "start": 51.79,
+      "end": 58.79,
+      "text": "Đó là phải trải qua nhiều thất bại và đau phổ,",
+      "avg_logprob": -0.593,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 6,
+      "start": 58.79,
+      "end": 61.79,
+      "text": "thì mình phải phát chất được nghề của mình,",
+      "avg_logprob": -0.593,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 7,
+      "start": 61.79,
+      "end": 63.79,
+      "text": "không có một soạn lớn.",
+      "avg_logprob": -0.593,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 8,
+      "start": 63.79,
+      "end": 74.79,
+      "text": "Bởi vì nếu đau khổ và thất bại không tới sớm thì khi thành công sớm thì rất lớn nhẹ.",
+      "avg_logprob": -0.4,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 9,
+      "start": 74.79,
+      "end": 88.79,
+      "text": "Trong trạng viện của chúng, trong quá trình chúng đi làm chúng nhảy rất nhiều đơn vị các nơi khác nhau.",
+      "avg_logprob": -0.4,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 10,
+      "start": 88.79,
+      "end": 95.79,
+      "text": "Vừa ngồi ngồi với chị Yến, khám phá ra là trước đây cũng là toàn của chị Yến, trước đây cũng là tiền vương mạng.",
+      "avg_logprob": -0.446,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 11,
+      "start": 95.79,
+      "end": 105.79,
+      "text": "Thì xong sau đó từ ngành FLCD mình cứ nhảy qua một ngành tech, từ ngành tech xong rồi nhảy qua bảo hiểm, từ bảo hiểm nhảy qua bất động sản.",
+      "avg_logprob": -0.446,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 12,
+      "start": 105.79,
+      "end": 113.79,
+      "text": "Cho nên bắt đầu know how và trải nghiệm của mình ở các ngành khá là đại dạng",
+      "avg_logprob": -0.6,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 13,
+      "start": 113.79,
+      "end": 118.79,
+      "text": "và nó cho mình một background mà chúng nghĩ là chúng rất tự tịnh",
+      "avg_logprob": -0.6,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 14,
+      "start": 118.79,
+      "end": 122.79,
+      "text": "trong việc sau này chúng ta sẽ xóa với chính bạch.",
+      "avg_logprob": -0.6,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 15,
+      "start": 122.79,
+      "end": 126.79,
+      "text": "Và khi mà mình đi trực tiếp, mình trao được thăm hàng,",
+      "avg_logprob": -0.6,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 16,
+      "start": 126.79,
+      "end": 129.79,
+      "text": "cũng rất bất ngờ tại sao ông hiểu được câu chuyện với Huy",
+      "avg_logprob": -0.6,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 17,
+      "start": 129.79,
+      "end": 131.79,
+      "text": "của những người đã được khen trong MCD,",
+      "avg_logprob": -0.6,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 18,
+      "start": 131.79,
+      "end": 133.79,
+      "text": "Vì vậy, anh sẽ xây dựng kiếm thế nào?",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 19,
+      "start": 133.79,
+      "end": 135.79,
+      "text": "Tại sao ông lại thiếu được quyết,",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 20,
+      "start": 135.79,
+      "end": 139.79,
+      "text": "duy trì mục hành trung cách diễn sản phẩm trong các nền xây xây như thế nào?",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 21,
+      "start": 139.79,
+      "end": 141.79,
+      "text": "Rồi làm thế nào?",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 22,
+      "start": 141.79,
+      "end": 144.79,
+      "text": "Với cái giải nghiệm của một người như ông",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 23,
+      "start": 144.79,
+      "end": 149.79,
+      "text": "lại thiếu những bài bán mà dân và cộng sản của nó rất là thí mô.",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 24,
+      "start": 149.79,
+      "end": 152.79,
+      "text": "Dạ rồi,",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 25,
+      "start": 152.79,
+      "end": 156.79,
+      "text": "em sẽ nói chắc là không đợt sai thôi.",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 26,
+      "start": 156.79,
+      "end": 159.79,
+      "text": "Cái không đợt sai mà quyết định xong thì tôi báo em.",
+      "avg_logprob": -0.704,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 27,
+      "start": 159.79,
+      "end": 167.79,
+      "text": "Thì hôm nay em đi đến 2 câu chuyện mà em bắt gọi là nó rất nhỏ trong đội của em.",
+      "avg_logprob": -0.361,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 28,
+      "start": 167.79,
+      "end": 174.79,
+      "text": "Và trong những giảm nhìn gần đây của em, để lên tới phần chia sẻ lưỡng ký của cô Đăng,",
+      "avg_logprob": -0.361,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 29,
+      "start": 174.79,
+      "end": 179.79,
+      "text": "cái giảm nhìn đầu tiên đó chính là giảm nhìn ở đây cho em hỏi trước là",
+      "avg_logprob": -0.361,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 30,
+      "start": 179.79,
+      "end": 183.79,
+      "text": "ở đây thành viên nào là sinh viên à?",
+      "avg_logprob": -0.361,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 31,
+      "start": 183.79,
+      "end": 185.79,
+      "text": "Chắc bạn là sinh viên.",
+      "avg_logprob": -0.361,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 32,
+      "start": 185.79,
+      "end": 198.98,
+      "text": "Dạ rồi, cho Dung hỏi các bạn sinh viên hiện tại mình có tham gia các thứ hạm động cộng đồng, bạn nào đang hiện tại đang tham gia trong bàn vận diện hạm động cộng đồng?",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 33,
+      "start": 198.98,
+      "end": 208.98,
+      "text": "Dạ rồi, Dung sẽ xem một cái trải nghiệm của Dung.",
+      "avg_logprob": -0.383,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 34,
+      "start": 208.98,
+      "end": 217.98,
+      "text": "Chúng là một dự án ở BNHR, bên Việt Nam Human Resource Association.",
+      "avg_logprob": -0.352,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 35,
+      "start": 217.98,
+      "end": 225.98,
+      "text": "Chúng là một dự án tên là SNF, trước đây nó tên là Gen Z Leader Direct.",
+      "avg_logprob": -0.352,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 36,
+      "start": 225.98,
+      "end": 230.98,
+      "text": "Trong năm nay, đổi chương trình thành SNF.",
+      "avg_logprob": -0.352,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 37,
+      "start": 230.98,
+      "end": 234.98,
+      "text": "Lý do rất đơn giản là bởi vì bây giờ CNMFA đã bắt thị trường.",
+      "avg_logprob": -0.352,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 38,
+      "start": 234.98,
+      "end": 237.22,
+      "text": "Sớm ổn định chương trình này mình sẽ đóng sinh hành thai",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 39,
+      "start": 237.22,
+      "end": 240.1,
+      "text": "nên không còn em nói là sẽ di đến The Program nữa.",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 40,
+      "start": 240.1,
+      "end": 241.1,
+      "text": "Rồi.",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 41,
+      "start": 241.1,
+      "end": 245.9,
+      "text": "Thì khi chúng tôi làm chương trình mà Guinnessar sẽ di đến The Program",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 42,
+      "start": 245.9,
+      "end": 247.82,
+      "text": "thì anh chị sau đây có một cái áp lực như thế này.",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 43,
+      "start": 247.82,
+      "end": 250.78,
+      "text": "Không biết là các bạn chung gì, không chung một cái áp lực hay không.",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 44,
+      "start": 250.78,
+      "end": 255.14,
+      "text": "Chương trình này là một chương trình phi lợi dụng",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 45,
+      "start": 255.14,
+      "end": 259.38,
+      "text": "cho nên sẽ không trả bất cứ một cái chi phí áp",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 46,
+      "start": 259.38,
+      "end": 261.66,
+      "text": "cho các bạn mà bỏ lên kia trong chương trình.",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 47,
+      "start": 261.66,
+      "end": 264.42,
+      "text": "Cho nên có một cái áp lực thuộc cho việc được tham gia",
+      "avg_logprob": -0.43,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 48,
+      "start": 264.42,
+      "end": 276.42,
+      "text": "Đó chính là việc mình là người đi lại, mình sẽ tuyển một đội, đầu tiên mình sẽ tuyển một đội volunteer bước vào cùng vận hạch với lại chương trình.",
+      "avg_logprob": -0.259,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 49,
+      "start": 276.42,
+      "end": 283.42,
+      "text": "Đặc biệt cái khâu vận hạch rất là mỏi, bởi vì phải đi xin bài chợ, rồi đi kêu đòi về chi huy,",
+      "avg_logprob": -0.259,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 50,
+      "start": 283.42,
+      "end": 289.42,
+      "text": "Sau đó phải set up, phòng học, phòng học, phòng học, set mặt tá lòng bình ở trong đó.",
+      "avg_logprob": -0.469,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 51,
+      "start": 289.42,
+      "end": 297.42,
+      "text": "Đây là cái bản gọi là cái bú đầu tiên trong nhóm Holland Thiền.",
+      "avg_logprob": -0.469,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 52,
+      "start": 297.42,
+      "end": 303.42,
+      "text": "Bởi vì trong vài tháng đầu tiên ở Phương Quỳnh, bắt đầu là các bạn cảm thấy là ok.",
+      "avg_logprob": -0.469,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 53,
+      "start": 303.42,
+      "end": 310.42,
+      "text": "Xong, challenge hoặc là trong mình thì nó quá nhiều, thì các bạn cứ ra vô lĩnh vực.",
+      "avg_logprob": -0.469,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 54,
+      "start": 310.42,
+      "end": 315.42,
+      "text": "Còn một cái búa nó nằm ở phía trên ở đó, chứ là ở thị trường trên này, phục viên SRA.",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 55,
+      "start": 315.42,
+      "end": 322.42,
+      "text": "Và có rất là nhiều thành viên chuyên môn được mời bởi Projected bước vô.",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 56,
+      "start": 322.42,
+      "end": 327.42,
+      "text": "Và thành viên chuyên môn thì rất đẹp.",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 57,
+      "start": 327.42,
+      "end": 333.42,
+      "text": "Trong đó toàn là SRAD ở trên top của thị trường từ Sanry, Mexico.",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 58,
+      "start": 333.42,
+      "end": 342.42,
+      "text": "Sau đó có chị Phượng Loan là nơi đạo của Vin Laver, chị Kim Anh.",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 59,
+      "start": 342.42,
+      "end": 347.42,
+      "text": "Nếu mọi người ở trong này ngày xa thì mình sẽ thấy toàn cây đá, cây đề ở trong đó.",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 60,
+      "start": 347.42,
+      "end": 350.42,
+      "text": "Tặng gọi là trên đèn nú.",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 61,
+      "start": 350.42,
+      "end": 354.42,
+      "text": "Thì nào nó men hết mớ hỗn đồng này?",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 62,
+      "start": 354.42,
+      "end": 357.42,
+      "text": "Bởi vì nó có lực hữu như thế này xa ra nè.",
+      "avg_logprob": -0.509,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 63,
+      "start": 357.42,
+      "end": 363.42,
+      "text": "là ban chuyên môn thì muốn làm rất nhiều, có rất nhiều ý tưởng.",
+      "avg_logprob": -0.429,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 64,
+      "start": 363.42,
+      "end": 371.42,
+      "text": "Mỗi người đi từ một cái view từ CNV, từ câu hồi, từ từ ứng dụng, hay là từ background, là LNLT.",
+      "avg_logprob": -0.429,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 65,
+      "start": 371.42,
+      "end": 376.42,
+      "text": "Mỗi người bây giờ có một cái view mà bắt đầu là rock các ý tưởng xuống.",
+      "avg_logprob": -0.429,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 66,
+      "start": 376.42,
+      "end": 382.89,
+      "text": "Mình là cái người mà đứng filter.",
+      "avg_logprob": -0.429,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 67,
+      "start": 382.89,
+      "end": 388.89,
+      "text": "và quan ngược lại là ở phía dưới thì họ cũng đang đi làm,",
+      "avg_logprob": -0.486,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 68,
+      "start": 388.89,
+      "end": 391.89,
+      "text": "có một nhóm các tình truyền viên gần như là họ đi làm,",
+      "avg_logprob": -0.486,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 69,
+      "start": 391.89,
+      "end": 395.89,
+      "text": "họ không có thời gian đâu để đi bởi cái mới,",
+      "avg_logprob": -0.486,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 70,
+      "start": 395.89,
+      "end": 398.89,
+      "text": "và cần một cái người phiêu tờ đứng dưới,",
+      "avg_logprob": -0.486,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 71,
+      "start": 398.89,
+      "end": 406.89,
+      "text": "để ông nói gì thì tôi không có trực tiếp thì là tôi chào bác tình một,",
+      "avg_logprob": -0.486,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 72,
+      "start": 406.89,
+      "end": 409.89,
+      "text": "cho nên mình là người đứng dưới bữa ở đây",
+      "avg_logprob": -0.67,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 73,
+      "start": 409.89,
+      "end": 412.89,
+      "text": "và không muốn cho mình được thương vị đặc biệt ở bên ngoài",
+      "avg_logprob": -0.67,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 74,
+      "start": 412.89,
+      "end": 416.89,
+      "text": "Mình cũng là người đi làm",
+      "avg_logprob": -0.67,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 75,
+      "start": 416.89,
+      "end": 421.89,
+      "text": "mình cũng đang làm trong cái vai trò là khép một phòng bày",
+      "avg_logprob": -0.67,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 76,
+      "start": 421.89,
+      "end": 424.89,
+      "text": "mà đôi ngày trên đầu của mình nó cũng tiêm tốt",
+      "avg_logprob": -0.67,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 77,
+      "start": 424.89,
+      "end": 428.89,
+      "text": "sau đó, ưu tôn thì mình sẽ phải học lại bằng ghi mô",
+      "avg_logprob": -0.67,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 78,
+      "start": 428.89,
+      "end": 431.89,
+      "text": "và sau đó, mỗi lần các bạn tiêm mô, tiêm mô gì đó",
+      "avg_logprob": -0.67,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 79,
+      "start": 431.89,
+      "end": 433.89,
+      "text": "mình sẽ phải brief, tổ tiến một cái ní tinh",
+      "avg_logprob": -0.67,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 80,
+      "start": 433.89,
+      "end": 436.59,
+      "text": "Mình có một cái meeting và quyết định cho đến phía dưới.",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 81,
+      "start": 436.59,
+      "end": 440.69,
+      "text": "Mình có feeling được một cái struggle đơn kỳ lớn.",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 82,
+      "start": 440.69,
+      "end": 445.09,
+      "text": "Đó chính là việc mà những thành viên làm ban chuyên môn",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 83,
+      "start": 445.09,
+      "end": 446.89,
+      "text": "thì không có nhảy xuống làm chỉ thích.",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 84,
+      "start": 446.89,
+      "end": 451.89,
+      "text": "Còn những thành viên ở phía dưới làm chỉ thích thì không có quá nhiều thứ",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 85,
+      "start": 451.89,
+      "end": 454.89,
+      "text": "bởi vì họ có công việc của họ.",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 86,
+      "start": 454.89,
+      "end": 455.49,
+      "text": "Đúng rồi.",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 87,
+      "start": 455.49,
+      "end": 458.09,
+      "text": "Thì đây là câu chuyện trên đề thiên vụ.",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 88,
+      "start": 458.09,
+      "end": 461.89,
+      "text": "Và sau đó khi mà mình manage cái dự án này",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 89,
+      "start": 461.89,
+      "end": 466.17,
+      "text": "bắt đầu có một cái principle mà mình muốn share với các anh chị",
+      "avg_logprob": -0.484,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 90,
+      "start": 466.17,
+      "end": 470.17,
+      "text": "để mà liên tới cái câu chuyện của các tiệm ở Phylloship và là leadership.",
+      "avg_logprob": -0.484,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 91,
+      "start": 470.17,
+      "end": 475.89,
+      "text": "Thì ở vai trò quay ngược lại, ở vai trò đổi lại bang vĩ mô",
+      "avg_logprob": -0.484,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 92,
+      "start": 475.89,
+      "end": 479.01,
+      "text": "mình đồng tay là một người không phải fellowship,",
+      "avg_logprob": -0.484,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 93,
+      "start": 479.01,
+      "end": 483.29,
+      "text": "mình leadership luôn, mình nói khẳng luôn cái expectation của các bạn.",
+      "avg_logprob": -0.484,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 94,
+      "start": 483.29,
+      "end": 487.29,
+      "text": "Và lực tiệm, cô em chỉ là được A, B, C.",
+      "avg_logprob": -0.484,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 95,
+      "start": 487.29,
+      "end": 492.21,
+      "text": "Và để tháng 7, tháng 8, tháng 9, thành công diễn ra là SESMAT",
+      "avg_logprob": -0.563,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 96,
+      "start": 492.21,
+      "end": 494.49,
+      "text": "thì bắt buộc chỉnh làm bạn.",
+      "avg_logprob": -0.563,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 97,
+      "start": 496.74,
+      "end": 499.54,
+      "text": "Thời điểm đó mình biết rằng là ok,",
+      "avg_logprob": -0.563,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 98,
+      "start": 499.54,
+      "end": 502.74,
+      "text": "có thể năng lực mình chưa bằng với lực lượng của 2021,",
+      "avg_logprob": -0.563,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 99,
+      "start": 502.74,
+      "end": 506.34,
+      "text": "có thể ở ngoài thì đi về những hoạt động xây dựng của họ rất lớn.",
+      "avg_logprob": -0.563,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 100,
+      "start": 506.34,
+      "end": 509.54,
+      "text": "Nhưng mà mình đang gắn nguyên một đối viện dưới phút",
+      "avg_logprob": -0.563,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 101,
+      "start": 509.54,
+      "end": 512.14,
+      "text": "thì mình phải làm những động tác để tính là",
+      "avg_logprob": -0.563,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 102,
+      "start": 512.14,
+      "end": 515.34,
+      "text": "mình phải PRO-TAC được cái đối viện của 2021.",
+      "avg_logprob": -0.563,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 103,
+      "start": 515.34,
+      "end": 523.34,
+      "text": "Các bạn có thể nhận thêm một mục tiêu để chương trình này để thương trình các em kết thúc hành động.",
+      "avg_logprob": -0.622,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 104,
+      "start": 523.34,
+      "end": 526.34,
+      "text": "Đây là chậm điện của chúng tôi.",
+      "avg_logprob": -0.622,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 105,
+      "start": 526.34,
+      "end": 534.34,
+      "text": "Còn đối với lại theo sĩ ở phía dưới, đối với các thành viên mà đi cùng với lại tiên, chị Văn ở phía dưới,",
+      "avg_logprob": -0.622,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 106,
+      "start": 534.34,
+      "end": 539.34,
+      "text": "thì mình đã làm một cách khác nữa, đó chứ không phải là đi ở sĩ.",
+      "avg_logprob": -0.622,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 107,
+      "start": 539.34,
+      "end": 544.34,
+      "text": "Mà thật ra trong năm này học một concept cũng khá là hay.",
+      "avg_logprob": -0.352,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 108,
+      "start": 544.34,
+      "end": 549.34,
+      "text": "Cho tôi hỏi ở đây mọi người định nghĩ như thế nào về vai trò của leadership.",
+      "avg_logprob": -0.352,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 109,
+      "start": 549.34,
+      "end": 555.32,
+      "text": "Ai có thể nghĩa vai trò của leadership?",
+      "avg_logprob": -0.352,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 110,
+      "start": 555.32,
+      "end": 563.25,
+      "text": "Dạ rồi, bản chất của leadership khi chúng ta vào một lớp của BASE nó chỉ có hai thứ nhé.",
+      "avg_logprob": -0.352,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 111,
+      "start": 563.25,
+      "end": 573.44,
+      "text": "Người leadership là những người làm được việc của những người khác không thể làm, có năng lực mình cao hơn.",
+      "avg_logprob": -0.244,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 112,
+      "start": 573.44,
+      "end": 578.44,
+      "text": "Và làm những công việc mà người khác không muốn làm.",
+      "avg_logprob": -0.244,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 113,
+      "start": 578.44,
+      "end": 586.44,
+      "text": "Tức nghĩa là đi vô trong lớp sắp cái bàn, như sáng nay sắp cái bàn hoặc là đặt cái bánh lên trên đĩa,",
+      "avg_logprob": -0.244,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 114,
+      "start": 586.44,
+      "end": 590.44,
+      "text": "rồi gương cái bánh lên trên bàn hoặc là sắp được cái trang.",
+      "avg_logprob": -0.244,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 115,
+      "start": 590.44,
+      "end": 594.44,
+      "text": "Nếu mình có thể làm được đến mức độ đó,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 116,
+      "start": 594.44,
+      "end": 596.44,
+      "text": "thì người mà Follow-Share của mình,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 117,
+      "start": 596.44,
+      "end": 598.44,
+      "text": "họ xem được như role model,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 118,
+      "start": 598.44,
+      "end": 600.44,
+      "text": "và họ start the training.",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 119,
+      "start": 601.44,
+      "end": 603.86,
+      "text": "Thật ra, bài trò leadership,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 120,
+      "start": 603.86,
+      "end": 605.86,
+      "text": "trên trading mà các bạn đang đọc,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 121,
+      "start": 605.86,
+      "end": 606.86,
+      "text": "hoặc là whatever,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 122,
+      "start": 606.86,
+      "end": 608.86,
+      "text": "các bạn thấy rất nhiều trading bên ngoài,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 123,
+      "start": 608.86,
+      "end": 609.86,
+      "text": "nhưng cuối cùng,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 124,
+      "start": 609.86,
+      "end": 610.86,
+      "text": "trading chỉ có 2 đòi việc,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 125,
+      "start": 610.86,
+      "end": 613.86,
+      "text": "làm được những việc mà người khác không thể làm,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 126,
+      "start": 613.86,
+      "end": 615.86,
+      "text": "tức nghĩa là năng lực của anh đang tăng lượng,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 127,
+      "start": 615.86,
+      "end": 618.86,
+      "text": "và làm được những việc người khác không muốn làm,",
+      "avg_logprob": -0.353,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 128,
+      "start": 618.86,
+      "end": 623.86,
+      "text": "tức nghĩa là sự sẵn sàng của anh còn cao hơn cầu độ của anh.",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 129,
+      "start": 623.86,
+      "end": 626.86,
+      "text": "Thì người ta sẽ dùng tay cho em thịt.",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 130,
+      "start": 626.86,
+      "end": 636.86,
+      "text": "Cho nên cuối cùng là của anh có trao đổi chung cũng nên kết lại thành một thông điệp.",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 131,
+      "start": 636.86,
+      "end": 642.86,
+      "text": "Trong quá trình mấy năm em đi làm cho nên bây giờ em kết lại một thông điệp cho câu điệp này.",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 132,
+      "start": 642.86,
+      "end": 649.18,
+      "text": "Bác sĩ thêm các chị.",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 133,
+      "start": 649.18,
+      "end": 652.72,
+      "text": "Đó chính là bì mùa.",
+      "avg_logprob": -0.358,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 134,
+      "start": 652.72,
+      "end": 666.38,
+      "text": "Nếu mà anh chị ở cái thể lượng thì hoàn toàn anh chị có thể răng, anh chị có thể lỏng, anh chị có thể khiên.",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 135,
+      "start": 666.38,
+      "end": 676.38,
+      "text": "Và không hẳn cái câu chuyện của leadership có nghĩa rằng là anh chị cao hơn về phần quy mô với lại người khác, anh chị không thể quản lý nó.",
+      "avg_logprob": -0.232,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 136,
+      "start": 676.38,
+      "end": 687.72,
+      "text": "Không hẳn cái câu chuyện của leadership là anh chị mặc dù không chi trả gì bất cứ thứ gì cho chính những người fellowship của đam thị mà họ không theo anh chị.",
+      "avg_logprob": -0.321,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 137,
+      "start": 687.72,
+      "end": 697.14,
+      "text": "Bởi vì rất là đơn giản trong những câu chuyện chúng ta, chúng ta cũng linh hoạt để mà có thể thu những viên đám quỷ đi theo của chúng ta.",
+      "avg_logprob": -0.321,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 138,
+      "start": 697.14,
+      "end": 710.14,
+      "text": "Và cái sự linh hoạt của chúng ta nó rất quan trọng ở mỗi cái tình huống chứ không phải tình huống nào cũng sẽ rắn, tình huống nào cũng sẽ lỏng và tình huống nào cũng sẽ hiểu.",
+      "avg_logprob": -0.333,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 139,
+      "start": 710.14,
+      "end": 720.26,
+      "text": "Và đây là một câu chuyện đầu tiên hãy chia cho chị để cho chị cái câu chuyện liên quan.",
+      "avg_logprob": -0.333,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 140,
+      "start": 720.26,
+      "end": 727.26,
+      "text": "Năm nay thì anh chị sẽ thấy thị trường chia ra là hai thứ rất khác biệt.",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 141,
+      "start": 727.26,
+      "end": 731.26,
+      "text": "Nó chia ra là hai cái...",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 142,
+      "start": 731.26,
+      "end": 733.49,
+      "text": "hai cái...",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 143,
+      "start": 733.49,
+      "end": 738.62,
+      "text": "gọi như là hai thứ rất khác biệt.",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 144,
+      "start": 738.62,
+      "end": 740.62,
+      "text": "Thì...",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 145,
+      "start": 740.62,
+      "end": 742.62,
+      "text": "Năm nay là lãi suất.",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 146,
+      "start": 742.62,
+      "end": 745.62,
+      "text": "Đầu năm nay thì lãi suất chưa thay đổi.",
+      "avg_logprob": -0.234,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 147,
+      "start": 745.62,
+      "end": 751.62,
+      "text": "Đến khoảng tầm tháng 3, tháng 4 bắt đầu lại sức trung địch tăng lên 2 con số.",
+      "avg_logprob": -0.386,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 148,
+      "start": 751.62,
+      "end": 759.03,
+      "text": "Thị trường bắt đầu cực kỳ khó khăn hơn trong các công việc tiền văn và kinh doanh.",
+      "avg_logprob": -0.386,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 149,
+      "start": 759.03,
+      "end": 764.03,
+      "text": "Nhưng quay ngược lại, trong ngành tác của em, chi năm 2 thấy được rồi.",
+      "avg_logprob": -0.386,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 150,
+      "start": 764.03,
+      "end": 768.19,
+      "text": "Một là đối với các sản phẩm nào mà đang đối,",
+      "avg_logprob": -0.386,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 151,
+      "start": 768.19,
+      "end": 776.19,
+      "text": "Các sản phẩm SAP và bằng DAO như của SAP hay là các sản phẩm như là Oracle,",
+      "avg_logprob": -0.459,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 152,
+      "start": 776.19,
+      "end": 780.19,
+      "text": "nó sẽ thử bắt đầu là SXS và lý do.",
+      "avg_logprob": -0.459,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 153,
+      "start": 780.19,
+      "end": 787.19,
+      "text": "Các sản phẩm DAO, sản phẩm còn phù hợp với mối cảnh thay đổi của thị trường.",
+      "avg_logprob": -0.459,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 154,
+      "start": 787.19,
+      "end": 793.19,
+      "text": "Và hai nữa là có 3 các Startup mới nổi, họ tích hợp AI trong hệ thống của họ,",
+      "avg_logprob": -0.459,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 155,
+      "start": 793.19,
+      "end": 797.87,
+      "text": "dẫn tới là các hệ thống lớn mất dần thịnh phẩm",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 156,
+      "start": 797.87,
+      "end": 802.23,
+      "text": "và đồng thời họ mất dần luôn cái unit salon",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 157,
+      "start": 802.23,
+      "end": 804.43,
+      "text": "trước đây họ là lựa thể đánh đánh họ.",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 158,
+      "start": 804.43,
+      "end": 806.63,
+      "text": "Và trong những nhóm ở trong thị trường",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 159,
+      "start": 806.63,
+      "end": 808.79,
+      "text": "thường là các công ty tác nhỏ như tụi em",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 160,
+      "start": 808.79,
+      "end": 812.74,
+      "text": "thì là no lại được, lại tăng dẫn 2 con số.",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 161,
+      "start": 812.74,
+      "end": 818.7,
+      "text": "Thì từ khoảng tháng 1 cho đến khoảng tháng 6",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 162,
+      "start": 818.7,
+      "end": 822.5,
+      "text": "là tụi em đứt bộ các điều sai",
+      "avg_logprob": -0.46,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 163,
+      "start": 822.5,
+      "end": 832.5,
+      "text": "Trước đây, deal size của tụi em cảnh tầm từ 5-6 trăm triệu, bây giờ đã có những deal size cảnh tầm 2-3 tỷ, thậm chí có deal size lớn hơn là 5 tỷ.",
+      "avg_logprob": -0.431,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 164,
+      "start": 832.5,
+      "end": 840.5,
+      "text": "Tất nhiên là các phong ty lớn, ví dụ như hiện tại mà Digibus đang làm cùng với Massa trong những gà nguồn xanh,",
+      "avg_logprob": -0.431,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 165,
+      "start": 840.5,
+      "end": 851.5,
+      "text": "họ muốn digitalize biên khách trình của khách hàng, hoặc là thậm chí E-Rex, họ cũng muốn là phân phối sản phẩm của họ trên nền tảng là Yadogia.",
+      "avg_logprob": -0.431,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 166,
+      "start": 851.5,
+      "end": 857.18,
+      "text": "thấy là bên chỗ bất động sản bây giờ họ không còn dựng vào trong cái lộn vũ mà tinh doanh của động sản nữa",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 167,
+      "start": 857.18,
+      "end": 858.78,
+      "text": "mà họ muốn là digital, đúng không?",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 168,
+      "start": 858.78,
+      "end": 863.9,
+      "text": "Là luôn toàn một cái hành trình của chuyên viên sale ở trên nền tảng Gia Lộ",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 169,
+      "start": 863.9,
+      "end": 869.26,
+      "text": "thì nó tạo ra một nức vô một tương trình lớn cho những công ty mà sao cho người em tăng trưởng",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 170,
+      "start": 869.26,
+      "end": 872.98,
+      "text": "bởi vì họ muốn có những cái công ty bước vào trong thị trường,",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 171,
+      "start": 872.98,
+      "end": 877.74,
+      "text": "làm cái câu chuyện đó chứ là thay lợi theo đúng cái bản chất của công ty,",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 172,
+      "start": 877.74,
+      "end": 881.26,
+      "text": "đúng cái hành trình sale, hành trình thách hàng của công ty.",
+      "avg_logprob": -0.389,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 173,
+      "start": 881.26,
+      "end": 884.66,
+      "text": "cho nên họ cần những công ty tác đứa ta phải khay lời những thông tin.",
+      "avg_logprob": -0.493,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 174,
+      "start": 884.66,
+      "end": 890.36,
+      "text": "Từ đầu năm cho đến tháng 6 bắt đầu, bọn em tiếp tục 2 con số cực kỳ lớn.",
+      "avg_logprob": -0.493,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 175,
+      "start": 890.36,
+      "end": 898.16,
+      "text": "Và bọn em tính doanh thu nhân viên của một bản nhân viên Eric Revenue,",
+      "avg_logprob": -0.493,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 176,
+      "start": 898.16,
+      "end": 904.96,
+      "text": "trước đây của tụi em là khoảng 3-700 triệu.",
+      "avg_logprob": -0.493,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 177,
+      "start": 904.96,
+      "end": 911.66,
+      "text": "Thì bây giờ nó lên tăng trưởng đến đội, nó lên tầm dịp cho đến 1.5.",
+      "avg_logprob": -0.524,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 178,
+      "start": 911.66,
+      "end": 918.58,
+      "text": "Một ạ, tức nghĩa rằng là trước đây mọi em cần những hoài hộ là 300 cho đến là 400",
+      "avg_logprob": -0.524,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 179,
+      "start": 918.58,
+      "end": 922.54,
+      "text": "chỉ tạo hết tỷ lượng cho các đăng, cho được hoài hộ.",
+      "avg_logprob": -0.524,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 180,
+      "start": 922.54,
+      "end": 926.22,
+      "text": "Thì bây giờ mọi em cần những định hộ luôn cái phần là",
+      "avg_logprob": -0.524,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 181,
+      "start": 926.22,
+      "end": 929.82,
+      "text": "nếu trường điện cho chi phí nhân viên, mọi em cần những định hộ luôn cái phần là",
+      "avg_logprob": -0.524,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 182,
+      "start": 929.82,
+      "end": 932.36,
+      "text": "mạng roi, trường cho pháp chi phí nhân viên.",
+      "avg_logprob": -0.524,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 183,
+      "start": 932.36,
+      "end": 938.36,
+      "text": "Nó đặt ra một bài toán rất lớn, tức là ông CEO nhà em,",
+      "avg_logprob": -0.308,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 184,
+      "start": 938.36,
+      "end": 942.36,
+      "text": "nó giống như thế kiểu là ngày xưa mình còn nghèo đó,",
+      "avg_logprob": -0.308,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 185,
+      "start": 942.36,
+      "end": 945.36,
+      "text": "cho nên mình sẽ trao đợi với các bạn,",
+      "avg_logprob": -0.308,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 186,
+      "start": 945.36,
+      "end": 948.36,
+      "text": "mình đi làm việc với các bạn nhân viên,",
+      "avg_logprob": -0.308,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 187,
+      "start": 948.36,
+      "end": 953.36,
+      "text": "mình gọi như là mình tiếp xúc rất gần gũi,",
+      "avg_logprob": -0.308,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 188,
+      "start": 953.36,
+      "end": 961.64,
+      "text": "lúc đó việc dự án gần như là họ quán xuyên,",
+      "avg_logprob": -0.308,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 189,
+      "start": 961.64,
+      "end": 963.24,
+      "text": "bạn đấu án sự thật.",
+      "avg_logprob": -0.443,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 190,
+      "start": 963.24,
+      "end": 968.44,
+      "text": "Nhưng bắt đầu khi đi dẫn đất bồ về dân số lên,",
+      "avg_logprob": -0.443,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 191,
+      "start": 968.44,
+      "end": 970.84,
+      "text": "thì bắt đầu tự nhiên nhiều hơn.",
+      "avg_logprob": -0.443,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 192,
+      "start": 970.84,
+      "end": 973.54,
+      "text": "Rồi bắt đầu ra nhiều hơn nhiều hơn.",
+      "avg_logprob": -0.443,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 193,
+      "start": 973.54,
+      "end": 977.63,
+      "text": "Lúc đó lại ra nhiều hơn là lúc chưa giàu.",
+      "avg_logprob": -0.443,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 194,
+      "start": 977.63,
+      "end": 980.33,
+      "text": "Lúc đó lại ra nhiều hơn là lúc chưa giàu.",
+      "avg_logprob": -0.443,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 195,
+      "start": 980.33,
+      "end": 984.53,
+      "text": "Lúc đó lại câu chuyện là nó rất đơn giản của mọi người,",
+      "avg_logprob": -0.443,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 196,
+      "start": 984.53,
+      "end": 985.93,
+      "text": "đó chính là khi người ta giàu hơn,",
+      "avg_logprob": -0.443,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 197,
+      "start": 985.93,
+      "end": 988.33,
+      "text": "xong rồi sau đó thả hàng.",
+      "avg_logprob": -0.443,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 198,
+      "start": 988.33,
+      "end": 992.01,
+      "text": "Khoảng tầm đến 3-4, bắt đầu em kiến nhiều các chiêu size lớn,",
+      "avg_logprob": -0.487,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 199,
+      "start": 992.01,
+      "end": 996.25,
+      "text": "bắt đầu khách hàng vô chửi, nói hỏi của sao không thu tiên,",
+      "avg_logprob": -0.487,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 200,
+      "start": 996.25,
+      "end": 1001.77,
+      "text": "rồi là thấy động vụ của em, believer rất trong những feature mình đang muốn,",
+      "avg_logprob": -0.487,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 201,
+      "start": 1001.77,
+      "end": 1004.89,
+      "text": "rồi là không chỉ khách hàng chửi,",
+      "avg_logprob": -0.487,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 202,
+      "start": 1004.89,
+      "end": 1008.73,
+      "text": "mà trong công việc ông CEO muốn nhân cái kênh này bắt luôn,",
+      "avg_logprob": -0.487,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 203,
+      "start": 1008.73,
+      "end": 1013.13,
+      "text": "đó chính là kêu marketing, đổ tiền vô thêm cho tội phòng marketing,",
+      "avg_logprob": -0.487,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 204,
+      "start": 1013.13,
+      "end": 1016.73,
+      "text": "tức là chạy link về thì đổi PD quá lãi luôn,",
+      "avg_logprob": -0.462,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 205,
+      "start": 1016.73,
+      "end": 1019.63,
+      "text": "cũng kiểu là số lượng link về tức kỳ nhiều.",
+      "avg_logprob": -0.462,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 206,
+      "start": 1019.63,
+      "end": 1023.63,
+      "text": "Bởi vì các cái công ty họ đang mua gia vào các cái phần mềm mà Thaylor",
+      "avg_logprob": -0.462,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 207,
+      "start": 1023.63,
+      "end": 1028.63,
+      "text": "bắt đầu đổ về tức kỳ nhiều thì bắt đầu đổi PD quá lãi.",
+      "avg_logprob": -0.462,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 208,
+      "start": 1028.63,
+      "end": 1034.92,
+      "text": "Và CEO mới phone cho em lúc đó em đang làm ở...",
+      "avg_logprob": -0.462,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 209,
+      "start": 1034.92,
+      "end": 1038.92,
+      "text": "nói chung là em vẫn còn ghi đảm thuê, còn ghi đảm thuê cho nhìn.",
+      "avg_logprob": -0.462,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 210,
+      "start": 1038.92,
+      "end": 1044.92,
+      "text": "Xong rồi là CEO bắt máy gọi lên trên, em chỉ bắt đầu là em chỉ bỏ một ít tiền,",
+      "avg_logprob": -0.528,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 211,
+      "start": 1044.92,
+      "end": 1047.92,
+      "text": "thì em không nghĩ quen game này chứ.",
+      "avg_logprob": -0.528,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 212,
+      "start": 1047.92,
+      "end": 1051.92,
+      "text": "Nhưng mà thằng đó rất liền, thằng đó chấp dựng cho đến bây giờ là 5 năm nữa.",
+      "avg_logprob": -0.528,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 213,
+      "start": 1051.92,
+      "end": 1056.92,
+      "text": "Thì lại bắt máy nói rằng là thầy tâm anh Trung Quốc vô.",
+      "avg_logprob": -0.528,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 214,
+      "start": 1056.92,
+      "end": 1061.92,
+      "text": "Thế bây giờ mình có thể về chung đổ với em được cái thầm.",
+      "avg_logprob": -0.528,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 215,
+      "start": 1061.92,
+      "end": 1066.92,
+      "text": "Lúc đầu mình đang thấy vụ đang thăm chữ 4, tình thường thị tâm đang thăm chữ 4.",
+      "avg_logprob": -0.528,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 216,
+      "start": 1066.92,
+      "end": 1072.92,
+      "text": "Tại sao nó cứ lại tầm lận là bây giờ nó có thể thêm cái ông và cái chuyên nghiệp vô.",
+      "avg_logprob": -0.396,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 217,
+      "start": 1072.92,
+      "end": 1083.92,
+      "text": "Thì mình cũng không nghĩ các vấn đề cho đến khi một ngày vô họp với ông CEO, PD, PA thì mình phát hiện ra vấn đề.",
+      "avg_logprob": -0.396,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 218,
+      "start": 1083.92,
+      "end": 1091.92,
+      "text": "Đó chính là CEO họ quá tự tin với lại hiện đích hợp trước đây, quá tự tin với lại cái chuyên môn trước đây.",
+      "avg_logprob": -0.396,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 219,
+      "start": 1091.92,
+      "end": 1098.92,
+      "text": "Cho nên ngồi trong phòng họp đó làm một câu chuyện là chửi hết.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 220,
+      "start": 1098.92,
+      "end": 1101.92,
+      "text": "Chửi từ ông PA, tại sao chạy đến?",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 221,
+      "start": 1101.92,
+      "end": 1106.92,
+      "text": "Chửi đến ông PA, tại sao lại để thách hàng chờ?",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 222,
+      "start": 1106.92,
+      "end": 1114.92,
+      "text": "Chửi đến marketing, tại sao em không cố thu chi phí mà chạy từ 500 xuống 400,",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 223,
+      "start": 1114.92,
+      "end": 1120.92,
+      "text": "trong khi trước đó đã chạy khoảng khoảng 500, bây giờ bạn là cố thu xuống khoảng 500.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 224,
+      "start": 1120.92,
+      "end": 1140.92,
+      "text": "Chúng ta tham gia, bạn thấy một vấn đề đó là nội dung để chúng ta bị bạn CEO không bao giờ làm câu chuyện là bạn muốn nhận xa, bạn không bao giờ làm câu chuyện là bạn tự so với chúng ta.",
+      "avg_logprob": -0.536,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 225,
+      "start": 1140.92,
+      "end": 1151.37,
+      "text": "Và cái ngày đầu tiên mà em bảo hỏi, ngày đầu tiên mà em bảo hỏi, em ngồi hỏi, không nói nữa.",
+      "avg_logprob": -0.485,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 226,
+      "start": 1151.37,
+      "end": 1159.37,
+      "text": "Đến cái thủy số 3, em mới có chế hoạch một hành động đầu tiên, đó chính là là biểu đi về xin lỗi của các bạn.",
+      "avg_logprob": -0.485,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 227,
+      "start": 1159.37,
+      "end": 1169.37,
+      "text": "Chỗ này cũng bị ăn sai, và những giai đình mà chúng ta có thể làm nhau với xưa.",
+      "avg_logprob": -0.485,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 228,
+      "start": 1169.37,
+      "end": 1172.37,
+      "text": "Các bạn tự nêu ý kiến hả?",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 229,
+      "start": 1172.37,
+      "end": 1177.88,
+      "text": "Lúc đó bạn CEO chuyển hút là bạn CEO mỗi lần thứ.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 230,
+      "start": 1177.88,
+      "end": 1183.49,
+      "text": "Nhưng cho đến cuộc ý mà họ thứ ba gì thì em quan sát được,",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 231,
+      "start": 1183.49,
+      "end": 1185.49,
+      "text": "bạn CEO bắt đầu nhận sai.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 232,
+      "start": 1185.49,
+      "end": 1190.49,
+      "text": "Và đến cuộc họp thứ mươi là nhân viên bắt đầu nhận sai.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 233,
+      "start": 1190.49,
+      "end": 1195.49,
+      "text": "Em sai chỗ này, em sai chỗ này, chỗ này em chăm sóc khách hàng chứ không?",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 234,
+      "start": 1195.49,
+      "end": 1198.49,
+      "text": "Theo em nên làm như vậy, theo em nên giải thiện.",
+      "avg_logprob": -0.373,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 235,
+      "start": 1198.49,
+      "end": 1204.49,
+      "text": "Và em thấy một cái tính thuyền tự kỳ thay đổi trong phòng Moment Management.",
+      "avg_logprob": -0.541,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 236,
+      "start": 1204.49,
+      "end": 1208.49,
+      "text": "Mặc dù bọn em đặt phòng Moment Management ở phòng War Room,",
+      "avg_logprob": -0.541,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 237,
+      "start": 1208.49,
+      "end": 1212.49,
+      "text": "là dù có thể hoàn toàn cảnh với nhau rồi chữ với xe ra thứ gì hết,",
+      "avg_logprob": -0.541,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 238,
+      "start": 1212.49,
+      "end": 1218.49,
+      "text": "để mà em bảo em để tiêu lực dân số của bạn thế.",
+      "avg_logprob": -0.541,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 239,
+      "start": 1218.49,
+      "end": 1222.49,
+      "text": "Thì bắt đầu đến một bộ ký hoạch thứ 10, bắt đầu em thấy thế.",
+      "avg_logprob": -0.541,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 240,
+      "start": 1222.49,
+      "end": 1230.49,
+      "text": "Và em thấy một cái principle rất là, nó rất là cố hực cho chúng ta.",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 241,
+      "start": 1230.49,
+      "end": 1244.15,
+      "text": "Và chúng bắt đầu chúng thấy một cái vấn đề rất là cố hực cho chúng ta.",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 242,
+      "start": 1244.15,
+      "end": 1251.15,
+      "text": "Câu này là bạn CEO tự đứng lên ngay trong cái rức trách riêng của em và bạn CEO luôn.",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 243,
+      "start": 1251.15,
+      "end": 1255.15,
+      "text": "Có một cái quy tắc là chiếc cửa sổ và chiếc đường.",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 244,
+      "start": 1255.15,
+      "end": 1260.15,
+      "text": "Có nghĩa là khi mà chúng ta thành công, khi mà chúng ta phụng lợi,",
+      "avg_logprob": -0.208,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 245,
+      "start": 1260.15,
+      "end": 1262.65,
+      "text": "Thì chúng ta thường hay nhìn vô những gương,",
+      "avg_logprob": -0.294,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 246,
+      "start": 1262.65,
+      "end": 1268.65,
+      "text": "Ồ, thằng nào đẹp trai ở trong gương bà đã tạo ra rất nhiều thành công trong gương lai.",
+      "avg_logprob": -0.294,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 247,
+      "start": 1268.65,
+      "end": 1273.15,
+      "text": "Và nhìn khi thấp bẩy thì nhìn qua chiếc cửa sổ nó rất đơn giản thôi.",
+      "avg_logprob": -0.294,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 248,
+      "start": 1273.15,
+      "end": 1279.65,
+      "text": "Là chữ từ người A tới A, chữ từ người B sang người D sang người E.",
+      "avg_logprob": -0.294,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 249,
+      "start": 1279.65,
+      "end": 1283.15,
+      "text": "Tao không sai, mày sai.",
+      "avg_logprob": -0.294,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 250,
+      "start": 1283.15,
+      "end": 1288.15,
+      "text": "Đó là cái nguyên tắc rất bình thường của chúng ta, nhưng sai rồi.",
+      "avg_logprob": -0.294,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 251,
+      "start": 1288.15,
+      "end": 1292.97,
+      "text": "Xài ra tất cả, gần như đó là cái thói quen của chúng ta.",
+      "avg_logprob": -0.318,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 252,
+      "start": 1292.97,
+      "end": 1296.97,
+      "text": "Em xin lấy lại câu của dream calling đó.",
+      "avg_logprob": -0.318,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 253,
+      "start": 1296.97,
+      "end": 1304.23,
+      "text": "Là khi mà chúng ta thất bại thì chúng ta sẽ cần phải nhìn vào chiếc gương xem",
+      "avg_logprob": -0.318,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 254,
+      "start": 1304.23,
+      "end": 1307.23,
+      "text": "thứ gì chúng ta đã sai trên hành trình này,",
+      "avg_logprob": -0.318,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 255,
+      "start": 1307.23,
+      "end": 1310.23,
+      "text": "điều gì chúng ta chưa thực hiện được trên hành trình này,",
+      "avg_logprob": -0.318,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 256,
+      "start": 1310.23,
+      "end": 1313.23,
+      "text": "điều gì dẫn tới cái biệt đội ngũ của chúng ta này,",
+      "avg_logprob": -0.318,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 257,
+      "start": 1313.23,
+      "end": 1316.23,
+      "text": "không thể thực hiện được chiến lược của tiêu.",
+      "avg_logprob": -0.318,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 258,
+      "start": 1316.23,
+      "end": 1325.23,
+      "text": "và điều gì dẫn tới việc khách hàng quay ngược lại trong khi chúng ta đang tăng trưởng của khách hàng quay ngược lại trong khi chúng ta.",
+      "avg_logprob": -0.213,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 259,
+      "start": 1325.23,
+      "end": 1336.32,
+      "text": "Còn khi chúng ta thành công thì chúng ta phải nhìn ra chiếc cửa sổ để chúng ta biết là ông nào giúp cho chúng ta thành công, khách hàng nào tới thì lại chúng ta.",
+      "avg_logprob": -0.213,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 260,
+      "start": 1336.32,
+      "end": 1342.92,
+      "text": "khách hàng nào tới chúng ta vì họ cần giá trị gì từ phiếu của chúng ta",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 261,
+      "start": 1342.92,
+      "end": 1347.42,
+      "text": "và người nào trên hành trình này đã đồng hành với chúng ta",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 262,
+      "start": 1347.42,
+      "end": 1352.12,
+      "text": "chẳng còn 5 năm vừa rồi, chẳng còn 4 năm vừa rồi, chẳng còn 3 năm vừa rồi, chẳng còn 1 năm,",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 263,
+      "start": 1352.12,
+      "end": 1355.12,
+      "text": "1, 2 năm vừa rồi, thậm chí chẳng còn 6 tháng vừa rồi",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 264,
+      "start": 1355.12,
+      "end": 1358.12,
+      "text": "để giúp cho chúng ta đem nguyên một dạng số đó.",
+      "avg_logprob": -0.305,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 265,
+      "start": 1358.12,
+      "end": 1364.7,
+      "text": "Thì đây là câu kết lại cho câu chuyện thứ hai của chúng",
+      "avg_logprob": -0.386,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 266,
+      "start": 1364.7,
+      "end": 1368.7,
+      "text": "về quy tắc triệt tựa sổ và chiến lược.",
+      "avg_logprob": -0.386,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 267,
+      "start": 1368.7,
+      "end": 1375.7,
+      "text": "Và please, ở mỗi cái moment, mỗi cái context, mỗi cái thời đi mà mọi người được nhìn được là",
+      "avg_logprob": -0.386,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 268,
+      "start": 1375.7,
+      "end": 1381.53,
+      "text": "Jim Bowling, người viết cuốn sách là từ tốt đến vị giải.",
+      "avg_logprob": -0.386,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 269,
+      "start": 1381.53,
+      "end": 1392.53,
+      "text": "Và sau khi chúng đọc cuốn sách liên quan đến principle của Windows với lại là mirror,",
+      "avg_logprob": -0.463,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 270,
+      "start": 1392.53,
+      "end": 1397.53,
+      "text": "ví dụ group ra được, cái cầu này là cầu tâm đắc tới đó cho đến bây giờ.",
+      "avg_logprob": -0.463,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 271,
+      "start": 1397.53,
+      "end": 1404.53,
+      "text": "Và đây là một cái game Việt Nam mà trong xuyên suốt cái hành trình mà mình làm ở đây,",
+      "avg_logprob": -0.463,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 272,
+      "start": 1404.53,
+      "end": 1410.53,
+      "text": "thì mình cảm giác dũng cảm để mình drop cái tôi của mình xuống.",
+      "avg_logprob": -0.463,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 273,
+      "start": 1410.53,
+      "end": 1413.53,
+      "text": "Trong bất cứ cuộc họp.",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 274,
+      "start": 1413.53,
+      "end": 1415.53,
+      "text": "Và nó liên tới câu chuyện của Biên Qua Tờ.",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 275,
+      "start": 1415.53,
+      "end": 1418.53,
+      "text": "Biên Qua Tờ chảy từ căn xuống thấp.",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 276,
+      "start": 1418.53,
+      "end": 1422.53,
+      "text": "Khi chúng ta ở dưới thấp rồi thì không còn ai chạy cho chúng ta.",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 277,
+      "start": 1422.53,
+      "end": 1425.53,
+      "text": "Người ta chỉ chạy cao, chúng ta chạy thấp.",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 278,
+      "start": 1425.53,
+      "end": 1429.53,
+      "text": "Cho nên khi chúng ta đã chạy xuống thấp, chúng ta đã nói chúng ta sai rồi ai,",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 279,
+      "start": 1429.53,
+      "end": 1432.53,
+      "text": "ông nào vô nhảy vô đâu, ông nào vô nhảy vô chạy cho chúng ta.",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 280,
+      "start": 1432.53,
+      "end": 1436.53,
+      "text": "Và lúc đó, power của chúng ta đã thực sự gọi sai.",
+      "avg_logprob": -0.292,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 281,
+      "start": 1436.53,
+      "end": 1443.53,
+      "text": "Lúc đó chúng ta nói một insight tiếp theo mà Nguyên không phải lặng nghe chúng ta nói,",
+      "avg_logprob": -0.523,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 282,
+      "start": 1443.53,
+      "end": 1447.53,
+      "text": "thì đó là lúc đó chúng ta, cái moment của chúng ta là yêu.",
+      "avg_logprob": -0.523,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 283,
+      "start": 1447.53,
+      "end": 1452.82,
+      "text": "Thì đây là giải thiện của em trong những hành trình mà em làm quản lý,",
+      "avg_logprob": -0.523,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 284,
+      "start": 1452.82,
+      "end": 1455.82,
+      "text": "là lâu xích, để giải xích, để giải xích.",
+      "avg_logprob": -0.523,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 285,
+      "start": 1457.82,
+      "end": 1472.92,
+      "text": "Một người có một con nhắc trên,",
+      "avg_logprob": -0.523,
+      "no_speech_prob": 0.0
+    },
+    {
+      "id": 286,
+      "start": 1472.92,
+      "end": 1502.9,
+      "text": "Cảm ơn các bạn đã theo dõi và hẹn gặp lại.",
+      "avg_logprob": -0.341,
+      "no_speech_prob": 0.0
+    }
+  ]
+}

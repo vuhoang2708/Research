@@ -1,0 +1,19 @@
+{
+  "file_name": "REC_261128_104404.m4a",
+  "model": "large-v3-turbo",
+  "duration_seconds": 602.13,
+  "duration_formatted": "10:02",
+  "processing_time_seconds": 19.56,
+  "total_segments": 1,
+  "sha256": "14ddb7a47a688a3da0b054d2c5035d6e21548f30f0671cffcdee00f8a4f7ee0d",
+  "segments": [
+    {
+      "id": 1,
+      "start": 0.0,
+      "end": 6.0,
+      "text": "Hãy subscribe cho kênh lalaschool Để không bỏ lỡ những video hấp dẫn.",
+      "avg_logprob": -0.502,
+      "no_speech_prob": 0.0
+    }
+  ]
+}
