@@ -1,0 +1,317 @@
+[00:01 -> 00:06] Dạ rồi, xin chào các bạn. Xin chào tất cả các anh chị.
+[00:06 -> 00:39] Dạ rồi, tiếp nối phần chia sẻ rất thú vị của cô Lan Anh thì thật ra để đi hành trình của Trung, hay nói về hành trình của Trung một xíu.
+[00:39 -> 00:44] Chắc sẽ thực dụng một xíu, chứ đừng dùng một bài.
+[00:44 -> 00:51] Thật ra, với góc nhìn thực dụng, có một quan điểm rất là rõ như vầy:
+[00:51 -> 00:58] Đó là phải trải qua nhiều thất bại và đau khổ,
+[00:58 -> 01:01] thì mình mới phát triển được nghề của mình,
+[01:01 -> 01:03] chứ không có một bước nhảy lớn ngay được.
+[01:03 -> 01:14] Bởi vì nếu đau khổ và thất bại không tới sớm thì khi thành công sớm sẽ rất dễ vấp ngã.
+[01:14 -> 01:28] Trong trải nghiệm của Trung, trong quá trình Trung đi làm, Trung nhảy rất nhiều đơn vị ở các ngành khác nhau.
+[01:28 -> 01:35] Vừa rồi ngồi với chị Yến, khám phá ra là trước đây cũng làm chung mảng với chị Yến, trước đây cũng làm bên thương mại.
+[01:35 -> 01:45] Thì xong sau đó từ ngành FMCG mình cứ nhảy qua ngành Tech, từ ngành Tech xong rồi nhảy qua bảo hiểm, từ bảo hiểm nhảy qua bất động sản.
+[01:45 -> 01:53] Cho nên bắt đầu know-how và trải nghiệm của mình ở các ngành khá là đa dạng
+[01:53 -> 01:58] và nó cho mình một background mà Trung nghĩ là Trung rất tự tin
+[01:58 -> 02:02] trong việc sau này mình xây dựng chính sách.
+[02:02 -> 02:06] Và khi mà mình đi trực tiếp, mình trao đổi với khách hàng,
+[02:06 -> 02:09] họ cũng rất bất ngờ: tại sao ông hiểu được câu chuyện của tụi tui,
+[02:09 -> 02:11] của những người làm trong ngành FMCG?
+[02:11 -> 02:13] Vậy anh sẽ xây dựng hệ thống như thế nào?
+[02:13 -> 02:15] Tại sao ông lại hiểu được hết,
+[02:15 -> 02:19] duy trì vận hành chung, cách triển khai sản phẩm trong ngành FMCG như thế nào?
+[02:19 -> 02:21] Rồi làm thế nào?
+[02:21 -> 02:24] Với cái trải nghiệm của một người như ông
+[02:24 -> 02:29] lại hiểu những bài toán mà dân bất động sản cho là rất vĩ mô.
+[02:29 -> 02:32] Dạ rồi,
+[02:32 -> 02:36] em sẽ nói chắc là không đợi slide đâu.
+[02:36 -> 02:39] Phần trình bày không đợi slide, khi nào cần chuyển slide thì em báo.
+[02:39 -> 02:47] Thì hôm nay em đi đến 2 câu chuyện mà em tạm gọi là nó rất nhỏ trong đội của em.
+[02:47 -> 02:54] Và trong những năm gần đây của em, để link tới phần chia sẻ lý thuyết của cô Lan Anh,
+[02:54 -> 02:59] cái góc nhìn đầu tiên đó chính là góc nhìn... ở đây cho em hỏi trước là
+[02:59 -> 03:03] ở đây thành viên nào là sinh viên ạ?
+[03:03 -> 03:05] Các bạn là sinh viên.
+[03:05 -> 03:18] Dạ rồi, cho Trung hỏi các bạn sinh viên hiện tại mình có tham gia các hoạt động cộng đồng không, bạn nào hiện tại đang tham gia trong ban vận hành hoạt động cộng đồng?
+[03:18 -> 03:28] Dạ rồi, Trung sẽ chia sẻ một cái trải nghiệm của Trung.
+[03:28 -> 03:37] Trung làm một dự án ở VNHR, bên Vietnam Human Resources Association.
+[03:37 -> 03:45] Trung làm một dự án tên là SNF, trước đây nó tên là Gen Z Leader Direct.
+[03:45 -> 03:50] Trong năm nay, đổi chương trình thành SNF.
+[03:50 -> 03:54] Lý do rất đơn giản là bởi vì bây giờ Gen Alpha đã sắp vào thị trường.
+[03:54 -> 03:57] Sớm muộn gì chương trình này mình cũng sẽ đón thế hệ mới
+[03:57 -> 04:00] nên không còn nói là Gen Z Leader Program nữa.
+[04:00 -> 04:01] Rồi.
+[04:01 -> 04:05] Thì khi chúng tôi làm chương trình Gen Z Leader Program này,
+[04:05 -> 04:07] thì anh chị sẽ thấy có một cái áp lực như thế này.
+[04:07 -> 04:10] Không biết là các bạn ở đây có chung một cái áp lực hay không.
+[04:10 -> 04:15] Chương trình này là một chương trình phi lợi nhuận
+[04:15 -> 04:19] cho nên sẽ không trả bất cứ một cái chi phí nào
+[04:19 -> 04:21] cho các bạn volunteer trong chương trình.
+[04:21 -> 04:24] Cho nên có một cái áp lực rất lớn cho việc giữ chân người tham gia.
+[04:24 -> 04:36] Đó chính là việc mình là người đi lead, mình sẽ tuyển một đội, đầu tiên mình sẽ tuyển một đội volunteer bước vào cùng vận hành với lại chương trình.
+[04:36 -> 04:43] Đặc biệt cái khâu vận hành rất là mệt mỏi, bởi vì phải đi xin tài trợ, rồi đi kêu gọi về chi phí.
+[04:43 -> 04:49] Sau đó phải set up phòng học, điều phối đủ thứ việc, làm tá lả âm binh ở trong đó.
+[04:49 -> 04:57] Đây là cái phần gọi là cái búa đầu tiên trong nhóm volunteer.
+[04:57 -> 05:03] Bởi vì trong vài tháng đầu tiên khi vào chương trình, bắt đầu là các bạn cảm thấy là ok.
+[05:03 -> 05:10] Xong, challenge hoặc là công việc thì nó quá nhiều, thì các bạn cứ ra vô liên tục.
+[05:10 -> 05:15] Còn một cái búa nó nằm ở phía trên nữa, đó chính là ở phía trên này, thuộc bên HR.
+[05:15 -> 05:22] Và có rất là nhiều thành viên chuyên môn được mời bởi Project Head bước vô.
+[05:22 -> 05:27] Và thành viên chuyên môn thì rất đỉnh.
+[05:27 -> 05:33] Trong đó toàn là HRD ở trên top của thị trường từ Suntory PepsiCo.
+[05:33 -> 05:42] Sau đó có chị Phượng Loan là lãnh đạo của Unilever, chị Kim Anh...
+[05:42 -> 05:47] Nếu mọi người ở trong ngành nhân sự thì mình sẽ thấy toàn cây đa, cây đề ở trong đó.
+[05:47 -> 05:50] Tạm gọi là trên đe dưới búa.
+[05:50 -> 05:54] Thì làm sao để mình manage hết mớ hỗn độn này?
+[05:54 -> 05:57] Bởi vì nó có tình huống như thế này xảy ra nè:
+[05:57 -> 06:03] là ban chuyên môn thì muốn làm rất nhiều, có rất nhiều ý tưởng.
+[06:03 -> 06:11] Mỗi người đi từ một cái view: từ C&B, từ Culture, từ Tuyển dụng, hay là từ background là L&D.
+[06:11 -> 06:16] Mỗi người bây giờ có một cái view mà bắt đầu là drop các ý tưởng xuống.
+[06:16 -> 06:22] Mình là cái người mà đứng filter,
+[06:22 -> 06:28] và quay ngược lại là ở phía dưới thì họ cũng đang đi làm,
+[06:28 -> 06:31] có một nhóm các tình nguyện viên gần như là họ đi làm,
+[06:31 -> 06:35] họ không có thời gian đâu để đi theo cái mới,
+[06:35 -> 06:38] và cần một cái người filter đứng ở dưới,
+[06:38 -> 06:46] để ở trên nói gì thì không có đẩy trực tiếp xuống cho các bạn tình nguyện viên,
+[06:46 -> 06:49] cho nên mình là người đứng giữa ở đây,
+[06:49 -> 06:52] và huống chi mình cũng có cương vị công việc ở bên ngoài.
+[06:52 -> 06:56] Mình cũng là người đi làm,
+[06:56 -> 07:01] mình cũng đang làm trong cái vai trò là Head một phòng ban,
+[07:01 -> 07:04] mà tối ngày trên đầu của mình việc nó cũng ngập đầu.
+[07:04 -> 07:08] Sau đó, cuối tuần thì mình sẽ phải họp lại ban chuyên môn,
+[07:08 -> 07:11] và sau đó, mỗi lần ban chuyên môn nói cái gì đó,
+[07:11 -> 07:13] mình sẽ phải brief, tổ chức một cái meeting.
+[07:13 -> 07:16] Mình có một cái meeting và truyền đạt lại cho phía dưới.
+[07:16 -> 07:20] Mình feeling được một cái struggle cực kỳ lớn.
+[07:20 -> 07:25] Đó chính là việc mà những thành viên làm ban chuyên môn
+[07:25 -> 07:26] thì không có nhảy xuống làm chi tiết.
+[07:26 -> 07:31] Còn những thành viên ở phía dưới làm chi tiết thì không thể làm quá nhiều thứ
+[07:31 -> 07:34] bởi vì họ có công việc của họ.
+[07:34 -> 07:35] Đúng rồi.
+[07:35 -> 07:38] Thì đây là câu chuyện trên đe dưới búa.
+[07:38 -> 07:41] Và sau đó khi mà mình manage cái dự án này,
+[07:41 -> 07:46] bắt đầu có một cái principle mà mình muốn share với các anh chị
+[07:46 -> 07:50] để mà link tới cái câu chuyện của khái niệm Followership và Leadership.
+[07:50 -> 07:55] Thì quay ngược lại, ở vai trò đối với ban chuyên môn,
+[07:55 -> 07:59] mình đóng vai là một người không phải followership,
+[07:59 -> 08:03] mình leadership luôn, mình nói thẳng luôn cái expectation với các bạn.
+[08:03 -> 08:07] Và nguồn lực tụi em chỉ làm được A, B, C.
+[08:07 -> 08:12] Và để tháng 7, tháng 8, tháng 9 thành công diễn ra sự kiện Summit,
+[08:12 -> 08:14] thì bắt buộc chỉ làm được chừng đó thôi.
+[08:16 -> 08:19] Thời điểm đó mình biết rằng là ok,
+[08:19 -> 08:22] có thể năng lực mình chưa bằng với lực lượng của các anh chị ở trên,
+[08:22 -> 08:26] có thể ở ngoài thì quy mô và những hoạt động xây dựng của họ rất lớn.
+[08:26 -> 08:29] Nhưng mà mình đang gánh nguyên một đội vận hành phía dưới,
+[08:29 -> 08:32] thì mình phải làm những động tác cốt lõi đó chính là
+[08:32 -> 08:35] mình phải protect được cái đội ngũ của mình.
+[08:35 -> 08:43] Các bạn có thể nhận thêm một mục tiêu, để chương trình này của tụi em kết thúc thành công.
+[08:43 -> 08:46] Đây là trải nghiệm của Trung.
+[08:46 -> 08:54] Còn đối với lại đội ngũ follower ở phía dưới, đối với các thành viên mà đi cùng với lại team vận hành ở phía dưới,
+[08:54 -> 08:59] thì mình đã làm một cách khác nữa, đó chính là vai trò leadership.
+[08:59 -> 09:04] Mà thật ra trong năm nay Trung học được một concept cũng khá là hay.
+[09:04 -> 09:09] Cho Trung hỏi ở đây mọi người định nghĩa như thế nào về vai trò của leadership?
+[09:09 -> 09:15] Ai có thể định nghĩa vai trò của leadership?
+[09:15 -> 09:23] Dạ rồi, bản chất của leadership khi chúng ta học một lớp nền tảng cơ bản nó chỉ có hai thứ nhé.
+[09:23 -> 09:33] Người leader là những người làm được việc mà những người khác không thể làm, vì năng lực mình cao hơn.
+[09:33 -> 09:38] Và làm những công việc mà người khác không muốn làm.
+[09:38 -> 09:46] Tức nghĩa là đi vô trong lớp sắp cái bàn, như sáng nay sắp cái bàn hoặc là đặt cái bánh lên trên đĩa,
+[09:46 -> 09:50] rồi bưng cái bánh lên trên bàn hoặc là sắp lại bàn ghế.
+[09:50 -> 09:54] Nếu mình có thể làm được đến mức độ đó,
+[09:54 -> 09:56] thì người follower của mình,
+[09:56 -> 09:58] họ xem mình như role model,
+[09:58 -> 10:00] và họ bắt đầu đi theo mình (start following).
+[10:01 -> 10:03] Thật ra, vai trò leadership,
+[10:03 -> 10:05] trên các khóa training mà các bạn đang đọc,
+[10:05 -> 10:06] hoặc là whatever,
+[10:06 -> 10:08] các bạn thấy rất nhiều khóa training bên ngoài,
+[10:08 -> 10:09] nhưng cuối cùng,
+[10:09 -> 10:10] leadership chỉ có 2 đầu việc:
+[10:10 -> 10:13] làm được những việc mà người khác không thể làm,
+[10:13 -> 10:15] tức nghĩa là năng lực của anh đang ở mức cao hơn,
+[10:15 -> 10:18] và làm được những việc người khác không muốn làm,
+[10:18 -> 10:23] tức nghĩa là sự sẵn sàng của anh còn cao hơn cấp độ của anh.
+[10:23 -> 10:26] Thì người ta sẽ tự nguyện đi theo anh chị.
+[10:26 -> 10:36] Cho nên cuối cùng, hồi nãy cô Lan Anh có trao đổi với Trung, cũng muốn kết lại thành một thông điệp.
+[10:36 -> 10:42] Trong quá trình mấy năm em đi làm cho nên bây giờ em kết lại một thông điệp cho câu chuyện này,
+[10:42 -> 10:49] chia sẻ thêm với các anh chị.
+[10:49 -> 10:52] Đó chính là "Be Water".
+[10:52 -> 11:06] Nếu mà anh chị vận dụng các thể của nước, thì hoàn toàn anh chị có thể rắn, anh chị có thể lỏng, anh chị có thể khí.
+[11:06 -> 11:16] Và không hẳn cái câu chuyện của leadership có nghĩa rằng là anh chị cao hơn về phần quy mô so với lại người khác thì anh chị không thể làm những việc nhỏ.
+[11:16 -> 11:27] Không hẳn cái câu chuyện của leadership là anh chị mặc dù không chi trả bất cứ thứ gì cho chính những người follower của mình thì họ không theo anh chị.
+[11:27 -> 11:37] Bởi vì rất là đơn giản, trong những câu chuyện của chúng ta, chúng ta cũng linh hoạt để mà có thể thu phục được những người đi theo của chúng ta.
+[11:37 -> 11:50] Và cái sự linh hoạt của chúng ta nó rất quan trọng ở mỗi cái tình huống, chứ không phải tình huống nào cũng sẽ rắn, tình huống nào cũng sẽ lỏng và tình huống nào cũng sẽ khí.
+[11:50 -> 12:00] Và đây là câu chuyện đầu tiên em chia sẻ cho anh chị để nối tiếp sang câu chuyện liên quan.
+[12:00 -> 12:07] Năm nay thì anh chị sẽ thấy thị trường chia ra làm hai thứ rất khác biệt.
+[12:07 -> 12:11] Nó chia ra làm hai cái...
+[12:11 -> 12:13] hai cái...
+[12:13 -> 12:18] gọi như là hai thứ rất khác biệt.
+[12:18 -> 12:20] Thì...
+[12:20 -> 12:22] Năm nay là lãi suất.
+[12:22 -> 12:25] Đầu năm nay thì lãi suất chưa thay đổi.
+[12:25 -> 12:31] Đến khoảng tầm tháng 3, tháng 4 bắt đầu lãi suất tín dụng tăng lên 2 con số.
+[12:31 -> 12:39] Thị trường bắt đầu cực kỳ khó khăn hơn trong các công việc vận hành và kinh doanh.
+[12:39 -> 12:44] Nhưng quay ngược lại, trong ngành Tech của em, năm nay thì thấy được rõ:
+[12:44 -> 12:48] Một là đối với các sản phẩm nào mà đang đóng gói,
+[12:48 -> 12:56] các sản phẩm SaaS hay ERP như của SAP hay là các sản phẩm như là Oracle,
+[12:56 -> 13:00] nó sẽ bắt đầu gặp khó khăn và lý do là:
+[13:00 -> 13:07] các sản phẩm đó không còn phù hợp với bối cảnh thay đổi của thị trường.
+[13:07 -> 13:13] Và hai nữa là có các Startup mới nổi, họ tích hợp AI trong hệ thống của họ,
+[13:13 -> 13:17] dẫn tới là các hệ thống lớn mất dần thị phần
+[13:17 -> 13:22] và đồng thời họ mất dần luôn cái USP (Unique Selling Point)
+[13:22 -> 13:24] mà trước đây là lợi thế cạnh tranh của họ.
+[13:24 -> 13:26] Và trong những nhóm ở trong thị trường,
+[13:26 -> 13:28] thường là các công ty Tech nhỏ như tụi em,
+[13:28 -> 13:32] thì lại tăng trưởng 2 con số.
+[13:32 -> 13:38] Thì từ khoảng tháng 1 cho đến khoảng tháng 6
+[13:38 -> 13:42] là tụi em double các deal size.
+[13:42 -> 13:52] Trước đây, deal size của tụi em khoảng tầm từ 5-6 trăm triệu, bây giờ đã có những deal size khoảng tầm 2-3 tỷ, thậm chí có deal size lớn hơn là 5 tỷ.
+[13:52 -> 14:00] Tất nhiên là các công ty lớn, ví dụ như hiện tại mà Digibird đang làm cùng với Masan hay Bách Hóa Xanh,
+[14:00 -> 14:11] họ muốn digitalize toàn bộ hành trình của khách hàng, hoặc là thậm chí ERA, họ cũng muốn là phân phối sản phẩm của họ trên nền tảng là Zalo OA,
+[14:11 -> 14:17] thấy là bên chỗ bất động sản bây giờ họ không còn dựa vào trong cái đội ngũ kinh doanh bất động sản truyền thống nữa
+[14:17 -> 14:18] mà họ muốn là digitalize luôn, đúng không?
+[14:18 -> 14:23] Làm luôn toàn bộ cái hành trình của chuyên viên sale ở trên nền tảng Zalo,
+[14:23 -> 14:29] thì nó tạo ra một mức độ tăng trưởng lớn cho những công ty Tech như tụi em,
+[14:29 -> 14:32] bởi vì họ muốn có những cái công ty bước vào trong thị trường,
+[14:32 -> 14:37] làm cái câu chuyện đó chính là tailor theo đúng cái bản chất của công ty,
+[14:37 -> 14:41] đúng cái hành trình sale, hành trình khách hàng của công ty,
+[14:41 -> 14:44] cho nên họ cần những công ty Tech để mà tailor cho các công ty đó.
+[14:44 -> 14:50] Từ đầu năm cho đến tháng 6, bắt đầu bọn em tăng trưởng 2 con số cực kỳ lớn.
+[14:50 -> 14:58] Và bọn em tính doanh thu nhân viên của một bạn nhân viên, Average Revenue,
+[14:58 -> 15:04] trước đây của tụi em là khoảng 300-700 triệu.
+[15:04 -> 15:11] Thì bây giờ nó tăng trưởng gấp đôi, nó lên tầm 1 tỷ cho đến 1,5 tỷ.
+[15:11 -> 15:18] Đúng ạ, tức nghĩa rằng là trước đây bọn em cần mức hòa vốn là 300 cho đến là 400 triệu
+[15:18 -> 15:22] chỉ để trả hết quỹ lương cho các bạn, cho được hòa vốn.
+[15:22 -> 15:26] Thì bây giờ bọn em gần như có dư luôn cái phần là
+[15:26 -> 15:29] nếu trừ đi cho chi phí nhân viên, bọn em gần như có luôn cái phần
+[15:29 -> 15:32] ROI vượt trội sau khi trừ cho phần chi phí nhân viên.
+[15:32 -> 15:38] Nó đặt ra một bài toán rất lớn, tức là ông CEO nhà em,
+[15:38 -> 15:42] nó giống như cái kiểu là ngày xưa mình còn nghèo đó,
+[15:42 -> 15:45] cho nên mình sẽ trao đổi với các bạn,
+[15:45 -> 15:48] mình đi làm việc với các bạn nhân viên,
+[15:48 -> 15:53] mình gọi như là mình tiếp xúc rất gần gũi,
+[15:53 -> 16:01] lúc đó việc dự án gần như là bạn ấy quán xuyến,
+[16:01 -> 16:03] bạn ấy nắm sát thực tế.
+[16:03 -> 16:08] Nhưng bắt đầu khi doanh số gấp đôi lên,
+[16:08 -> 16:10] thì bắt đầu tự tin nhiều hơn.
+[16:10 -> 16:13] Rồi bắt đầu buông ra nhiều hơn, nhiều hơn.
+[16:13 -> 16:17] Lúc đó lại đi ra ngoài nhiều hơn là lúc chưa giàu.
+[16:17 -> 16:20] Lúc đó lại đi ra ngoài nhiều hơn là lúc chưa giàu.
+[16:20 -> 16:24] Lúc đó lại là câu chuyện rất đơn giản của mọi người,
+[16:24 -> 16:25] đó chính là khi người ta giàu hơn,
+[16:25 -> 16:28] xong rồi sau đó thả lỏng.
+[16:28 -> 16:32] Khoảng tầm tháng 3-4, bắt đầu bọn em ký nhiều các deal size lớn,
+[16:32 -> 16:36] bắt đầu khách hàng vô chửi, nói: "Ủa sao không ưu tiên?",
+[16:36 -> 16:41] rồi là thấy đội ngũ của em deliver rất chậm những feature mình đang muốn,
+[16:41 -> 16:44] rồi là không chỉ khách hàng chửi,
+[16:44 -> 16:48] mà trong công ty ông CEO muốn nhân cái quy mô này lên luôn,
+[16:48 -> 16:53] đó chính là kêu marketing đổ tiền vô thêm cho tụi phòng marketing,
+[16:53 -> 16:56] tức là chạy lead về thì đội BD quá tải luôn,
+[16:56 -> 16:59] cũng kiểu là số lượng lead về cực kỳ nhiều.
+[16:59 -> 17:03] Bởi vì các cái công ty họ đang đổ xô vào các cái phần mềm mà tailor
+[17:03 -> 17:08] bắt đầu đổ về cực kỳ nhiều thì bắt đầu đội BD quá tải.
+[17:08 -> 17:14] Và CEO mới phone cho em, lúc đó em đang làm ở...
+[17:14 -> 17:18] nói chung là em vẫn còn đi làm thuê, còn đi làm thuê cho doanh nghiệp.
+[17:18 -> 17:24] Xong rồi là CEO bắt máy gọi lên cho em, vì lúc đầu là em chỉ bỏ một ít tiền vô thôi,
+[17:24 -> 17:27] chứ em không nghĩ đi sâu game này đâu.
+[17:27 -> 17:31] Nhưng mà thằng đó rất lỳ, thằng đó cố gắng xây dựng cho đến bây giờ là 5 năm rồi.
+[17:31 -> 17:36] Thì bạn ấy bắt máy nói rằng là: "Anh Trung ơi, anh vô phụ em với".
+[17:36 -> 17:41] Thế bây giờ anh có thể về chung tay đỡ với em được không?
+[17:41 -> 17:46] Lúc đầu mình đang thấy doanh thu đang tăng 2 chữ số, tình hình thị trường cũng đang tăng 2 chữ số.
+[17:46 -> 17:52] Tại sao nó lại gặp trục trặc mà bây giờ cần phải thêm các anh em có kinh nghiệm chuyên nghiệp vô?
+[17:52 -> 18:03] Thì mình cũng không hiểu các vấn đề cho đến khi một ngày vô họp với ông CEO, BD, BA thì mình phát hiện ra vấn đề.
+[18:03 -> 18:11] Đó chính là CEO họ quá tự tin với lại thành tích trước đây, quá tự tin với lại cái chuyên môn trước đây.
+[18:11 -> 18:18] Cho nên ngồi trong phòng họp đó làm một câu chuyện là chửi hết.
+[18:18 -> 18:21] Chửi từ ông BA, tại sao làm chậm tiến độ?
+[18:21 -> 18:26] Chửi đến ông BD, tại sao lại để khách hàng chờ?
+[18:26 -> 18:34] Chửi đến marketing, tại sao em không tối ưu chi phí mà chạy từ 500 xuống 400,
+[18:34 -> 18:40] trong khi trước đó đã chạy khoảng 500, bây giờ bạn lại bắt tối ưu xuống dưới mức đó.
+[18:40 -> 19:00] Trung tham gia, Trung thấy một vấn đề đó là trong cuộc họp bạn CEO không bao giờ làm câu chuyện là bạn tự nhận sai, bạn không bao giờ làm câu chuyện là bạn tự soi lại bản thân.
+[19:00 -> 19:11] Và cái ngày đầu tiên mà em vào họp, ngày đầu tiên mà em vào họp, em ngồi nghe, không nói gì cả.
+[19:11 -> 19:19] Đến cái buổi số 3, em mới có kế hoạch một hành động đầu tiên, đó chính là kêu bạn ấy đi xin lỗi các bạn nhân viên.
+[19:19 -> 19:29] Chỗ này cũng do anh sai, và những giả định mà chúng ta đã làm cùng nhau từ xưa nó không còn đúng nữa.
+[19:29 -> 19:32] Các bạn tự nêu ý kiến đi.
+[19:32 -> 19:37] Lúc đó bạn CEO chuyển hướng là bạn CEO nhận lỗi trước.
+[19:37 -> 19:43] Nhưng cho đến cuộc họp thứ 3 thì em quan sát được,
+[19:43 -> 19:45] bạn CEO bắt đầu nhận sai.
+[19:45 -> 19:50] Và đến cuộc họp thứ 10 là nhân viên bắt đầu nhận sai:
+[19:50 -> 19:55] "Em sai chỗ này, em sai chỗ này, chỗ này em chăm sóc khách hàng chưa tốt.
+[19:55 -> 19:58] Theo em nên làm như vầy, theo em nên cải thiện".
+[19:58 -> 20:04] Và em thấy một cái tín hiệu cực kỳ thay đổi trong phòng họp Management.
+[20:04 -> 20:08] Mặc dù bọn em đặt phòng họp Management là phòng War Room,
+[20:08 -> 20:12] là vô có thể hoàn toàn cãi nhau rồi chửi bới, xả hết các thứ gì hết,
+[20:12 -> 20:18] để mà bảo đảm được mục tiêu doanh số của tập thể.
+[20:18 -> 20:22] Thì bắt đầu đến buổi họp kế hoạch thứ 10, bắt đầu em thấy chuyển biến.
+[20:22 -> 20:30] Và em thấy một cái principle rất là... nó rất là hữu ích cho chúng ta.
+[20:30 -> 20:44] Và Trung bắt đầu Trung thấy một cái vấn đề rất là cốt lõi cho chúng ta.
+[20:44 -> 20:51] Câu này là bạn CEO tự đúc kết ngay trong cuộc nói chuyện riêng của em và bạn CEO luôn.
+[20:51 -> 20:55] Có một cái quy tắc là "Chiếc Cửa Sổ và Chiếc Gương".
+[20:55 -> 21:00] Có nghĩa là khi mà chúng ta thành công, khi mà chúng ta thuận lợi,
+[21:00 -> 21:02] thì chúng ta thường hay nhìn vô chiếc gương:
+[21:02 -> 21:08] "Ồ, thằng nào đẹp trai ở trong gương mà đã tạo ra rất nhiều thành công trong vừa qua vậy nè".
+[21:08 -> 21:13] Và nhưng khi thất bại thì nhìn qua chiếc cửa sổ, nó rất đơn giản thôi:
+[21:13 -> 21:19] Là chỉ từ người A tới anh A, chỉ từ người B sang người D sang người E.
+[21:19 -> 21:23] Tao không sai, mày sai.
+[21:23 -> 21:28] Đó là cái phản xạ rất bình thường của chúng ta, nhưng sai rồi.
+[21:28 -> 21:32] Xảy ra ở tất cả mọi người, gần như đó là cái thói quen của chúng ta.
+[21:32 -> 21:36] Em xin lấy lại câu của Jim Collins đó.
+[21:36 -> 21:44] Là khi mà chúng ta thất bại thì chúng ta sẽ cần phải nhìn vào chiếc gương xem
+[21:44 -> 21:47] thứ gì chúng ta đã sai trên hành trình này,
+[21:47 -> 21:50] điều gì chúng ta chưa thực hiện được trên hành trình này,
+[21:50 -> 21:53] điều gì dẫn tới cái việc đội ngũ của chúng ta này
+[21:53 -> 21:56] không thể thực hiện được chiến lược, mục tiêu,
+[21:56 -> 22:05] và điều gì dẫn tới việc khách hàng quay lưng lại với chúng ta trong khi chúng ta đang tăng trưởng.
+[22:05 -> 22:16] Còn khi chúng ta thành công thì chúng ta phải nhìn ra chiếc cửa sổ để chúng ta biết là ông nào giúp cho chúng ta thành công, khách hàng nào tới với lại chúng ta,
+[22:16 -> 22:22] khách hàng nào tới với chúng ta vì họ cần giá trị gì từ phía của chúng ta
+[22:22 -> 22:27] và người nào trên hành trình này đã đồng hành với chúng ta
+[22:27 -> 22:32] chặng đường 5 năm vừa rồi, chặng đường 4 năm vừa rồi, chặng đường 3 năm vừa rồi, chặng đường 1 năm,
+[22:32 -> 22:35] 1-2 năm vừa rồi, thậm chí chặng đường 6 tháng vừa rồi
+[22:35 -> 22:38] để giúp cho chúng ta đem về nguyên một doanh số đó.
+[22:38 -> 22:44] Thì đây là câu kết lại cho câu chuyện thứ hai của Trung
+[22:44 -> 22:48] về quy tắc "Chiếc Cửa Sổ và Chiếc Gương".
+[22:48 -> 22:55] Và please, ở mỗi cái moment, mỗi cái context, mỗi cái thời điểm mà mọi người nhớ đến là
+[22:55 -> 23:01] Jim Collins, người viết cuốn sách là "Từ Tốt Đến Vĩ Đại" (Good to Great).
+[23:01 -> 23:12] Và sau khi Trung đọc cuốn sách liên quan đến principle của Window với lại Mirror,
+[23:12 -> 23:17] thì Trung rút ra được, cái câu này là câu tâm đắc nhất từ đó cho đến bây giờ.
+[23:17 -> 23:24] Và đây là một cái kim chỉ nam mà trong xuyên suốt cái hành trình mà mình làm ở đây,
+[23:24 -> 23:30] thì mình đủ dũng cảm để mình drop cái tôi của mình xuống
+[23:30 -> 23:33] trong bất cứ cuộc họp nào.
+[23:33 -> 23:35] Và nó link tới câu chuyện của "Be Water".
+[23:35 -> 23:38] "Be Water": nước chảy từ cao xuống thấp.
+[23:38 -> 23:42] Khi chúng ta ở dưới thấp rồi thì không còn ai trách móc chúng ta được nữa.
+[23:42 -> 23:45] Người ta chỉ chạy lên cao, chúng ta chảy xuống thấp.
+[23:45 -> 23:49] Cho nên khi chúng ta đã chảy xuống thấp, chúng ta đã nói "chúng ta sai rồi" á,
+[23:49 -> 23:52] thì ông nào nhảy vô đấu nữa, ông nào nhảy vô chửi bới chúng ta được nữa.
+[23:52 -> 23:56] Và lúc đó, follower của chúng ta đã thực sự nhận sai.
+[23:56 -> 24:03] Lúc đó chúng ta nói một insight tiếp theo mà mọi người cũng phải lắng nghe chúng ta nói,
+[24:03 -> 24:07] thì đó là lúc đó cái moment của chúng ta là leader thực sự.
+[24:07 -> 24:12] Thì đây là trải nghiệm của em trong những hành trình mà em làm quản lý,
+[24:12 -> 24:15] làm leadership, rất logic để giải thích, để chia sẻ.
+[24:17 -> 24:32] Mọi người có thể cân nhắc thêm,
+[24:32 -> 25:02] Cảm ơn các anh chị và các bạn đã theo dõi và lắng nghe ạ.
+[00:00 -> 00:23] High Support, High Challenge. Thì ý nó rõ hơn, hiệu quả hơn là Constructive Challenge của Ms. Yến Lê. Bởi vì khi chúng ta phản biện, ai có ý định gì thì không phải là chỉ trích cá nhân đâu nha, mà vì giá trị chung, sứ mệnh chung.
+[00:23 -> 00:29] Nhưng mình cũng có sự ghi nhận của mình thấy ở đó, nên là ý "Constructive" rất là hay luôn.
+[00:29 -> 00:36] Cái ý học từ chỗ anh Trung, thì nó sẽ liên quan tới OB. Các bạn đang học OB lưu ý nè:
+[00:36 -> 00:39] Câu chuyện về "Chiếc Cửa Sổ và Chiếc Gương".
+[00:39 -> 00:48] Ví dụ của anh Trung ở đây, nhắc nhở chúng ta là khi mọi thứ nó đang chững lại, không như mong muốn,
+[00:48 -> 00:50] thì đầu tiên là soi bản thân trước.
+[00:51 -> 00:54] Và cái này nó áp dụng cho cả leader, follower luôn,
+[00:54 -> 00:57] chứ không phải chỉ là leader mới soi bản thân trước,
+[00:57 -> 00:59] rồi sau đó kế tới là nhìn ra xung quanh.
+[01:00 -> 01:02] Trong thực tế thì sẽ có những người làm ngược lại:
+[01:02 -> 01:06] Tức là khi thành công thì thấy công trạng của mình rất lớn,
+[01:06 -> 01:10] nhưng mà khi thất bại thì chỉ thấy tội lỗi của người khác thôi,
+[01:10 -> 01:12] tức là mình nhìn theo chiều ngược lại.
+[01:12 -> 01:16] Thì cái đó trong OB nó gọi là "self-serving bias".
+[01:16 -> 01:24] Khi biết cả 2 chiều thì mình sẽ để ý kỹ nó, và khi biết thì cũng chữa được, không phải băn khoăn.
+[01:24 -> 01:27] Thành ra là mình biết trước thì mình sẽ phòng ngừa trước.
+[01:27 -> 01:32] Cảm ơn anh Trung đã chia sẻ góc nhìn rất hay như vậy, và góc nhìn của hai speaker cũng khá là thú vị.
+[01:32 -> 01:39] Nó rất là đa dạng: một bên là công ty 15 năm ở thị trường Việt Nam, hơn 25 năm trên thế giới,
+[01:39 -> 01:42] một bên là một công ty startup và một dự án cộng đồng,
+[01:42 -> 01:45] và đã dành thời gian chia sẻ cho chúng ta nghe được.
+[01:45 -> 01:47] Và xin cảm ơn 2 vị speaker của mình.
+[01:47 -> 01:51] Theo thông báo của Ban Tổ Chức thì mình sẽ được giải lao 10 phút,
+[01:51 -> 01:55] trong thời gian đó với anh chị nào mà có câu hỏi thì có thể
+[01:55 -> 01:58] quét mã QR lên đây để gửi câu hỏi lên,
+[01:58 -> 02:01] và Ban Tổ Chức sẽ tổng hợp lại theo kỳ vọng nha,
+[02:01 -> 02:05] chúng ta sẽ trao đổi trong thời gian cho phép,
+[02:05 -> 02:08] và hy vọng rằng tất cả những câu hỏi mà được gửi lên cho mọi người
+[02:08 -> 02:14] nó sẽ là một cái nguồn tư liệu quý giá cho tất cả các thầy cô, cũng như là các bạn học OB và nghiên cứu về OB.
+[02:14 -> 02:22] Xin cảm ơn các bạn đã theo dõi và lưu ý là những anh chị nào mà chưa đăng ký email để nhận tài liệu của ngày hôm nay,
+[02:22 -> 02:27] chúng ta cùng tranh thủ để điền lại email.
+[02:27 -> 02:31] Sau buổi hôm nay, Ban Tổ Chức cũng sẽ gửi lại tài liệu cho các bạn ạ.
