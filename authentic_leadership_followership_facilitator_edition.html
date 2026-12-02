@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Facilitator Shareable Edition: Authentic Leadership &amp; Effective Followership | OB 2026</title>
+  <title>Cẩm Nang Điều Phối Viên: Authentic Leadership &amp; Effective Followership | OB 2026</title>
   <style>
     :root {
       --primary: #1e3a8a;
@@ -638,7 +638,36 @@
       margin-bottom: 6px;
     }
 
+    
+    /* 1-to-1 Slide & Transcript Summary Pairs */
+    .slide-pairs-list {
+      display: flex;
+      flex-direction: column;
+      gap: 22px;
+    }
+    .slide-pair-row {
+      display: grid;
+      grid-template-columns: 1.05fr 1fr;
+      gap: 22px;
+      align-items: start;
+      padding-bottom: 20px;
+      border-bottom: 1px dashed #e2e8f0;
+    }
+    .slide-pair-row:last-child {
+      padding-bottom: 0;
+      border-bottom: none;
+    }
+    .slide-pair-row .slide-img-preview {
+      margin-top: 0 !important;
+    }
+    @media (max-width: 820px) {
+      .slide-pair-row {
+        grid-template-columns: 1fr;
+      }
+    }
+
     @media print {
+      .slide-pair-row { break-inside: avoid; page-break-inside: avoid; }
       @page {
         size: A4 portrait;
         margin: 12mm 14mm;
@@ -689,9 +718,9 @@
 
   <!-- TOP HEADER BANNER -->
   <header class="header-banner">
-    <span class="header-tag">OB IN PRACTICE 2026 • FACILITATOR SHAREABLE EDITION (PRIVACY-SAFE)</span>
+    <span class="header-tag">OB IN PRACTICE 2026 • CẨM NANG ĐIỀU PHỐI VIÊN</span>
     <h1 class="header-title">AUTHENTIC LEADERSHIP &amp; EFFECTIVE FOLLOWERSHIP</h1>
-    <h2 class="header-subtitle">Ấn bản dành cho Điều phối viên (Facilitator Shareable Edition): Tích hợp 18 slide chính thức từ BTC, trích dẫn lời giảng đắt giá đã ẩn danh hóa dữ liệu nhạy cảm, và ma trận liên thông 3 khung học tập (DHM • Team Happiness • Blooming On).</h2>
+    <h2 class="header-subtitle">Tài liệu dành cho Điều phối viên: Tổng hợp 18 slide trọng tâm, các trích dẫn tiêu biểu và ma trận kết nối 3 khung học tập (DHM • Team Happiness • Blooming On).</h2>
 
     <div class="speaker-meta-grid">
       <div class="speaker-meta-card">
@@ -710,12 +739,12 @@
   </header>
 
   <!-- PRIVACY & CONSENT BANNER -->
-  <div class="privacy-banner" role="note" aria-label="Thông báo bảo mật và phạm vi sử dụng">
+  <div class="privacy-banner" role="note" aria-label="Phạm vi sử dụng tài liệu">
     <div class="privacy-banner-title">
-      <span>🔒</span> <span>Phiên Bản Chia Sẻ An Toàn Dữ Liệu (Privacy-Safe Facilitator Edition)</span>
+      <span>📌</span> <span>Phạm Vi Sử Dụng Tài Liệu</span>
     </div>
     <p>
-      Tài liệu này tích hợp có chọn lọc <strong>[Slide #]</strong> và các <strong>Trích dẫn lời giảng đắt giá (Key Quotes)</strong> phục vụ công tác giảng dạy, điều phối (facilitation) và nghiên cứu học thuật nội bộ. Ấn bản <strong>KHÔNG</strong> đính kèm tệp âm thanh gốc và <strong>KHÔNG</strong> công bố nguyên văn biên bản ghi âm toàn phần (vốn được lưu trữ riêng tư trong Second Brain). Mọi số liệu vận hành doanh nghiệp nhạy cảm, tên khách hàng/đơn vị cụ thể và danh tính người đặt câu hỏi tại hội trường đều đã được ẩn danh hóa theo nguyên tắc bảo vệ dữ liệu.
+      Tài liệu tổng hợp các slide trọng tâm, những trích dẫn thực tiễn tiêu biểu và ma trận liên thông chương trình nhằm phục vụ công tác giảng dạy, điều phối (facilitation) và trao đổi học tập.
     </p>
   </div>
 
@@ -733,10 +762,10 @@
   <!-- ========================================== -->
   <section id="infographic-1" class="infographic-container">
     <div class="infographic-title">
-      <span>📊</span> LỚP 1 — INFOGRAPHIC 1: HỆ SINH THÁI FOLLOWERSHIP, 3 KỶ NGUYÊN &amp; MA TRẬN LÒNG TIN
+      <span>📊</span> HỆ SINH THÁI FOLLOWERSHIP, 3 KỶ NGUYÊN &amp; MA TRẬN LÒNG TIN
     </div>
     <p class="infographic-desc">
-      Tổng hợp trực quan từ Slide 01–18 của TS. Trương Thị Lan Anh, đối chiếu mô hình Robert Kelley (1988, 1992, 2008), Ira Chaleff (2008, 2009), Kellerman (2008), Shamir (2007) và Hurwitz &amp; Hurwitz (2015).
+      Tổng hợp trực quan từ Slide 01–18 của TS. Trương Thị Lan Anh, dựa trên mô hình Robert Kelley (1988, 1992, 2008), Ira Chaleff (2008, 2009), Kellerman (2008), Shamir (2007) và Hurwitz &amp; Hurwitz (2015).
     </p>
 
     <div class="stats-row">
@@ -844,7 +873,7 @@
   <!-- ========================================== -->
   <section id="infographic-2" class="infographic-container">
     <div class="infographic-title">
-      <span>🛡️</span> LỚP 1 — INFOGRAPHIC 2: HAI CÁI BẪY CỦA LÃNH ĐẠO, ÁO GIÁP PHÒNG VỆ &amp; KỶ NGUYÊN AI
+      <span>🛡️</span> HAI CÁI BẪY LÃNH ĐẠO, ÁO GIÁP PHÒNG VỆ &amp; KỶ NGUYÊN AI
     </div>
     <p class="infographic-desc">
       Tổng hợp từ Slide 19–40 của TS. Trương Thị Lan Anh kết hợp bài trình bày thực tiễn của Ms. Yến Lê &amp; Mr. Trần Thế Trung: Giải mã nguyên nhân sếp mất kết nối với nhân viên và 5 điều mãi thuộc về con người trong thời đại AI.
@@ -940,7 +969,7 @@
   <!-- ========================================== -->
   <section id="cross-framework-matrix" class="infographic-container">
     <div class="infographic-title">
-      <span>🧭</span> LỚP 1 — MA TRẬN LIÊN THÔNG 3 KHUNG ĐÀO TẠO (DHM • TEAM HAPPINESS • BLOOMING ON)
+      <span>🧭</span> MA TRẬN LIÊN THÔNG 3 KHUNG ĐÀO TẠO (DHM • TEAM HAPPINESS • BLOOMING ON)
     </div>
     <p class="infographic-desc">
       Bảng đối chiếu chuẩn hóa giúp Điều phối viên (Facilitator) kết nối trực tiếp các khái niệm của <em>OB in Practice 2026</em> vào 3 khung chương trình đang vận hành. Chọn bộ lọc để xem theo từng khung (khi in A4 tự động hiển thị đủ cả 8 dòng).
@@ -1034,8 +1063,8 @@
   <!-- ========================================== -->
   <section id="section-framework">
     <div class="section-head">
-      <h2><span>📚</span> LỚP 2 — PHẦN I: KHUNG LÝ THUYẾT CHÍNH THỨC (TS. TRƯƠNG THỊ LAN ANH — 40 SLIDES)</h2>
-      <span class="badge">12 Slide Chính Thức Được Chọn Lọc + Key Quotes</span>
+      <h2><span>📚</span> PHẦN I: KHUNG LÝ THUYẾT (TS. TRƯƠNG THỊ LAN ANH — 40 SLIDES)</h2>
+      <span class="badge">12 Slide Trọng Tâm &amp; Điểm Nhấn Chia Sẻ</span>
     </div>
 
     <!-- Mục 1 -->
@@ -1048,38 +1077,46 @@
         <span style="font-size: 12px; color: var(--text-muted);">Uhl-Bien et al. (2014) • Kelley (1988) • Chaleff (2009)</span>
       </div>
       <div class="slide-body">
-        <div class="slide-content-grid">
-          <div class="slide-image-col">
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/lan_anh_s01_cover.jpg" alt="Slide 01: Chủ đề năm OB 2026 - Authentic Leadership and Followership" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 01 (Bản chuẩn BTC): Chủ đề năm OB 2026 – TS. Trương Thị Lan Anh</p>
+                <div class="slide-pairs-list">
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/lan_anh_s01_cover.jpg" alt="Slide 01: Chủ đề OB 2026 - Authentic Leadership and Followership" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 01: Chủ đề OB 2026 – TS. Trương Thị Lan Anh</p>
             </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/lan_anh_s07_what_is_followership.jpg" alt="Slide 07: Định nghĩa What is followership?" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 07 (Bản chuẩn BTC): Định nghĩa Followership (IS vs IS NOT)</p>
-            </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/lan_anh_s09_three_eras.jpg" alt="Slide 09: Tiến hóa 3 Kỷ Nguyên quản trị" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 09 (Bản chuẩn BTC): Tiến hóa 3 Kỷ Nguyên quản trị (Kỷ nguyên 1–3)</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Bối cảnh chủ đề: Khoảng trống Followership (Slide 01)</h5>
+                <p>TS. Lan Anh mở đầu từ quan sát thực tế tại nhiều doanh nghiệp: cả trường học lẫn đào tạo nội bộ đều ít nói về <strong>Followership (phong cách phụng sự)</strong>, trong khi nhiều lãnh đạo tự tin rằng mình từng là follower nên &ldquo;hiểu hết cấp dưới&rdquo;, dẫn tới suy đoán chủ quan và khoảng cách tin cậy. Cô nhấn mạnh môn Hành vi Tổ chức (OB) cần được học sớm ngay từ đại học và khi đang ở vai trò đồng hành thay vì đợi lên làm quản lý mới nhìn lại.</p>
+              </div>
             </div>
           </div>
-          <div class="slide-analysis-col">
-            <div class="analysis-block">
-              <h5>Định nghĩa chuẩn mực (Slide 07)</h5>
-              <p><strong>Followership</strong> là cách con người tư duy, hành xử và tương tác khi làm việc cùng người lãnh đạo để đạt tới mục tiêu chung. Followership <strong>KHÔNG PHẢI</strong> là phục tùng mù quáng, yếu đuối hay chỉ dành cho nhân viên mới. Đó là một <strong>lựa chọn chủ động</strong>, chia sẻ trách nhiệm về kết quả, quan hệ đối tác với lãnh đạo và là một <strong>bộ kỹ năng có thể học được</strong>.</p>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/lan_anh_s07_what_is_followership.jpg" alt="Slide 07: Định nghĩa What is followership?" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 07: Định nghĩa Followership (IS vs IS NOT)</p>
             </div>
-            <div class="analysis-block">
-              <h5>Chuyển dịch 3 Kỷ Nguyên (Slide 09)</h5>
-              <p>Từ kỷ nguyên Công nghiệp (<em>Leader-centric</em> — mệnh lệnh kiểm soát), bước qua giai đoạn 1988–2008 (<em>Follower-centric</em> — đề cao sự dấn thân và lựa chọn của người đi theo), nay chúng ta đang ở <strong>Kỷ nguyên 3: Partners (2007–nay)</strong> nơi dẫn dắt và phụng sự được đồng kiến tạo, vai trò dịch chuyển linh hoạt và lao động tri thức phải tư duy độc lập chứ không chỉ tuân lệnh.</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Định nghĩa Followership &amp; câu hỏi &ldquo;Phụng sự ai hay cái gì?&rdquo; (Slide 07)</h5>
+                <p>Mở bằng hình ảnh ẩn dụ chiếc xe buýt, TS. Lan Anh đặt câu hỏi cốt lõi: <em>&ldquo;Phụng sự — là phụng sự ai hay phụng sự cái gì?&rdquo;</em>. <strong>Followership</strong> không phải sự phục tùng mù quáng, yếu thế hay chỉ dành cho nhân sự mới; đó là <strong>lựa chọn chủ động</strong>, một bộ kỹ năng học được nhằm đồng kiến tạo kết quả chung. Cô dẫn ví dụ các doanh nghiệp <em>Great Place to Work</em> gọi nhau là <em>thành viên, cộng sự, người đồng hành, đối tác</em> thay vì nhấn mạnh cấp bậc trên–dưới.</p>
+              </div>
             </div>
-            <div class="analysis-block teal">
-              <h5>Góc nhìn Facilitator</h5>
-              <p>Khi giảng phần mở đầu, nhấn mạnh cách gọi có chủ đích của TS. Lan Anh: <strong>Follower = "Người phụng sự"</strong> để gỡ định kiến "cấp dưới phục tùng" và chuyển trọng tâm sang câu hỏi giá trị: <em>"Tôi phụng sự ai, hay tôi phụng sự cái gì?"</em></p>
+          </div>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/lan_anh_s09_three_eras.jpg" alt="Slide 09: Three eras from leader-centric to co-production" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 09: Tiến hóa 3 Kỷ Nguyên quản trị (Kỷ nguyên 1–3)</p>
+            </div>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Chuyển dịch 3 Kỷ Nguyên quản trị (Slide 09)</h5>
+                <p>TS. Lan Anh điểm nhanh tiến trình tiến hóa của học thuyết OB qua 3 giai đoạn: từ kỷ nguyên Công nghiệp (<em>Leader-centric</em> — mệnh lệnh, kiểm soát một chiều), sang giai đoạn 1988–2008 (<em>Follower-centric</em> — đề cao sự lựa chọn và dấn thân của người đi theo), đến <strong>Kỷ nguyên 3: Partners (2007–nay)</strong> nơi lãnh đạo và người phụng sự là đối tác <strong>đồng sản xuất (co-production)</strong> kết quả và linh hoạt hoán đổi vai trò theo tri thức chuyên môn.</p>
+              </div>
             </div>
           </div>
         </div>
         <div class="quotes-box">
-          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Lời Giảng Đắt Giá (Tích Hợp Theo Slide #)</span></div>
+          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Tiêu Biểu Theo Chủ Đề Slide</span></div>
           <div class="quote-grid">
             <div class="quote-item">
               <div class="quote-meta">[Slide 01–07] • Góc nhìn người đi theo</div>
@@ -1112,38 +1149,46 @@
         <span style="font-size: 12px; color: var(--text-muted);">Key Message 1 &amp; Key Message 2</span>
       </div>
       <div class="slide-body">
-        <div class="slide-content-grid">
-          <div class="slide-image-col">
-            <div class="slide-card-item">
+                <div class="slide-pairs-list">
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
               <img src="./assets/official_slides/lan_anh_s13_statistics.jpg" alt="Slide 13: Thống kê Followership 1200:1, 17-43%, 94%" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 13 (Bản chuẩn BTC): Nghịch lý 1200:1, tác động 17–43% và khảo sát 94% C-Suite</p>
+              <p class="slide-img-caption">Slide 13: Nghịch lý 1200:1, tác động 17–43% và khảo sát 94% C-Suite</p>
             </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/lan_anh_s14_kelley_matrix.jpg" alt="Slide 14: Ma trận Kelley & Tín hiệu Lòng tin" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 14 (Bản chuẩn BTC): Ma trận 5 phong cách phụng sự tiết lộ Tín hiệu Lòng tin</p>
-            </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/lan_anh_s16_grow_star_followers.jpg" alt="Slide 16: Develop effective followers - Grow new leaders" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 16 (Bản chuẩn BTC): 5 Kỹ năng phát triển Star Followers (Chaleff, 2008)</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Những con số biết nói về vai trò người phụng sự (Slide 11–13)</h5>
+                <p>Dẫn nghiên cứu kinh điển của Kelley (1992) và Kellerman (2008): khoảng <strong>80% thành công tổ chức</strong> đến từ followers và <strong>100% lãnh đạo</strong> cũng đang là follower của ai đó. Cô chỉ ra nghịch lý đầu tư vào Leadership áp đảo Followership tới tỷ lệ <strong>1200:1</strong>, dù followership đóng góp trực tiếp <strong>17–43%</strong> vào kết quả công việc, đồng thời gợi ý hướng phát triển bền vững: <em>hãy học về Followership trước rồi mới học thêm Leadership</em>.</p>
+              </div>
             </div>
           </div>
-          <div class="slide-analysis-col">
-            <div class="analysis-block">
-              <h5>3 Con số nền tảng &amp; 4 Phẩm chất Effective Followers (Slide 11, 15, 16)</h5>
-              <ul>
-                <li><strong>~80% thành công tổ chức</strong> đến từ followers (Kelley, 1992); <strong>100% lãnh đạo</strong> cũng là follower của ai đó (Kellerman, 2008); kết quả được <strong>đồng sản xuất 2 chiều</strong> (Shamir, 2007).</li>
-                <li><strong>4 Phẩm chất cốt lõi (Slide 15):</strong> (1) Tự quản trị hướng tới mục tiêu chung và chịu trách nhiệm; (2) Cam kết với sứ mệnh lớn hơn cái tôi; (3) Xây dựng năng lực và tạo kết quả; (4) Can đảm, trung thực, phản biện có uy tín khi thấy điều sai.</li>
-                <li><strong>5 Kỹ năng cần đào tạo để phát triển Star Followers (Slide 16):</strong> Tư duy độc lập, Tự quản trị, Bất đồng thuyết phục (<em>Disagreeing credibly</em>), Đồng chuẩn cam kết, Hành động có trách nhiệm — hướng tới chuẩn <strong>High Support + High Challenge</strong> (Chaleff, 2008).</li>
-              </ul>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/lan_anh_s14_kelley_matrix.jpg" alt="Slide 14: Ma trận Kelley & Tín hiệu Lòng tin" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 14: Ma trận 5 phong cách phụng sự &amp; Tín hiệu Lòng tin</p>
             </div>
-            <div class="analysis-block">
-              <h5>Key Message 2: Beyond Situational Leadership (Slide 17)</h5>
-              <p>Lãnh đạo theo tình huống truyền thống điều chỉnh theo năng lực và mức độ cam kết của nhân viên — đúng nhưng <strong>chưa đủ</strong>! Cùng một nhân viên có thể thay đổi phong cách phụng sự khi bối cảnh và mức độ tin cậy thay đổi: <em>Followership style là một lựa chọn theo tình huống</em> (Baker et al., 2014; Kaufman &amp; Oyedare, 2025).</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>5 Phong cách phụng sự tiết lộ Tín hiệu Lòng tin &amp; tình huống Lego (Slide 14)</h5>
+                <p>Trong OB, <em>style</em> là tập hợp khuôn mẫu hành vi phản ánh mức độ <strong>Lòng tin (Trust)</strong>. Nhóm <strong>Alienated</strong> (&ldquo;người ngoài hành tinh&rdquo; — thông minh nhưng đứng ngoài) và <strong>Sheep</strong> (&ldquo;bầy cừu&rdquo; — thụ động) có lòng tin thấp nhất; nhóm <strong>Yes-People</strong> chỉ tin cá nhân sếp (dẫn tới thực tế nhân sự hay gặp: <em>&ldquo;mất một người sếp là mất nguyên đội&rdquo;</em>); nhóm <strong>Pragmatics</strong> dao động theo tình thế; chỉ <strong>Star Followers</strong> phụng sự giá trị chung. Cô dẫn tình huống tại <strong>tập đoàn Lego</strong> khi một quản lý bị cấp trên yêu cầu làm điều trái giá trị cốt lõi của tổ chức.</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/lan_anh_s16_grow_star_followers.jpg" alt="Slide 16: Develop effective followers - Grow new leaders" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 16: 5 Kỹ năng phát triển Star Followers (Chaleff, 2008)</p>
+            </div>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Phát triển Star Followers &amp; Beyond Situational Leadership (Slide 15–17)</h5>
+                <p>Gợi ý thiết kế lộ trình L&amp;D kế cận từ chính các <strong>Star / Effective Followers</strong> qua 5 năng lực cốt lõi của Chaleff (2008) theo chuẩn <strong>High Support + High Challenge</strong>: tư duy độc lập, tự quản trị, bất đồng thuyết phục (<em>disagreeing credibly</em>), đồng chuẩn cam kết và hành động có trách nhiệm. Kế tiếp (Slide 17), cô mở rộng <em>Situational Leadership</em>: phong cách phụng sự không cố định suốt đời mà là <strong>lựa chọn theo tình huống và mức độ tin cậy</strong> — cùng một người có thể đổi phong cách khi an toàn tâm lý thay đổi.</p>
+              </div>
             </div>
           </div>
         </div>
         <div class="quotes-box">
-          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Lời Giảng Đắt Giá (Tích Hợp Theo Slide #)</span></div>
+          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Tiêu Biểu Theo Chủ Đề Slide</span></div>
           <div class="quote-grid">
             <div class="quote-item">
               <div class="quote-meta">[Slide 11] • Song hành hai chiều</div>
@@ -1176,35 +1221,46 @@
         <span style="font-size: 12px; color: var(--text-muted);">Key Message 3 • Bill George • Brené Brown (2018)</span>
       </div>
       <div class="slide-body">
-        <div class="slide-content-grid">
-          <div class="slide-image-col">
-            <div class="slide-card-item">
+                <div class="slide-pairs-list">
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
               <img src="./assets/official_slides/lan_anh_s22_success_trap.jpg" alt="Slide 22: No. 1 The Success Trap" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 22 (Bản chuẩn BTC): Bẫy Thành Công (The Success Trap)</p>
+              <p class="slide-img-caption">Slide 22: Bẫy Thành Công (The Success Trap)</p>
             </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/lan_anh_s27_defensive_armors.jpg" alt="Slide 27: Những áo giáp phòng vệ của lãnh đạo" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 27 (Bản chuẩn BTC): Những "áo giáp phòng vệ" khiến lãnh đạo cô lập khỏi đội ngũ</p>
-            </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/lan_anh_s30_watermelon_effect.jpg" alt="Slide 30: Cái giá của áo giáp & Hiệu ứng Quả dưa hấu" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 30 (Bản chuẩn BTC): Cái giá tổ chức phải trả &amp; Hiệu ứng "Quả dưa hấu"</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Hai cái bẫy khiến lãnh đạo mất kết nối với đội ngũ (Slide 19–25)</h5>
+                <p>Trả lời câu hỏi <em>&ldquo;Mọi lãnh đạo đều từng là follower, vì sao lên làm sếp lại không còn hiểu cấp dưới?&rdquo;</em>, TS. Lan Anh phân tích 2 cái bẫy OB: <strong>(1) Bẫy Thành Công (Success Trap)</strong> — thành tích quá khứ tạo thiên kiến quá tự tin và thiên kiến xác nhận, khiến sếp tưởng kinh nghiệm cũ đúng mọi lúc mọi nơi nên không còn lắng nghe hay thay đổi; <strong>(2) Bẫy Vị Thế (Status Trap)</strong> — vị thế cao khiến cá nhân tự cho mình quyền đứng ngoài chuẩn mực chung (Robbins &amp; Judge).</p>
+              </div>
             </div>
           </div>
-          <div class="slide-analysis-col">
-            <div class="analysis-block">
-              <h5>Key Message 3: Every Leader Was Once a Follower (Slide 19–25)</h5>
-              <p>Bill George xác định 5 phẩm chất của Authentic Leader: Tự nhận thức &amp; Mục đích; Giá trị vững chắc &amp; Nhất quán; Quan hệ tin cậy; Tự kỷ luật; Hành động từ trái tim &amp; Lòng trắc ẩn. Chamorro-Premuzic &amp; Edmondson (2026) nhấn mạnh những lãnh đạo hiệu quả nhất đều từng là những follower xuất sắc.</p>
-              <p style="margin-top: 6px;">Vậy tại sao khi lên làm sếp lại mất kết nối với cấp dưới? Vì mắc kẹt vào 2 cái bẫy: <strong>(1) The Success Trap</strong> (Thiên kiến quá tự tin &amp; Thiên kiến xác nhận khiến sếp tưởng mình luôn đúng) và <strong>(2) The Status Trap</strong> (Vị thế cao khiến cá nhân tự cho mình quyền đi chệch khỏi chuẩn mực chung).</p>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/lan_anh_s27_defensive_armors.jpg" alt="Slide 27: Những áo giáp phòng vệ của lãnh đạo" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 27: Những &ldquo;áo giáp phòng vệ&rdquo; khiến lãnh đạo cô lập khỏi đội ngũ</p>
             </div>
-            <div class="analysis-block warn">
-              <h5>Lãnh đạo "Phông bạt" &amp; Hiệu ứng Quả dưa hấu (Slide 26–30)</h5>
-              <p>Áo giáp càng dày, lãnh đạo càng xa rời giá trị thật và dễ rơi vào điểm mù rủi ro. Hệ quả là cấp dưới ngại nói thật, báo cáo lúc nào cũng tô màu đẹp hơn thực tế — tạo ra <strong>Hiệu ứng "Quả dưa hấu" (ngoài xanh, trong đỏ)</strong>: KPIs cá nhân ai cũng đạt, nhưng KPIs sống còn của tổ chức thì thất bại!</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Nhận diện và tự tháo gỡ &ldquo;Áo giáp phòng vệ&rdquo; (Slide 26–28)</h5>
+                <p>TS. Lan Anh chia sẻ thực tế: ai cũng tự mặc vài lớp áo giáp phòng vệ để che giấu nỗi sợ bên trong (sợ sai, sợ mất hình ảnh, sợ mất kiểm soát). Cô kể chính trải nghiệm cá nhân: để vượt qua &ldquo;áo giáp&rdquo; thích đưa giải pháp áp đặt, cô viết điểm yếu ấy lên giấy và <strong>dán ngay trước tủ sách bàn làm việc</strong> để tự nhắc mỗi lần chuẩn bị góp ý. Bước đầu tiên của lãnh đạo chân thật là nhận diện rõ lớp áo giáp mình đang mặc và chủ động gỡ bỏ.</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/lan_anh_s30_watermelon_effect.jpg" alt="Slide 30: Cái giá của áo giáp & Hiệu ứng Quả dưa hấu" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 30: Cái giá tổ chức phải trả &amp; Hiệu ứng &ldquo;Quả dưa hấu&rdquo;</p>
+            </div>
+            <div class="slide-pair-text">
+              <div class="analysis-block warn" style="margin-bottom: 0;">
+                <h5>Lãnh đạo &ldquo;phông bạt&rdquo; &amp; Hiệu ứng Quả dưa hấu (Slide 29–30)</h5>
+                <p>Đây là hình ảnh trực diện nhất về cái giá của lớp áo giáp quá dày: khi lãnh đạo không chấp nhận nghe tin xấu, cấp dưới sẽ im lặng hoặc tô hồng báo cáo cho đẹp lòng. Hệ quả là tổ chức rơi vào <strong>Hiệu ứng &ldquo;Quả dưa hấu&rdquo; (ngoài xanh, trong đỏ)</strong> — bảng KPI từng cá nhân đều báo xanh đạt chuẩn, nhưng bên trong mục tiêu sống còn của cả tập thể lại đang suy yếu và phối hợp đứt gãy.</p>
+              </div>
             </div>
           </div>
         </div>
         <div class="quotes-box">
-          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Lời Giảng Đắt Giá (Tích Hợp Theo Slide #)</span></div>
+          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Tiêu Biểu Theo Chủ Đề Slide</span></div>
           <div class="quote-grid">
             <div class="quote-item">
               <div class="quote-meta">[Slide 19–21] • Cảnh báo chuyển vai</div>
@@ -1237,38 +1293,46 @@
         <span style="font-size: 12px; color: var(--text-muted);">Key Message 4 &amp; 5 • Maor et al. (2024) • What Stays Human</span>
       </div>
       <div class="slide-body">
-        <div class="slide-content-grid">
-          <div class="slide-image-col">
-            <div class="slide-card-item">
+                <div class="slide-pairs-list">
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
               <img src="./assets/official_slides/lan_anh_s33_vulnerability_defined.jpg" alt="Slide 33: What vulnerability really means" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 33 (Bản chuẩn BTC): Định nghĩa lại Vulnerability theo Brené Brown (2018)</p>
+              <p class="slide-img-caption">Slide 33: Định nghĩa lại Vulnerability theo Brené Brown (2018)</p>
             </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/lan_anh_s36_reveal_first_early.jpg" alt="Slide 36: Leader Reveal First vs Follower Reveal Early" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 36 (Bản chuẩn BTC): Key Message 5 — Leader Reveal First &amp; Follower Reveal Early</p>
-            </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/lan_anh_s39_what_stays_human.jpg" alt="Slide 39: What stays human in the age of AI" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 39 (Bản chuẩn BTC): 5 Điều Mãi Thuộc Về Con Người Trong Kỷ Nguyên AI</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Yếu đuối chân thật vs. &ldquo;yếu đuối giả&rdquo; &amp; 3 ngộ nhận (Slide 31–35)</h5>
+                <p>TS. Lan Anh phân biệt rõ <strong>sự yếu đuối chân thật</strong> với <em>&ldquo;yếu đuối giả&rdquo;</em> (giả vờ khiêm tốn hay kể lể thiếu kiểm soát). Dẫn Brené Brown (2018), cô hóa giải 3 ngộ nhận phổ biến: (1) Bộc lộ giới hạn không phải yếu kém mà là <strong>thước đo của lòng can đảm</strong>; (2) Bộc lộ chân thật luôn cần <strong>ranh giới chuyên nghiệp</strong>, không phải chia sẻ tất cả; và (3) Can đảm là bộ kỹ năng rèn luyện được, trong đó cách truyền đạt hiệu quả nhất là <strong>sự nêu gương</strong>.</p>
+              </div>
             </div>
           </div>
-          <div class="slide-analysis-col">
-            <div class="analysis-block">
-              <h5>Key Message 4 &amp; Myth vs Reality (Slide 31–35)</h5>
-              <ul>
-                <li><strong>Ngộ nhận "Yếu đuối = Yếu kém":</strong> Thực tế, đó là thước đo chính xác nhất của lòng can đảm (<em>There is no courage without vulnerability</em>).</li>
-                <li><strong>Ngộ nhận "Phải chia sẻ tất cả":</strong> Thực tế, bộc lộ không có ranh giới không phải là vulnerability đích thực (cần giữ ranh giới chuyên nghiệp).</li>
-                <li><strong>Ngộ nhận "Can đảm là thiên bẩm":</strong> Thực tế, lòng can đảm là một tập hợp kỹ năng hoàn toàn có thể rèn luyện được.</li>
-              </ul>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/lan_anh_s36_reveal_first_early.jpg" alt="Slide 36: Leader Reveal First vs Follower Reveal Early" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 36: Key Message 5 — Leader Reveal First &amp; Follower Reveal Early</p>
             </div>
-            <div class="analysis-block">
-              <h5>Key Message 5 &amp; Kỷ nguyên AI (Slide 36–40)</h5>
-              <p><strong>Leader bộc lộ trước</strong> (<em>"Tôi không biết", "Tôi đã sai"</em>) kết hợp <strong>Follower bộc lộ sớm kèm giải pháp</strong> sẽ xây dựng Psychological Safety. Bước vào thời đại AI, câu hỏi đặt ra là <em>"Bạn vs AI: Ai là người lãnh đạo?"</em>. Slide 39–40 chốt lại: Cấp dưới có thể ngưỡng mộ một lãnh đạo hoàn hảo như máy móc, nhưng họ chỉ <strong>TIN</strong> vào con người thật dám thừa nhận giới hạn và nói câu <em>"Tôi cần sự giúp đỡ"</em>.</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Kết nối hai chiều: Sếp mở lòng trước, đội ngũ lên tiếng sớm (Slide 36–37)</h5>
+                <p>Để xây dựng An toàn tâm lý và kết nối cảm xúc, không chờ một phía thay đổi trước: <strong>Leader bộc lộ trước (<em>Reveal First</em>)</strong> — dám nói <em>&ldquo;Tôi không biết&rdquo;</em>, <em>&ldquo;Tôi đã sai&rdquo;</em>, <em>&ldquo;Tôi cần sự hỗ trợ của các bạn&rdquo;</em> để mở đường cho nhân sự bước lên. Đổi lại, <strong>Follower bộc lộ sớm (<em>Reveal Early</em>)</strong> theo nguyên tắc Effective Follower: <strong>không đặt câu hỏi chơi vơi hay hỏi vặn sếp</strong>, mà mỗi lần phản biện đều đi kèm phương án gợi ý cụ thể.</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/lan_anh_s39_what_stays_human.jpg" alt="Slide 39: What stays human in the age of AI" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 39: 5 Điều Mãi Thuộc Về Con Người Trong Kỷ Nguyên AI</p>
+            </div>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Bạn vs. AI: Điều gì giữ vai trò lãnh đạo thuộc về con người? (Slide 38–40)</h5>
+                <p>Khép lại khung lý thuyết trong bối cảnh AI, TS. Lan Anh chỉ ra AI có thể đưa ra câu trả lời hoàn hảo và nhanh chóng, nhưng <strong>AI không thể nói &ldquo;Tôi không biết&rdquo; hay &ldquo;Tôi cần giúp đỡ&rdquo; một cách chân thật</strong>, không chịu trách nhiệm bằng cảm xúc và không tự trao lòng tin. Đội ngũ có thể ngưỡng mộ một hình mẫu hoàn hảo như máy móc, nhưng họ chỉ <strong>tin tưởng và đồng hành</strong> với một con người thật dám thừa nhận giới hạn của mình.</p>
+              </div>
             </div>
           </div>
         </div>
         <div class="quotes-box">
-          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Lời Giảng Đắt Giá (Tích Hợp Theo Slide #)</span></div>
+          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Tiêu Biểu Theo Chủ Đề Slide</span></div>
           <div class="quote-grid">
             <div class="quote-item">
               <div class="quote-meta">[Slide 30–31] • Hệ quả của áo giáp dày</div>
@@ -1297,8 +1361,8 @@
   <!-- ========================================== -->
   <section id="section-guests">
     <div class="section-head">
-      <h2><span>🎤</span> LỚP 2 — PHẦN II: CHIA SẺ THỰC TIỄN TỪ HAI DIỄN GIẢ KHÁCH MỜI &amp; TỌA ĐÀM Q&amp;A</h2>
-      <span class="badge">6 Slide Khách Mời + Key Quotes Đã Ẩn Danh Hóa</span>
+      <h2><span>🎤</span> PHẦN II: CHIA SẺ THỰC TIỄN TỪ HAI DIỄN GIẢ KHÁCH MỜI &amp; TỌA ĐÀM Q&amp;A</h2>
+      <span class="badge">6 Slide Khách Mời &amp; Tọa Đàm Thực Tiễn</span>
     </div>
 
     <!-- GUEST 1: MS. YẾN LÊ -->
@@ -1308,37 +1372,49 @@
           <span class="slide-badge guest">GUEST SPEAKER 1 • MS. YẾN LÊ</span>
           <h3>Authentic Leadership &amp; Followership Trong Thời Đại AI (Điển Cứu Nhà Máy Sản Xuất Quy Mô Lớn)</h3>
         </div>
-        <span style="font-size: 12px; color: var(--text-muted);">4 Slides chính thức • VUCA/BANI &amp; Trusted Partnership</span>
+        <span style="font-size: 12px; color: var(--text-muted);">4 Slides • VUCA/BANI &amp; Trusted Partnership</span>
       </div>
       <div class="slide-body">
-        <div class="slide-content-grid">
-          <div class="slide-image-col">
-            <div class="slide-card-item">
+                <div class="slide-pairs-list">
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
               <img src="./assets/official_slides/yen_le_s02_vuca_bani.jpg" alt="Slide 2 Ms. Yến Lê: VUCA & BANI" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 02 (Bản chuẩn Ms. Yến Lê): Hai lăng kính VUCA &amp; BANI cùng Phản ứng quản trị</p>
+              <p class="slide-img-caption">Slide 02 (Ms. Yến Lê): Hai lăng kính VUCA &amp; BANI cùng Phản ứng quản trị</p>
             </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/yen_le_s03_trusted_partnership.jpg" alt="Slide 3 Ms. Yến Lê: Authentic Leadership & Effective Followership in Action" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 03 (Bản chuẩn Ms. Yến Lê): Mô hình Trusted Partnership &amp; Phản biện tìm giải pháp</p>
-            </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/yen_le_s04_leader_team_partnership.jpg" alt="Slide 4 Ms. Yến Lê: Leader-Team Member Partnership" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 04 (Bản chuẩn Ms. Yến Lê): Dịch chuyển vai trò Leader – Team Member &amp; Accountability</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Từ VUCA sang BANI &amp; 5 Phản ứng quản trị (Slide 02)</h5>
+                <p>Ms. Yến Lê kể tình huống thực tế một buổi sáng hệ thống làm việc cần dùng Copilot đột ngột không đăng nhập được, kéo theo chuỗi trễ xác nhận đơn hàng và áp lực trách nhiệm — minh họa sống động cho thế giới <strong>BANI</strong> (<em>Mong manh, Lo âu, Phi tuyến tính, Khó lý giải</em>). Dẫn thêm mô hình cấu trúc phẳng kiểu Jensen Huang, chị đúc kết 5 phản ứng quản trị: đưa quyền quyết định sát nơi có thông tin, trang bị năng lực hành động, khuyến khích lên tiếng sớm mà không sợ trù dập, nuôi dưỡng an toàn tâm lý và hành động nhanh trong ranh giới rõ ràng.</p>
+              </div>
             </div>
           </div>
-          <div class="slide-analysis-col">
-            <div class="analysis-block">
-              <h5>1. Lăng kính VUCA &amp; BANI cùng 5 Phản ứng Quản trị (Slide 02)</h5>
-              <p>Ms. Yến Lê đối chiếu thế giới <strong>VUCA</strong> (Biến động, Bất định, Phức tạp, Mơ hồ) sang lăng kính <strong>BANI</strong> (Mong manh, Lo âu, Phi tuyến tính, Khó lý giải). Trong môi trường hệ thống dễ tổn thương và con người dễ mất kiểm soát, tổ chức phải phản ứng bằng 5 nguyên tắc: (1) Đưa quyền quyết định đến gần nơi có thông tin nhất; (2) Trang bị thông tin &amp; năng lực hành động; (3) Tạo điều kiện tư duy độc lập &amp; lên tiếng sớm; (4) Xây dựng niềm tin &amp; an toàn tâm lý; (5) Hành động nhanh trong quyền hạn và ranh giới rõ ràng.</p>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/yen_le_s03_trusted_partnership.jpg" alt="Slide 3 Ms. Yến Lê: Authentic Leadership & Effective Followership in Action" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 03 (Ms. Yến Lê): Mô hình Trusted Partnership &amp; Phản biện tìm giải pháp</p>
             </div>
-            <div class="analysis-block">
-              <h5>2. Trusted Partnership &amp; Điển cứu ẩn danh hóa (Slide 03 &amp; 04)</h5>
-              <p>Xây dựng quan hệ <strong>Trusted Partnership</strong> dựa trên 3 trụ cột: <strong>High Support</strong> (Context, Capability, Trust) — <strong>Constructive Challenge</strong> (Evidence, Alternative, Ownership) — <strong>Shared Purpose</strong> (One goal, Shared values, Collective success). Trong điển cứu tại <em>một nhà máy sản xuất nông sản quy mô lớn tại Việt Nam</em>, lãnh đạo dám nhận <em>"tôi không có đáp án"</em> trước bài toán kỹ thuật tồn đọng 15 năm và trao quyền cho nhóm kỹ sư trẻ ứng dụng phân tích dữ liệu, cảm biến và AI — tạo ra giá trị tiết kiệm chi phí đáng kể cùng giải thưởng sáng kiến cấp khu vực. Lãnh đạo có thể dịch chuyển theo chuyên môn, nhưng <strong>Accountability phải luôn rõ ràng</strong>.</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Trusted Partnership trong thực tiễn: Phá băng bài toán 15 năm (Slide 03)</h5>
+                <p>Ms. Yến Lê chia sẻ bài toán kéo dài <strong>15 năm</strong> tại nhà máy chế biến nông sản quy mô lớn: hàm lượng đạm trong nguyên liệu đậu nành nhập từ nhiều vùng khí hậu biến động lớn, vận hành thủ công khiến khi thì thừa đạm (tốn chi phí), lúc lại hụt chuẩn (phải đền bù khách hàng). Nút thắt chỉ mở ra khi <strong>lãnh đạo khối sản xuất thẳng thắn thừa nhận &ldquo;tôi không có đáp án&rdquo;</strong> và mở không gian an toàn tâm lý để nhóm kỹ sư trẻ dám thách thức quy trình cũ, xây dựng mô hình toán học tối ưu hóa chuẩn xác và thuyết phục toàn nhà máy chuẩn hóa — hiện thực hóa câu châm ngôn <em>&ldquo;Phản biện không nhằm chứng minh ai đúng, mà để tìm giải pháp tốt hơn&rdquo;</em>.</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/yen_le_s04_leader_team_partnership.jpg" alt="Slide 4 Ms. Yến Lê: Leader-Team Member Partnership" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 04 (Ms. Yến Lê): Dịch chuyển vai trò Leader – Team Member &amp; Accountability</p>
+            </div>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Dịch chuyển vai trò linh hoạt &amp; Trách nhiệm giải trình rõ ràng (Slide 04)</h5>
+                <p>Từ dự án thực tế trên, chị chỉ ra mối quan hệ <strong>Trusted Partnership</strong> xóa nhòa ranh giới cứng nhắc cấp trên – cấp dưới: <strong>vai trò dẫn dắt dịch chuyển linh hoạt theo chuyên môn và bối cảnh</strong> (người trẻ nắm dữ liệu/công nghệ có thể dẫn dắt sáng kiến, còn quản lý giàu kinh nghiệm chuyển sang hỗ trợ nguồn lực và tháo gỡ rào cản). Dù vai trò hoán đổi thế nào, <strong>Accountability (trách nhiệm giải trình)</strong> vẫn luôn rõ ràng trên 3 trụ cột <strong>High Support – Constructive Challenge – Shared Purpose / Shared Values</strong>.</p>
+              </div>
             </div>
           </div>
         </div>
         <div class="quotes-box">
-          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Lời Giảng Đắt Giá (Tích Hợp Theo Slide # — Đã Ẩn Danh Hóa Số Liệu)</span></div>
+          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Tiêu Biểu Theo Chủ Đề Slide</span></div>
           <div class="quote-grid">
             <div class="quote-item">
               <div class="quote-meta">[Slide 01–02] • Lãnh đạo không còn là "kho đáp án"</div>
@@ -1368,40 +1444,49 @@
           <span class="slide-badge guest">GUEST SPEAKER 2 • MR. TRẦN THẾ TRUNG</span>
           <h3>"Một Cổ Nhiều Tròng", Triết Lý BE WATER &amp; Chiếc Cửa Sổ – Chiếc Gương</h3>
         </div>
-        <span style="font-size: 12px; color: var(--text-muted);">5 Slides chính thức • Jim Collins • Thực chiến L&amp;OD</span>
+        <span style="font-size: 12px; color: var(--text-muted);">5 Slides • Jim Collins • Thực chiến L&amp;D</span>
       </div>
       <div class="slide-body">
-        <div class="slide-content-grid">
-          <div class="slide-image-col">
-            <div class="slide-card-item">
+                <div class="slide-pairs-list">
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
               <img src="./assets/official_slides/trung_s02_mot_co_nhieu_trong.jpg" alt="Slide 2 Mr. Trần Thế Trung: Một cổ nhiều tròng" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 02 (Bản chuẩn Mr. Trần Thế Trung): "Một cổ nhiều tròng, một mình nhiều sếp?"</p>
+              <p class="slide-img-caption">Slide 02 (Mr. Trần Thế Trung): &ldquo;Một cổ nhiều tròng, một mình nhiều sếp?&rdquo;</p>
             </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/trung_s03_be_water.jpg" alt="Slide 3 Mr. Trần Thế Trung: BE WATER" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 03 (Bản chuẩn Mr. Trần Thế Trung): Triết lý linh hoạt BE WATER</p>
-            </div>
-            <div class="slide-card-item">
-              <img src="./assets/official_slides/trung_s05_mirror_window.jpg" alt="Slide 5 Mr. Trần Thế Trung: Chiếc Cửa Sổ và Chiếc Gương" class="slide-img-preview" onclick="window.open(this.src)">
-              <p class="slide-img-caption">Slide 05 (Bản chuẩn Mr. Trần Thế Trung): Chiếc Cửa Sổ &amp; Chiếc Gương (Jim Collins)</p>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Bài toán &ldquo;Một cổ nhiều tròng&rdquo; &amp; Bản chất tự nguyện đi theo (Slide 02)</h5>
+                <p>Từ hành trình đa ngành (FMCG, Tech, Bảo hiểm, Bất động sản), Mr. Trần Thế Trung kể trải nghiệm điều phối một dự án cộng đồng nhân sự quy tụ nhiều lãnh đạo nhân sự kỳ cựu trong khi vẫn gánh trọng trách trưởng bộ phận bên ngoài. Để thoát cảnh <strong>&ldquo;một cổ nhiều tròng&rdquo;</strong>, anh chủ động bước vào vai trò <em>leadership</em> đúng lúc: trao đổi thẳng thắn kỳ vọng và giới hạn nguồn lực (&ldquo;chỉ làm được A, B, C&rdquo;) thay vì ôm đồm im lặng. Anh đúc kết hai gốc rễ khiến người khác tự nguyện đi theo: <em>làm được việc người khác chưa làm được</em> (năng lực) và <em>dám làm việc người khác không muốn làm</em> (sự sẵn sàng).</p>
+              </div>
             </div>
           </div>
-          <div class="slide-analysis-col">
-            <div class="analysis-block">
-              <h5>1. Thực tế "Một cổ nhiều tròng" &amp; Bẫy Thành Công khi tăng trưởng nóng (Slide 02 &amp; 04)</h5>
-              <p>Mr. Trần Thế Trung chia sẻ hai câu chuyện thực chiến đã ẩn danh hóa: (1) Đứng giữa ban chuyên môn nhiều ý tưởng và đội ngũ tình nguyện viên trong <em>một dự án cộng đồng nhân sự phi lợi nhuận</em>, người quản lý phải dám thương lượng giới hạn nguồn lực để <strong>bảo vệ (protect) đội ngũ</strong>; (2) Tại <em>một doanh nghiệp công nghệ đang tăng trưởng nóng</em>, khi quy mô đơn hàng tăng nhanh, CEO rơi vào Bẫy Thành Công và trút áp lực trong phòng họp <em>War Room</em> — chỉ đến khi CEO chủ động nhận sai ở buổi họp thứ 3 thì đến buổi thứ 10 nhân viên mới dám chủ động nhận trách nhiệm và đề xuất giải pháp.</p>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/trung_s03_be_water.jpg" alt="Slide 3 Mr. Trần Thế Trung: BE WATER" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 03 (Mr. Trần Thế Trung): Triết lý linh hoạt BE WATER</p>
             </div>
-            <div class="analysis-block">
-              <h5>2. Triết lý "BE WATER" &amp; Chiếc Cửa Sổ – Chiếc Gương (Slide 03 &amp; 05)</h5>
-              <ul>
-                <li><strong>BE WATER (Slide 03):</strong> Người lãnh đạo cần linh hoạt chuyển hóa trạng thái (rắn, lỏng, khí) theo bối cảnh nhưng sẵn sàng "chảy xuống chỗ thấp" — khiêm nhường nhận phần lỗi và làm những việc nhỏ nhất để làm gương.</li>
-                <li><strong>Chiếc Cửa Sổ &amp; Chiếc Gương — Jim Collins (Slide 05):</strong> Khi thất bại, soi vào <strong>gương</strong> để nhận trách nhiệm của bản thân; khi thành công, nhìn ra <strong>cửa sổ</strong> để tri ân đội ngũ và khách hàng. (<em>TS. Lan Anh đúc kết thêm góc nhìn OB:</em> cơ chế này giúp hóa giải <strong>self-serving bias</strong> — thiên kiến tự đề cao khi thắng và đổ lỗi khi thua).</li>
-              </ul>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Triết lý BE WATER &amp; Phòng họp &ldquo;War Room&rdquo; hạ cái tôi (Slide 03)</h5>
+                <p>Anh chia sẻ câu chuyện giai đoạn thị trường lãi suất tăng cao khi doanh nghiệp công nghệ chuyển sang các hợp đồng quy mô lớn hơn nhiều lần: áp lực giao tính năng chậm khiến khách hàng phàn nàn, còn nội bộ căng thẳng vì lãnh đạo quá tự tin vào thành tích cũ trước khi ngồi lại cùng đội kinh doanh và phân tích nghiệp vụ. Bước ngoặt diễn ra trong phòng họp <strong>War Room</strong> — nơi cả nhóm tranh luận thẳng thắn đến tận cùng vì mục tiêu chung mà không mang cái tôi ra ngoài. Đó là tinh thần <strong>BE WATER</strong>: đủ dũng cảm đặt cái tôi xuống, linh hoạt thích ứng bối cảnh nhưng giữ vững mục tiêu tập thể.</p>
+              </div>
+            </div>
+          </div>
+          <div class="slide-pair-row">
+            <div class="slide-pair-img">
+              <img src="./assets/official_slides/trung_s05_mirror_window.jpg" alt="Slide 5 Mr. Trần Thế Trung: Chiếc Cửa Sổ và Chiếc Gương" class="slide-img-preview" onclick="window.open(this.src)">
+              <p class="slide-img-caption">Slide 05 (Mr. Trần Thế Trung): Chiếc Cửa Sổ &amp; Chiếc Gương (Jim Collins)</p>
+            </div>
+            <div class="slide-pair-text">
+              <div class="analysis-block" style="margin-bottom: 0;">
+                <h5>Chiếc Cửa Sổ &amp; Chiếc Gương — Soi mình trước khi trách người (Slide 05)</h5>
+                <p>Mr. Trần Thế Trung liên kết trải nghiệm thực chiến về nguyên lý của Jim Collins: <em>&ldquo;Khi mọi việc thất bại hay chững lại, hãy nhìn vào <strong>Chiếc Gương</strong> để tự soi mình đã sai ở đâu, thiếu bước nào dẫn tới khó khăn của đội ngũ; khi thành công, hãy nhìn ra <strong>Chiếc Cửa Sổ</strong> để ghi nhận công sức của đồng đội&rdquo;</em>. TS. Lan Anh cũng đúc kết thêm góc nhìn OB từ ví dụ này: đủ can đảm đặt cái tôi xuống để tự soi gương trước khi quy trách nhiệm ra bên ngoài chính là cầu nối giữa <strong>Be Water</strong> và lãnh đạo chân thật.</p>
+              </div>
             </div>
           </div>
         </div>
         <div class="quotes-box">
-          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Lời Giảng Đắt Giá (Tích Hợp Theo Slide # — Đã Ẩn Danh Hóa Bối Cảnh)</span></div>
+          <div class="quotes-box-title"><span>💬</span> <span>Trích Dẫn Tiêu Biểu Theo Chủ Đề Slide</span></div>
           <div class="quote-grid">
             <div class="quote-item">
               <div class="quote-meta">[Slide 02] • Quản lý trung gian "trên đe dưới búa"</div>
@@ -1431,11 +1516,11 @@
           <span class="slide-badge panel">PANEL DISCUSSION + Q&amp;A HIGHLIGHTS</span>
           <h3>Tọa Đàm Bàn Tròn &amp; Góc Nhìn Chuyên Gia L&amp;D &amp; Khán Phòng</h3>
         </div>
-        <span style="font-size: 12px; color: var(--text-muted);">Tổng hợp chủ đề thảo luận • Đã ẩn danh hóa người đặt câu hỏi &amp; doanh nghiệp</span>
+        <span style="font-size: 12px; color: var(--text-muted);">Tổng hợp chủ đề thảo luận &amp; góc nhìn thực tiễn</span>
       </div>
       <div class="slide-body">
         <div class="analysis-block teal" style="margin-bottom: 14px;">
-          <h5>Trọng tâm phiên Tọa đàm &amp; Hỏi đáp (Đã ẩn danh hóa)</h5>
+          <h5>Trọng tâm phiên Tọa đàm &amp; Hỏi đáp</h5>
           <p>Phiên thảo luận đối chiếu 4 bài toán thực tiễn giữa lý thuyết OB và môi trường doanh nghiệp Việt Nam: (1) Xử lý xung đột giá trị cốt lõi trong bối cảnh văn hóa Á Đông và áp lực hiệu suất; (2) Tuyển chọn và phát triển <em>Star Follower</em> dựa trên <strong>Person-Organization Fit</strong>; (3) Con đường phát triển chuyên môn (<em>Managing Self / Managing Up</em>) thành bệ phóng lãnh đạo từ góc nhìn chuyên gia L&amp;D &amp; khán phòng; và (4) Xác lập ranh giới lành mạnh của <em>Authenticity</em> (chân thật nhưng không mất chuẩn mực).</p>
         </div>
         <div class="quotes-box">
@@ -1467,12 +1552,12 @@
   <!-- LỚP 3: FOOTER / STORAGE BOUNDARY NOTICE    -->
   <!-- ========================================== -->
   <footer class="boundary-footer">
-    <h4>📌 Ranh Giới Lưu Trữ &amp; Quyền Sử Dụng Tài Liệu (Lớp 3 — Storage Boundary Notice)</h4>
+    <h4>📌 Ghi Chú Sử Dụng Tài Liệu Điều Phối</h4>
     <p>
-      <strong>Facilitator Shareable Edition (Privacy-Safe):</strong> Được biên soạn từ bộ 18 slide chính thức của BTC (TS. Trương Thị Lan Anh, Ms. Yến Lê, Mr. Trần Thế Trung) và chuẩn hóa thuật ngữ theo các khung học tập <em>DHM</em>, <em>Team Happiness</em> và <em>Blooming On</em>.
+      Tài liệu dành cho Điều phối viên, tổng hợp từ phần chia sẻ của TS. Trương Thị Lan Anh, Ms. Yến Lê và Mr. Trần Thế Trung, kết nối với các khung học tập <em>DHM</em>, <em>Team Happiness</em> và <em>Blooming On</em>.
     </p>
     <p style="margin-top: 6px;">
-      Toàn bộ <strong>1.983 câu biên bản lời giảng nguyên văn (verbatim transcript)</strong> và dữ liệu ghi âm gốc của sự kiện được lưu trữ riêng tư trong kho tri thức <strong>Second Brain</strong> ở trạng thái nội bộ, <strong>không xuất bản ra bên ngoài</strong> trong ấn bản chia sẻ này.
+      Các ví dụ tổ chức và bối cảnh thực tiễn trong tài liệu được tổng hợp cô đọng nhằm bảo đảm tính khách quan và phù hợp cho hoạt động đào tạo, điều phối nhóm.
     </p>
   </footer>
 
